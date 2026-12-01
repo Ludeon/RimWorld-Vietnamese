@@ -20,13 +20,13 @@
   <BreakRiskDescEnding>Kiểm tra thẻ Nhu cầu của những cư dân này để xem điều gì đang làm họ phiền muộn.\n\nNhằm cải thiện tâm trạng của các cư dân, bạn có thể cho họ những bữa ăn tốt hơn, cho họ nhiều giờ giải trí hơn mỗi ngày và công trình giải trí đa dạng hơn, sắp xếp họ ở không gian sống tốt hơn, cho họ sử dụng chất kích thích, vân vân và mây mây.</BreakRiskDescEnding>
 
   <!-- EN: Colonist needs rescue -->
-  <ColonistNeedsRescue>Cư dân cần cứu hộ</ColonistNeedsRescue>
+  <ColonistNeedsRescue>Cư dân cần giải cứu</ColonistNeedsRescue>
   <!-- EN: Colonists need rescue -->
-  <ColonistsNeedRescue>Những cư dân cần cứu hộ</ColonistsNeedRescue>
+  <ColonistsNeedRescue>Các cư dân cần giải cứu</ColonistsNeedRescue>
   <!-- EN: These colonists are incapacitated on the ground:\n{0}\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then right click on the victim and select Rescue.) -->
-  <ColonistsNeedRescueDesc>Những cư dân đang mất khả năng hành động trên mặt đất:\n{0}\nGửi một cư dân khác đến giải cứu và mang họ trở lại giường.\n\n(Để giải cứu, chọn một cư dân khác, sau đó nhấp chuột phải vào nạn nhân và chọn Cứu hộ).</ColonistsNeedRescueDesc>
+  <ColonistsNeedRescueDesc>Những cư dân sau đang nằm gục, mất khả năng hành động:\n{0}\nCử một cư dân khác tới giải cứu và đưa họ về giường.\n\n(Để giải cứu, chọn một cư dân khác, nhấp chuột phải vào người bị nạn rồi chọn Giải cứu.)</ColonistsNeedRescueDesc>
   <!-- EN: These colonists are incapacitated on the ground:\n{0}\n\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then press the left trigger button on the victim and select Rescue.) -->
-  <ColonistsNeedRescueDescController>Những cư dân đang mất khả năng hành động trên mặt đất:\n{0}\nGửi một cư dân khác đến giải cứu và mang họ trở lại giường.\n\n(Để giải cứu, chọn một cư dân khác, sau đó nhấn nút Cò trái vào nạn nhân và chọn Cứu hộ).</ColonistsNeedRescueDescController>
+  <ColonistsNeedRescueDescController>Những cư dân sau đang nằm gục, mất khả năng hành động:\n{0}\n\nCử một cư dân khác tới giải cứu và đưa họ về giường.\n\n(Để giải cứu, chọn một cư dân khác, nhắm vào người bị nạn, nhấn cò trái rồi chọn Giải cứu.)</ColonistsNeedRescueDescController>
 
   <!-- EN: Need defenses -->
   <NeedDefenses>Cần công trình phòng thủ</NeedDefenses>
@@ -36,12 +36,12 @@
   <!-- EN: Need doctor -->
   <NeedDoctor>Cần bác sĩ</NeedDoctor>
   <!-- EN: These colonists need medical care, but you have no healthy colonists assigned as doctors.\n{0}\n\nAssign a healthy colonist to the Doctor work type. If left untreated, wounds may never heal properly and may become permanent. -->
-  <NeedDoctorDesc>Những cư dân này cần được chăm sóc y tế, nhưng bạn chưa có cư dân khỏe mạnh được phân công công việc chữa bệnh.\n{0}\n\nChỉ định một cư dân khỏe mạnh cho công việc Bác sĩ. Nếu không được điều trị, vết thương có thể không bao giờ lành đúng cách và có thể trở thành vĩnh viễn.</NeedDoctorDesc>
+  <NeedDoctorDesc>Những cư dân sau cần được chăm sóc y tế, nhưng chưa có cư dân khỏe mạnh nào làm bác sĩ.\n{0}\n\nHãy phân công một cư dân khỏe mạnh làm công việc Bác sĩ. Nếu bỏ mặc, vết thương có thể không lành hẳn hoặc để lại di chứng vĩnh viễn.</NeedDoctorDesc>
 
   <!-- EN: Need miner -->
   <NeedMiner>Cần thợ mỏ</NeedMiner>
   <!-- EN: You have designated some rocks to be mined, but no colonist has the Mining work type.\n\nAssign a colonist the Mining work type. -->
-  <NeedMinerDesc>Bạn đã đánh dấu khai thác một số khối đá, nhưng chưa có cư dân nào được phân công công việc Khai khoáng.\n\nChỉ định một cư dân làm công việc khai khoáng.</NeedMinerDesc>
+  <NeedMinerDesc>Bạn đã chỉ định khai khoáng ở một số khối đá, nhưng chưa có cư dân nào làm công việc này.\n\nHãy phân công một cư dân vào mục Khai thác.</NeedMinerDesc>
 
   <!-- EN: Need warden -->
   <NeedWarden>Cần quản ngục</NeedWarden>
@@ -148,9 +148,9 @@
   <NeedResearchProjectDesc>Bạn đã có sẵn trang thiết bị nghiên cứu nhưng vẫn chưa chọn đề tài nào.\n\n(Nhấp vào đây để mở bảng nghiên cứu.)</NeedResearchProjectDesc>
 
   <!-- EN: 1 colonist idle -->
-  <ColonistIdle>1 cư dân rãnh rỗi</ColonistIdle>
+  <ColonistIdle>1 cư dân rảnh rỗi</ColonistIdle>
   <!-- EN: {0} colonists idle -->
-  <ColonistsIdle>{0} cư dân rãnh rỗi</ColonistsIdle>
+  <ColonistsIdle>{0} cư dân rảnh rỗi</ColonistsIdle>
   <!-- EN: These colonists are wandering idly:\n{0}\n\nYou should probably find them something productive to do. -->
   <ColonistsIdleDesc>Những cư dân này đang đi lượn lờ dạo mát:\n{0}\n\nMau xua họ đi thăm ngàn ngay!</ColonistsIdleDesc>
   
@@ -280,7 +280,7 @@
   <!-- EN: Some of your tame animals are roamers. If not kept in a pen or roped to a caravan hitching spot, they will wander away. -->
   <AlertAnimalPenNeededDesc>Một số vật nuôi thuần hóa của bạn có tính hay xổng chuồng. Nếu không được nhốt trong chuồng hoặc buộc vào cọc gia súc, chúng sẽ đi lang thang rồi bỏ đi mất.</AlertAnimalPenNeededDesc>
   <!-- EN: You do not have any handlers to take animals to a pen.\n\nAssign a colonist to the Handling work type. -->
-  <AlertAnimalPenNeededNoHandlers>Căn cứ không có ai đảm nhận việc lùa vật nuôi vào chuồng.\n\nHãy phân công ít nhất một cư dân làm công việc Chăn nuôi.</AlertAnimalPenNeededNoHandlers>
+  <AlertAnimalPenNeededNoHandlers>Căn cứ không có ai đảm nhận việc lùa vật nuôi vào chuồng.\n\nHãy phân công ít nhất một cư dân vào mục Chăm thú.</AlertAnimalPenNeededNoHandlers>
   <!-- EN: Create an animal pen by building a pen marker inside a fenced, barricaded, or walled area. Select the pen marker to see which animals it accepts and how many its pen can support.\n\nYour animal handlers will bring animals to their assigned pen automatically.\n\nA pen needs a door or gate to admit animals. -->
   <AlertAnimalPenNeededDescExplanation>Tạo chuồng gia súc bằng cách cắm 'Cọc đánh dấu chuồng' bên trong một khu vực được quây kín bởi hàng rào, chướng ngại vật hoặc tường. Nhấp vào cọc đánh dấu để xem chuồng chứa được loại vật nuôi nào và sức chứa tối đa bao nhiêu con.\n\nDân chăn nuôi sẽ tự động lùa vật nuôi về đúng chuồng của chúng.\n\nLưu ý: Chuồng phải có cửa hoặc cổng để lùa vật nuôi ra vào.</AlertAnimalPenNeededDescExplanation>
   

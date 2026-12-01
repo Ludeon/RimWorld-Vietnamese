@@ -79,7 +79,7 @@
   <!-- EN: illegal -->
   <Illegal>trái phép</Illegal>
   <!-- EN: detection chance -->
-  <DetectionChance>nguy cơ bị phát hiện</DetectionChance>
+  <DetectionChance>tỉ lệ bị phát hiện</DetectionChance>
   <!-- EN: Race -->
   <Race>Chủng loài</Race>
   <!-- EN: Description -->
@@ -229,7 +229,7 @@
   <!-- EN: Traveling. -->
   <CaravanTraveling>Đang di chuyển.</CaravanTraveling>
   <!-- EN: Waiting. -->
-  <CaravanWaiting>Đang đợi.</CaravanWaiting>
+  <CaravanWaiting>Đang chờ.</CaravanWaiting>
   <!-- EN: Being carried due to illness -->
   <BeingCarriedDueToIllness>Được cõng do bệnh tật</BeingCarriedDueToIllness>
   <!-- EN: Using bedrolls due to illness -->
@@ -311,9 +311,9 @@
   <!-- EN: {0} of {1} -->
   <SettlementTrader>{0} của {1}</SettlementTrader>
   <!-- EN: Surgery success chance multiplier from room -->
-  <RoomSurgerySuccessChanceFactor>Hệ số phẫu thuật thành công do phòng</RoomSurgerySuccessChanceFactor>
+  <RoomSurgerySuccessChanceFactor>Hệ số tỉ lệ phẫu thuật thành công do phòng</RoomSurgerySuccessChanceFactor>
   <!-- EN: Infection chance multiplier from room -->
-  <RoomInfectionChanceFactor>Hệ số nguy cơ nhiễm trùng do phòng</RoomInfectionChanceFactor>
+  <RoomInfectionChanceFactor>Hệ số tỉ lệ nhiễm trùng do phòng</RoomInfectionChanceFactor>
   <!-- EN: Closed -->
   <VentClosed>Đã đóng</VentClosed>
   <!-- EN: worn by {1_labelShort} -->
@@ -839,7 +839,7 @@
   <!-- EN: {1_labelShort} is not drafted. -->
   <IsNotDrafted>{1_labelShort} chưa được triệu tập.</IsNotDrafted>
   <!-- EN: {PAWN_nameDef} cannot use ranged weapons due to {PAWN_possessive} {APPAREL_label}. -->
-  <ApparelPreventsShooting>{PAWN_nameDef} bị vướng {APPAREL_label} nên đành bất lực, không thể bóp cò súng.</ApparelPreventsShooting>
+  <ApparelPreventsShooting>{PAWN_nameDef} bị vướng {APPAREL_label} {PAWN_possessive} nên không thể dùng vũ khí tầm xa.</ApparelPreventsShooting>
   <!-- EN: Cannot use in {0} -->
   <CannotUseReason_PocketMap>Không thể sử dụng trong {0}</CannotUseReason_PocketMap>
   <!-- EN: Range reduced -->
@@ -935,7 +935,7 @@
   <!-- EN: digging up corpse. -->
   <ReportDiggingUpCorpse>đang đào xác lên.</ReportDiggingUpCorpse>
   <!-- EN: being carried by {0_labelShort}. -->
-  <CarriedBy>đang được vác bởi {0_labelShort}.</CarriedBy> 
+  <CarriedBy>đang được {0_labelShort} cõng.</CarriedBy>
   <!-- EN: inside {0_labelShort}. -->
   <InContainer>nằm trong {0_labelShort}.</InContainer> 
   <!-- EN: downed, cannot crawl. -->
@@ -1621,7 +1621,7 @@
   <!-- EN: Est. travel time: {0} -->
   <EstimatedTimeToWaypoint>Thời gian di chuyển dự kiến: {0}</EstimatedTimeToWaypoint>
   <!-- EN: Est. travel time (from previous waypoint): {0} -->
-  <EstimatedTimeToWaypointFromPrevious>Thời gian di chuyển dự kiến (từ điểm trước): {0}</EstimatedTimeToWaypointFromPrevious>
+  <EstimatedTimeToWaypointFromPrevious>Thời gian di chuyển dự kiến (từ điểm dừng chân trước): {0}</EstimatedTimeToWaypointFromPrevious>
   <!-- EN: Est. travel time: {0} -->
   <EstimatedTimeToTile>Thời gian di chuyển dự kiến: {0}</EstimatedTimeToTile>
   <!-- EN: Foraged food amount -->
@@ -1976,7 +1976,7 @@
   <ShieldPersonalTip>Khiên cá nhân có khả năng đánh chặn đường đạn hoặc mảnh văng lao tới. Tuy nhiên, nó ngăn người mặc bắn ra ngoài và sẽ sập nguồn ngay lập tức nếu trúng xung điện từ EMP.</ShieldPersonalTip>
 
   <!-- EN: {PAWN_nameDef} is so loyal to {PAWN_possessive} home that {PAWN_pronoun} will refuse to be recruited if taken prisoner. -->
-  <UnrecruitableDesc>{PAWN_nameDef} trung thành tuyệt đối với quê hương đến mức {PAWN_pronoun} sẽ từ chối chiêu mộ nếu bị bắt làm tù nhân.</UnrecruitableDesc>
+  <UnrecruitableDesc>{PAWN_nameDef} trung thành với quê hương {PAWN_possessive} đến mức {PAWN_pronoun} sẽ từ chối mọi lời chiêu mộ nếu bị bắt làm tù nhân.</UnrecruitableDesc>
 
   <!-- EN: Random -->
   <Random>Ngẫu nhiên</Random>
@@ -2014,7 +2014,7 @@
   <BookReadProgress>Đã đọc {0} (hoàn tất sau {1} giờ)</BookReadProgress>
   
   <!-- EN: learning speed -->
-  <BookLearningModifier>tốc độ học tập</BookLearningModifier>
+  <BookLearningModifier>tốc độ học</BookLearningModifier>
   <!-- EN: Mental break chance -->
   <BookMentalBreak>Tỉ lệ suy sụp tinh thần</BookMentalBreak>
   

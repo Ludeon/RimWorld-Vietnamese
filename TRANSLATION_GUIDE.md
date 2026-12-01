@@ -55,6 +55,8 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Visitor**          | khách ghé thăm            |                                                 |
 | **Warden**           | quản ngục                 | Công việc cai quản / chiêu mộ tù nhân           |
 | **Handler**          | dân chăn nuôi             | Công việc thuần hóa / lùa gia súc               |
+| **Rescue**           | giải cứu                  | Dùng cả trong cảnh báo và tên lệnh `Giải cứu`   |
+| **Banish**           | trục xuất                 | Lệnh đuổi một người khỏi thuộc địa hoặc đoàn lữ hành |
 | **Trait**            | tính cách                 | Đặc tính nhân vật (không dịch _đặc điểm_)        |
 | **Bio**              | tiểu sử                   | Thẻ thông tin tiểu sử nhân vật                  |
 | **Opinion**          | thiện cảm                 | Điểm quan hệ giữa hai cá nhân (không dịch _ý kiến_) |
@@ -85,6 +87,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Orbital trader / Trade ship** | tàu buôn vũ trụ    | Không dịch là _thương nhân quỹ đạo_                         |
 | **Caravan / Trade caravan**  | đoàn lữ hành          | Dùng thống nhất cho cả đoàn của người chơi và đoàn buôn NPC |
 | **Planet layer**             | lớp hành tinh         | Dùng cho bản đồ quỹ đạo / bề mặt                            |
+| **World seed / Seed**        | mã kiến tạo           | Mã tạo thế giới, dùng cả khi tạo thế giới và trong thẻ Hành tinh |
 | **Biome**                    | quần xã sinh vật      |                                                             |
 | **Waypoint**                 | điểm dừng chân        |                                                             |
 
@@ -107,7 +110,11 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Growing zone**             | vùng trồng trọt                |                                           |
 | **Plan**                     | quy hoạch                      |                                           |
 | **Extract tree**             | bứng cây                       |                                           |
-| **Drug / Drug policy**       | thuốc / chính sách thuốc       | Không dịch là _dược phẩm_                 |
+| **Drug**                     | thuốc / chất kích thích        | Dùng _thuốc_ trong chỉ số và mô tả cơ chế, _chất kích thích_ trong giao diện chính sách |
+| **Drug policy / Drug policies** | chính sách dùng chất kích thích | Tên chung trong thẻ Phân công, đoàn lữ hành và hộp thoại chính sách |
+| **Drug tolerance**           | mức dung nạp                   | Chỉ số dung nạp hoạt chất, tăng sau mỗi liều và giảm dần theo thời gian |
+| **New addiction min tolerance** | ngưỡng dung nạp gây nghiện   | Mức dung nạp tối thiểu để một liều có thể gây nghiện |
+| **Safe dose interval for adults** | khoảng nghỉ an toàn giữa các liều (người lớn) | Mốc dùng thuốc để tránh gây nghiện ở người lớn trong game |
 | **Tainted (apparel)**        | ô uế                           | Quần áo lột từ xác chết                   |
 | **Tattered apparel**         | trang phục rách rưới           |                                           |
 | **Blight**                   | bệnh cháy lá                   |                                           |
@@ -137,6 +144,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Bladelink (Bonded)**      | liên kết                                  |                                               |
 | **Biocoded**                | khóa sinh trắc                            |                                               |
 | **Skill neurotrainer**      | ống cấy kỹ năng                           |                                               |
+| **Learning speed**          | tốc độ học                                | Tốc độ nhận kinh nghiệm kỹ năng, dùng cả trong thông tin sách |
 | **Mechanoid**               | robot sát thủ Mechanoid / robot Mechanoid | Giữ lại tên riêng _Mechanoid_ để dễ nhận diện |
 | **Techprint**               | bản thiết kế công nghệ                    |                                               |
 | **Research project**        | đề tài nghiên cứu                         | Dùng _đề tài_ thay cho _dự án_               |
@@ -147,7 +155,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 
 - **Sharp / Blunt -> `xuyên cắt / va đập`** (Trong chỉ số giáp dùng _chống xuyên cắt / chống va đập_, không dịch thô là _nhọn / cùn_).
 - **Trait -> `tính cách`** (Không dịch là _đặc điểm_).
-- **Drug policy -> `chính sách thuốc`** (Không dịch là _chính sách dược phẩm_).
+- **Drug policy -> `chính sách dùng chất kích thích`** (Dùng cùng tên trên các màn hình quản lý).
 - **Hive -> `tổ`** (Không dịch dài dòng thành _tổ côn trùng_).
 - **Bill -> `công việc / việc`** (Bao quát cả bếp nấu, bàn rèn, lò hỏa táng; không dịch là _hóa đơn_ hay _đơn chế tạo_).
 - **Chance -> `tỉ lệ`** (Không dịch là _cơ hội_ hay _xác suất_ trong các thông số UI: _tỉ lệ bắn trúng_, _tỉ lệ suy sụp_).

@@ -32,20 +32,20 @@
   <!-- EN: Transport pod crash -->
   <LetterLabelRefugeePodCrash>Khoang vận chuyển gặp nạn</LetterLabelRefugeePodCrash>
   <!-- EN: {PAWN_titleIndef} named {PAWN_nameDef} is crashing in a transport pod nearby. If {PAWN_pronoun} survives the impact, {PAWN_pronoun} will be badly wounded. -->
-  <RefugeePodCrash>{PAWN_titleIndef} tên {PAWN_nameDef} đang lao xuống gần đây trong một khoang vận chuyển. Nếu sống sót sau cú va chạm, {PAWN_pronoun} sẽ bị thương rất nặng.</RefugeePodCrash>
+  <RefugeePodCrash>{PAWN_titleIndef} tên {PAWN_nameDef} đang rơi xuống gần đây trong một khoang vận chuyển. Nếu {PAWN_pronoun} sống sót qua cú va chạm, {PAWN_pronoun} sẽ bị thương nặng.</RefugeePodCrash>
   <!-- EN: {PAWN_nameDef} is a child of {AGE}. -->
   <RefugeePodCrash_Child>{PAWN_nameDef} mới chỉ là một đứa trẻ {AGE} tuổi.</RefugeePodCrash_Child>
   <!-- EN: {PAWN_nameDef} is not affiliated with any faction. You can rescue {PAWN_objective} and hope {PAWN_pronoun} joins freely, or capture {PAWN_objective} for recruitment or slavery purposes. -->
-  <RefugeePodCrash_Factionless>{PAWN_nameDef} không thuộc phe phái nào cả. Bạn có thể cứu chữa và hy vọng {PAWN_pronoun} tự nguyện gia nhập, hoặc tống giam {PAWN_objective} để chiêu mộ hay bắt làm nô lệ.</RefugeePodCrash_Factionless>
+  <RefugeePodCrash_Factionless>{PAWN_nameDef} không thuộc phe nào cả. Bạn có thể giải cứu {PAWN_objective} và hy vọng {PAWN_pronoun} tự nguyện gia nhập, hoặc bắt giữ {PAWN_objective} để chiêu mộ hay bắt làm nô lệ.</RefugeePodCrash_Factionless>
   <!-- EN: {PAWN_nameDef} is from your enemy {PAWN_factionName}. You can capture {PAWN_objective} for recruitment or slavery purposes. -->
   <RefugeePodCrash_Hostile>{PAWN_nameDef} là người của phe thù địch {PAWN_factionName}. Bạn có thể bắt giữ {PAWN_objective} để chiêu mộ hoặc ép làm nô lệ.</RefugeePodCrash_Hostile>
   <!-- EN: {PAWN_nameDef} is from {PAWN_factionName}. If {PAWN_pronoun} returns home safely, {PAWN_pronoun} will spread goodwill between your factions.\n\nYou can also capture {PAWN_objective} for recruitment or slavery purposes, but this will anger {PAWN_possessive} faction. -->
-  <RefugeePodCrash_NonHostile>{PAWN_nameDef} đến từ phe {PAWN_factionName}. Nếu được cứu sống và trở về nhà an toàn, {PAWN_pronoun} sẽ giúp tăng thiện chí giữa hai phe.\n\nBạn cũng có thể bắt giữ {PAWN_objective} để chiêu mộ hoặc bắt làm nô lệ, nhưng làm trò này là phe {PAWN_possessive} sẽ nổi điên lên đấy.</RefugeePodCrash_NonHostile>
+  <RefugeePodCrash_NonHostile>{PAWN_nameDef} đến từ phe {PAWN_factionName}. Nếu {PAWN_pronoun} về nhà an toàn, {PAWN_pronoun} sẽ giúp tăng thiện chí giữa hai phe.\n\nBạn cũng có thể bắt giữ {PAWN_objective} để chiêu mộ hoặc bắt làm nô lệ, nhưng làm thế là phe {PAWN_possessive} sẽ nổi điên lên đấy.</RefugeePodCrash_NonHostile>
 
   <!-- EN: Wanderer joins: {PAWN_nameDef} -->
   <LetterLabelWandererJoins>Lữ khách gia nhập: {PAWN_nameDef}</LetterLabelWandererJoins>
   <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
-  <LetterWandererJoins>Một {PAWN_title} tên {PAWN_nameDef} vừa mò tới và xin gia nhập thuộc địa.\n\n[PAWN_pronoun] sẵn sàng chung tay góp sức và sẽ không tự ý bỏ đi, vì bảo rằng mình chẳng còn chốn nào khác để nương thân. Bạn có thể thẳng thừng từ chối và đuổi {PAWN_objective} đi, nhưng các cư dân của bạn sẽ thấy cắn rứt khi xua đuổi một kẻ đang gặp bước đường cùng.</LetterWandererJoins>
+  <LetterWandererJoins>Một {PAWN_title} tên {PAWN_nameDef} vừa mò tới và xin gia nhập thuộc địa.\n\n[PAWN_pronoun] sẵn sàng chung tay góp sức và sẽ không tự ý bỏ đi, vì bảo rằng mình chẳng còn chốn nào khác để nương thân. Bạn có thể từ chối {PAWN_objective} và đuổi {PAWN_objective} đi. Các cư dân của bạn sẽ thấy cắn rứt khi xua đuổi một người đang gặp bước đường cùng.</LetterWandererJoins>
 
   <!-- EN: Cargo pods -->
   <LetterLabelCargoPodCrash>Khoang hàng rơi</LetterLabelCargoPodCrash>
