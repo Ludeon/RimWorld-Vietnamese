@@ -108,20 +108,20 @@
   <!-- EN: Need recreation variety -->
   <NeedJoySource>Thiếu đa dạng giải trí</NeedJoySource>
   <!-- EN: There are only {0} different recreation types available in {1}, but at the current expectations level ({2}), colonists need {3} different kinds of recreation to remain satisfied. Provide recreation variety supplying a new, different kind of recreation.\n\n{4}\n\n{5}\n\nNote: You can check the recreation type of any item in its stats page, accessible with the 'i' button. -->
-  <NeedJoySourceDesc>Tại {1} hiện chỉ có {0} hình thức giải trí, nhưng với mức kỳ vọng hiện tại ({2}), cư dân cần đến {3} trò khác nhau mới thấy thỏa mãn. Hãy mang lại làn gió mới bằng các hình thức giải trí chưa từng có.\n\n{4}\n\n{5}\n\nMẹo: Bạn có thể xem loại hình giải trí của từng đồ vật trong trang chỉ số (mở bằng nút 'i').</NeedJoySourceDesc>
+  <NeedJoySourceDesc>Tại {1} hiện chỉ có {0} loại hình giải trí, nhưng với mức kỳ vọng hiện tại ({2}), cư dân cần đến {3} loại mới thấy thỏa mãn. Hãy bổ sung những loại hình giải trí chưa có.\n\n{4}\n\n{5}\n\nMẹo: Bạn có thể xem loại hình giải trí của từng đồ vật trong trang chỉ số (mở bằng nút 'i').</NeedJoySourceDesc>
   <!-- EN: Available recreation types -->
-  <AvailableRecreationTypes>Các hình thức giải trí hiện có</AvailableRecreationTypes>
+  <AvailableRecreationTypes>Các loại hình giải trí hiện có</AvailableRecreationTypes>
   <!-- EN: Missing recreation types -->
-  <MissingRecreationTypes>Các hình thức giải trí còn thiếu</MissingRecreationTypes>
+  <MissingRecreationTypes>Các loại hình giải trí còn thiếu</MissingRecreationTypes>
   <!-- EN: At current expectations ({0}), each tolerance falls by {1} per day awake. Having {2} recreation types is recommended. -->
-  <CurrentExpectationsAndRecreation>Với mức kỳ vọng hiện tại ({0}), độ lờn của mỗi trò sẽ giảm {1} sau mỗi ngày tỉnh giấc. Bạn nên bố trí ít nhất {2} hình thức giải trí khác nhau.</CurrentExpectationsAndRecreation>
+  <CurrentExpectationsAndRecreation>Với mức kỳ vọng hiện tại ({0}), độ lờn với mỗi loại hình giải trí giảm {1} mỗi ngày, chỉ tính thời gian thức. Bạn nên bố trí ít nhất {2} loại hình giải trí.</CurrentExpectationsAndRecreation>
   <!-- EN: bored -->
   <bored>chán nản</bored>
 
   <!-- EN: Boredom -->
   <Boredom>Chán ngấy</Boredom>
   <!-- EN: These people are either in need of recreation or are assigned to recreation, but are bored of every available source of recreation:\n\n{0}\n\nGet them some more recreation variety.\n\nCurrently available recreation types for {PAWN_labelShort}:\n{2} -->
-  <BoredomDesc>Những người này đang có nhu cầu giải trí hoặc đang trong giờ giải trí, nhưng họ đã chán ngấy mọi hình thức giải trí hiện có:\n\n{0}\n\nHãy bổ sung thêm các loại hình giải trí mới cho họ.\n\nCác loại hình giải trí hiện có đối với {PAWN_labelShort}:\n{2}</BoredomDesc>
+  <BoredomDesc>Những người này đang có nhu cầu giải trí hoặc đang trong giờ giải trí, nhưng họ đã chán ngấy mọi trò hiện có:\n\n{0}\n\nHãy bổ sung các loại hình giải trí mới cho họ.\n\nCác loại hình giải trí hiện có đối với {PAWN_labelShort}:\n{2}</BoredomDesc>
 
   <!-- EN: Need batteries -->
   <NeedBatteries>Cần bình ắc quy</NeedBatteries>
@@ -133,9 +133,9 @@
   <NeedBatteriesNotResearchedDesc>Hãy nghiên cứu công nghệ ắc quy và xây đôi ba bình để duy trì nguồn điện liên tục.</NeedBatteriesNotResearchedDesc>
 
   <!-- EN: Brawler has ranged weapon -->
-  <BrawlerHasRangedWeapon>Đấu sĩ bắt cầm súng</BrawlerHasRangedWeapon>
+  <BrawlerHasRangedWeapon>Đấu sĩ cầm vũ khí tầm xa</BrawlerHasRangedWeapon>
   <!-- EN: One of your colonists has the Brawler personality trait, but is carrying a ranged weapon. This will make them very unhappy. -->
-  <BrawlerHasRangedWeaponDesc>Một cư dân có thiên hướng tính cách Đấu sĩ, nhưng lại đang phải lăm lăm vũ khí tầm xa trên tay. Bắt một kẻ khoái giáp lá cà đi bắn súng sẽ khiến họ cực kỳ ức chế.</BrawlerHasRangedWeaponDesc>
+  <BrawlerHasRangedWeaponDesc>Một cư dân có tính cách Đấu sĩ đang cầm vũ khí tầm xa. Bắt người khoái xáp lá cà đánh từ xa sẽ khiến họ cực kỳ ức chế.</BrawlerHasRangedWeaponDesc>
 
   <!-- EN: Shield user has ranged weapon -->
   <ShieldUserHasRangedWeapon>Đeo khiên năng lượng lại cầm súng</ShieldUserHasRangedWeapon>
@@ -220,7 +220,7 @@
   <!-- EN: Immobile caravan -->
   <ImmobileCaravan>Đoàn lữ hành bị quá tải</ImmobileCaravan>
   <!-- EN: One of your caravans is immobile because it carries too much.\n\nYou can make the caravan mobile again by abandoning some items in the ITEMS tab. -->
-  <ImmobileCaravanDesc>Một đoàn lữ hành đang bị chết dí tại chỗ do thồ hàng quá nặng vượt mức cho phép.\n\nHãy giúp đoàn tiếp tục di chuyển bằng cách vứt bỏ bớt những món đồ không cần thiết trong thẻ VẬT PHẨM.</ImmobileCaravanDesc>
+  <ImmobileCaravanDesc>Một đoàn lữ hành đang bị chết dí vì chở quá tải.\n\nHãy vứt bỏ bớt đồ thừa trong thẻ Vật phẩm để đoàn đi tiếp.</ImmobileCaravanDesc>
 
   <!-- EN: Building unusable due to roof -->
   <BuildingCantBeUsedRoofed>Công trình bị vướng mái che</BuildingCantBeUsedRoofed>
@@ -235,7 +235,7 @@
   <!-- EN: Guest unhappy -->
   <QuestPartMoodBelowThreshold>Khách khứa tuột tâm trạng</QuestPartMoodBelowThreshold>
   <!-- EN: The quest {0} requires you to keep this person in a good mood. However, their mood is poor. Take some action to make them feel better:\n{1} -->
-  <QuestPartMoodBelowThresholdDesc>Nhiệm vụ {0} yêu cầu bạn phải hầu hạ vị khách này luôn vui vẻ, nhưng tâm trạng của họ đang tụt dốc không phanh. Hãy làm gì đó để gỡ gạc ngay:\n{1}\n\nMẹo: Bơm cho họ ít "đồ" là cách kéo tâm trạng thần tốc nhất - trừ khi vị khách này có tính Bài chất kích thích hoặc tôn giáo của họ cấm tiệt món này.</QuestPartMoodBelowThresholdDesc>
+  <QuestPartMoodBelowThresholdDesc>Nhiệm vụ {0} yêu cầu bạn giữ người này vui vẻ, nhưng tâm trạng của họ đang xuống. Hãy làm gì đó để họ thấy khá hơn:\n{1}</QuestPartMoodBelowThresholdDesc>
   
   <!-- EN: Shuttle leaving in {0} -->
   <QuestPartShuttleLeaveDelay>Tàu con thoi cất cánh sau {0}</QuestPartShuttleLeaveDelay>
@@ -278,7 +278,7 @@
   <!-- EN: Pen needed -->
   <AlertAnimalPenNeeded>Cần chuồng gia súc</AlertAnimalPenNeeded>
   <!-- EN: Some of your tame animals are roamers. If not kept in a pen or roped to a caravan hitching spot, they will wander away. -->
-  <AlertAnimalPenNeededDesc>Một số vật nuôi thuần hóa của bạn có tính hay xổng chuồng. Nếu không được nhốt trong chuồng hoặc buộc vào cọc gia súc, chúng sẽ đi lang thang rồi bỏ đi mất.</AlertAnimalPenNeededDesc>
+  <AlertAnimalPenNeededDesc>Một số vật nuôi của bạn dễ đi lạc. Nếu không được giữ trong chuồng hoặc buộc vào cọc gia súc, chúng sẽ đi lạc rồi bỏ đi.</AlertAnimalPenNeededDesc>
   <!-- EN: You do not have any handlers to take animals to a pen.\n\nAssign a colonist to the Handling work type. -->
   <AlertAnimalPenNeededNoHandlers>Căn cứ không có ai đảm nhận việc lùa vật nuôi vào chuồng.\n\nHãy phân công ít nhất một cư dân vào mục Chăm thú.</AlertAnimalPenNeededNoHandlers>
   <!-- EN: Create an animal pen by building a pen marker inside a fenced, barricaded, or walled area. Select the pen marker to see which animals it accepts and how many its pen can support.\n\nYour animal handlers will bring animals to their assigned pen automatically.\n\nA pen needs a door or gate to admit animals. -->
@@ -295,9 +295,9 @@
   <AlertPredatorInAnimalPenDesc>Một con {ANIMAL_labelShort} ăn thịt đã lọt vào bên trong chuồng gia súc!\n\nNó có thể giở trò chén sạch vật nuôi của bạn bất cứ lúc nào.\n\nHãy tiễn nó lên đường ngay, hoặc nằm mơ chờ nó tự bỏ đi.</AlertPredatorInAnimalPenDesc>
 
   <!-- EN: Animal wandering away -->
-  <AlertAnimalIsRoaming>Vật nuôi đang xổng chuồng</AlertAnimalIsRoaming>
+  <AlertAnimalIsRoaming>Vật nuôi đang đi lạc</AlertAnimalIsRoaming>
   <!-- EN: Some of your tame animals are roamers and have started to wander. If they reach the edge of the map, they will eventually leave.\n\nIf you have an enclosed animal pen, your animal handlers can bring the animal back. Animals in an animal pen will not roam.\n\nThe following animals are roaming:\n{0} -->
-  <AlertAnimalIsRoamingDesc>Một số vật nuôi thuần hóa đang bắt đầu đi lang thang xổng chuồng. Nếu đi tới mép bản đồ, chúng sẽ bỏ đi luôn không về.\n\nNếu có chuồng quây kín, dân chăn nuôi có thể lùa chúng trở lại. Vật nuôi ở yên trong chuồng sẽ không bao giờ xổng đi.\n\nNhững con đang xổng chuồng gồm có:\n{0}</AlertAnimalIsRoamingDesc>
+  <AlertAnimalIsRoamingDesc>Một số vật nuôi đã bắt đầu đi lạc. Nếu tới mép bản đồ, chúng sẽ bỏ đi hẳn.\n\nNếu có chuồng quây kín, dân chăn nuôi có thể dắt chúng trở lại. Vật nuôi ở trong chuồng sẽ không đi lạc.\n\nNhững con đang đi lạc:\n{0}</AlertAnimalIsRoamingDesc>
 
   <!-- EN: Hungry pen animals -->
   <AlertPennedAnimalHungry>Vật nuôi trong chuồng bị đói</AlertPennedAnimalHungry>
@@ -319,7 +319,7 @@
   <!-- EN: Faction will become hostile if you stay -->
   <FactionWillBecomeHostileIfNotLeavingWithin>Phe sở tại sắp lật mặt</FactionWillBecomeHostileIfNotLeavingWithin>
   <!-- EN: These factions will become hostile if you stay for longer at their settlement or outpost:\n{0} -->
-  <FactionWillBecomeHostileIfNotLeavingWithinDesc>Các phe này sẽ lập tức hóa thù địch và xông vào cắn xé nếu bạn cố tình nán lại khu định cư hoặc tiền đồn của họ quá lâu:\n\n{0}</FactionWillBecomeHostileIfNotLeavingWithinDesc>
+  <FactionWillBecomeHostileIfNotLeavingWithinDesc>Những phe sau sẽ trở nên thù địch nếu bạn nán lại khu định cư hoặc tiền đồn của họ lâu hơn:\n{0}</FactionWillBecomeHostileIfNotLeavingWithinDesc>
 
   <!-- EN: {0} trees dying -->
   <AlertMinifiedTreeAboutToDie>{0} cây đã bứng sắp héo chết</AlertMinifiedTreeAboutToDie>

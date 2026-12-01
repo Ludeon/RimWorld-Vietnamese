@@ -131,13 +131,13 @@
   <!-- EN: Maximum autosave interval in permadeath mode is {0} day. -->
   <MaxPermadeathAutosaveIntervalInfo>Chu kỳ tự động lưu tối đa ở chế độ Permadeath là {0} ngày.</MaxPermadeathAutosaveIntervalInfo>
   <!-- EN: Mod Settings -->
-  <ModSettings>Cài đặt Mod</ModSettings>
+  <ModSettings>Cài đặt mod</ModSettings>
   <!-- EN: Permanently disable development mode -->
   <PermanentlyDisableDevMode>Tắt vĩnh viễn chế độ nhà phát triển</PermanentlyDisableDevMode>
   <!-- EN: Texture compression -->
   <TextureCompression>Nén họa tiết</TextureCompression>
   <!-- EN: Turning off texture compression will use much more video memory, but makes textures look slightly better in detailed areas. Only turn this off if you know you have lots of extra video memory.\n\nNote that using certain mods will often consume much more video memory, so you may need to turn this on if you add certain mods. -->
-  <TextureCompression_Tooltip>Tắt nén họa tiết sẽ ngốn nhiều VRAM hơn, nhưng giúp họa tiết trông sắc nét hơn một chút ở các vùng nhiều chi tiết. Chỉ nên tắt tùy chọn này nếu card đồ họa của bạn còn dư nhiều VRAM.\n\nLưu ý rằng một số mod thường tiêu tốn rất nhiều VRAM, nên có thể bạn sẽ cần bật lại tính năng này nếu cài thêm mod.</TextureCompression_Tooltip>
+  <TextureCompression_Tooltip>Tắt nén họa tiết sẽ ngốn nhiều VRAM hơn, nhưng giúp họa tiết trông sắc nét hơn một chút ở các khu vực nhiều chi tiết. Chỉ nên tắt tùy chọn này nếu card đồ họa của bạn còn dư nhiều VRAM.\n\nLưu ý rằng một số mod thường tiêu tốn rất nhiều VRAM, nên có thể bạn sẽ cần bật lại tính năng này nếu cài thêm mod.</TextureCompression_Tooltip>
   <!-- EN: Smooth camera jumps -->
   <SmoothCameraJumps>Chuyển cảnh camera mượt</SmoothCameraJumps>
   <!-- EN: When enabled, the camera will quickly pan when focusing on a new location. When disabled, the camera will jump instantly. -->
@@ -177,5 +177,5 @@
   
   <!-- Background image -->
   <!-- EN: Menu background -->
-  <SetBackgroundImage>Hình nền menu</SetBackgroundImage>
+  <SetBackgroundImage>Hình nền menu chính</SetBackgroundImage>
 </LanguageData>

@@ -2,50 +2,50 @@
 <LanguageData>
 
   <!-- EN: Sieging {0} from {1} are assaulting the colony. -->
-  <MessageSiegersAssaulting>Quân vây hãm {0} từ {1} đang tấn công thuộc địa.</MessageSiegersAssaulting>
+  <MessageSiegersAssaulting>{0} từ {1} đã chuyển từ vây hãm sang tấn công thuộc địa.</MessageSiegersAssaulting>
 
   <!-- EN: {0} from {1} are beginning their assault. -->
   <MessageRaidersBeginningAssault>{0} từ {1} đang bắt đầu tấn công.</MessageRaidersBeginningAssault>
   <!-- EN: {0} from {1} have detected you and begun their assault early. -->
   <MessageRaidersDetectedEarlyAssault>{0} từ {1} đã phát hiện ra bạn và tấn công sớm hơn dự kiến.</MessageRaidersDetectedEarlyAssault>
   <!-- EN: {0} from {1} have decided to kidnap who they can and leave. -->
-  <MessageRaidersKidnapping>{0} từ {1} quyết định bắt cóc bất cứ ai có thể và rời đi.</MessageRaidersKidnapping>
+  <MessageRaidersKidnapping>{0} từ {1} sẽ bắt cóc bất cứ ai chúng tóm được rồi rút đi.</MessageRaidersKidnapping>
   <!-- EN: {0} from {1} have decided to steal what they can and leave. -->
-  <MessageRaidersStealing>{0} từ {1} cướp những gì có thể và rời đi.</MessageRaidersStealing>
+  <MessageRaidersStealing>{0} từ {1} sẽ vơ vét được gì hay nấy rồi rút đi.</MessageRaidersStealing>
 
   <!-- EN: The mechanoids sense no more targets and are moving on. -->
-  <MechanoidsMovingOn>Mechanoid không cảm nhận thấy mục tiêu nào nữa và đang rời đi.</MechanoidsMovingOn>
+  <MechanoidsMovingOn>Robot Mechanoid không phát hiện thêm mục tiêu nào và đang rời đi.</MechanoidsMovingOn>
 
   <!-- EN: {0} from {1} have arrived and are attacking! More are on the way and will arrive in {2}. -->
-  <MessageCaravanDetectedRaidArrived>{0} từ {1} đã đến khu vực đoàn lữ hành của bạn và đang tấn công. Còn nhóm nữa đang trên đường và sẽ đến trong {2}.</MessageCaravanDetectedRaidArrived>
+  <MessageCaravanDetectedRaidArrived>{0} từ {1} đã tới và đang tấn công! Quân tiếp viện đang trên đường và sẽ tới sau {2}.</MessageCaravanDetectedRaidArrived>
 
   <!-- EN: {0} from {1} are leaving. -->
   <MessageRaidersLeaving>{0} từ {1} đang rời đi.</MessageRaidersLeaving>
   <!-- EN: {0} from {1} have given up and are leaving. -->
   <MessageRaidersGivenUpLeaving>{0} từ {1} đã bỏ cuộc và đang rời đi.</MessageRaidersGivenUpLeaving>
   <!-- EN: {0} from {1} are satisfied with the damage done and are leaving. -->
-  <MessageRaidersSatisfiedLeaving>{0} từ {1} đã thỏa mãn với những gì đã gây ra cho bạn và đang rời đi.</MessageRaidersSatisfiedLeaving>
+  <MessageRaidersSatisfiedLeaving>{0} từ {1} đã phá phách đủ rồi và đang rút đi.</MessageRaidersSatisfiedLeaving>
 
   <!-- EN: {0} from {1} are fleeing. -->
   <MessageFightersFleeing>{0} từ {1} đang bỏ chạy.</MessageFightersFleeing>
   <!-- EN: Friendly {0} from {1} are leaving. -->
-  <MessageFriendlyFightersLeaving>Đồng minh {0} từ  {1} đang rời đi.</MessageFriendlyFightersLeaving>
+  <MessageFriendlyFightersLeaving>Đồng minh {0} từ {1} đang rời đi.</MessageFriendlyFightersLeaving>
 
   <!-- EN: {0} from {1} are taking a wounded guest. -->
-  <MessageVisitorsTakingWounded>{0} từ {1} đang đưa người bị thương đi.</MessageVisitorsTakingWounded>
+  <MessageVisitorsTakingWounded>{0} từ {1} đang đưa một vị khách bị thương đi.</MessageVisitorsTakingWounded>
   <!-- EN: {0} from {1} have been trapped and are digging out to escape. -->
   <MessageVisitorsTrappedLeaving>{0} từ {1} đã bị kẹt và đang đào đường thoát.</MessageVisitorsTrappedLeaving>
   <!-- EN: {0} from {1} are leaving the map because of dangerous temperature. -->
-  <MessageVisitorsDangerousTemperature>{0} từ {1} đang rời đi khỏi khu vực vì nhiệt độ khắc nghiệt.</MessageVisitorsDangerousTemperature>
+  <MessageVisitorsDangerousTemperature>{0} từ {1} đang rời khu vực vì nhiệt độ nguy hiểm.</MessageVisitorsDangerousTemperature>
   <!-- EN: {0} from {1} are leaving the map because of dangerous weather. -->
-  <MessageVisitorsAnomalousWeather>{0} từ {1} đang rời khỏi bản đồ vì thời tiết nguy hiểm.</MessageVisitorsAnomalousWeather>
+  <MessageVisitorsAnomalousWeather>{0} từ {1} đang rời khu vực vì thời tiết nguy hiểm.</MessageVisitorsAnomalousWeather>
   <!-- EN: {0} from {1} are leaving the map because of dangerous conditions. -->
-  <MessageVisitorsDangerousConditions>{0} từ {1} đang rời khỏi bản đồ vì điều kiện nguy hiểm.</MessageVisitorsDangerousConditions>
+  <MessageVisitorsDangerousConditions>{0} từ {1} đang rời khu vực vì tình hình nguy hiểm.</MessageVisitorsDangerousConditions>
 
   <!-- EN: {0} worn by {1_nameFull} deteriorated away to nothing. -->
-  <MessageWornApparelDeterioratedAway>{0} mặc bởi {1} đã hao mòn đến mức không còn gì để mặc nữa.</MessageWornApparelDeterioratedAway>
+  <MessageWornApparelDeterioratedAway>{0} mà {1_nameFull} đang mặc đã mòn đến mức rã ra.</MessageWornApparelDeterioratedAway>
   <!-- EN: {0} has deteriorated away in storage. -->
-  <MessageDeterioratedAway>{0} đã hao mòn hết trong kho chứa.</MessageDeterioratedAway>
+  <MessageDeterioratedAway>{0} đã hư hỏng hoàn toàn trong kho chứa.</MessageDeterioratedAway>
 
   <!-- EN: {0} has begun. -->
   <MessageSeasonBegun>{0} đã bắt đầu.</MessageSeasonBegun>
@@ -54,7 +54,7 @@
   <MessageShipHasLeftCommsRange>{0} đã rời khỏi tầm liên lạc.</MessageShipHasLeftCommsRange>
 
   <!-- EN: You need a powered orbital trade beacon to trade with a ship. -->
-  <MessageNeedBeaconToTradeWithShip>Bạn cần một đèn hiệu giao thương quỹ đạo được cấp điện để giao dịch với phi thuyền.</MessageNeedBeaconToTradeWithShip>
+  <MessageNeedBeaconToTradeWithShip>Bạn cần đèn hiệu giao thương quỹ đạo có điện để giao dịch với tàu buôn vũ trụ.</MessageNeedBeaconToTradeWithShip>
   <!-- EN: Caller must have the title of {0_label} or higher. -->
   <MessageNeedRoyalTitleToCallWithShip>Người gọi phải có tước hiệu {0_label} trở lên.</MessageNeedRoyalTitleToCallWithShip>
 
@@ -62,7 +62,7 @@
   <MessageConditionCauserDespawned>{0} đã bị phá hủy.</MessageConditionCauserDespawned>
   
   <!-- EN: Bill complete: {0}. -->
-  <MessageBillComplete>Việc hoàn thành: {0}.</MessageBillComplete>
+  <MessageBillComplete>Đã hoàn thành công việc: {0}.</MessageBillComplete>
 
   <!-- EN: {1_label} is fully healed. -->
   <MessageFullyHealed>{1_label} đã bình phục hoàn toàn.</MessageFullyHealed>
@@ -71,111 +71,111 @@
   <MessagePrisonerIsEscaping>Tù nhân {1_labelShort} đang bỏ trốn.</MessagePrisonerIsEscaping>
 
   <!-- EN: {PAWN_labelShort} found no nearby unreserved shells for {GUN_label}. -->
-  <MessageOutOfNearbyShellsFor>{PAWN_labelShort} không tìm thấy quả đạn pháo nào để nạp vào {GUN_label}.</MessageOutOfNearbyShellsFor>
+  <MessageOutOfNearbyShellsFor>{PAWN_labelShort} không tìm thấy đạn pháo chưa bị chiếm dụng ở gần để nạp vào {GUN_label}.</MessageOutOfNearbyShellsFor>
   <!-- EN: {PAWN_labelShort} found no nearby unreserved {FUEL} for {GUN_label}. -->
-  <MessageOutOfNearbyFuelFor>{PAWN_labelShort} không tìm thấy {FUEL} chưa được đặt trước nào gần đó cho {GUN_label}.</MessageOutOfNearbyFuelFor>
+  <MessageOutOfNearbyFuelFor>{PAWN_labelShort} không tìm thấy {FUEL} chưa bị chiếm dụng ở gần để nạp vào {GUN_label}.</MessageOutOfNearbyFuelFor>
 
   <!-- EN: Warning: {ANIMAL_kindBasePlural} have a {1} base chance to attack when harmed. Chance depends on range and hunter stealth stat. -->
-  <MessageAnimalsGoPsychoHunted>CẢNH BÁO: {ANIMAL_kindBasePlural} sẽ nổi điên khi bị săn đuổi ({1} tỷ lệ nếu ở tầm súng trường, tăng lên khi đến gần)</MessageAnimalsGoPsychoHunted>
+  <MessageAnimalsGoPsychoHunted>Cảnh báo: {ANIMAL_kindBasePlural} có tỉ lệ cơ bản {1} quay sang tấn công khi bị thương. Tỉ lệ này phụ thuộc vào khoảng cách và chỉ số độ kín đáo khi săn bắn.</MessageAnimalsGoPsychoHunted>
   <!-- EN: Warning: {ANIMAL_kindBasePlural} may attack upon failed taming attempts ({1} chance). -->
-  <MessageAnimalManhuntsOnTameFailed>CẢNH BÁO: {ANIMAL_kindBasePlural} hay nổi điên khi bị thuần hóa thất bại ({1} cơ hội).</MessageAnimalManhuntsOnTameFailed>
+  <MessageAnimalManhuntsOnTameFailed>Cảnh báo: {ANIMAL_kindBasePlural} có thể quay sang tấn công nếu thuần hóa thất bại (tỉ lệ {1}).</MessageAnimalManhuntsOnTameFailed>
   <!-- EN: Only those with the insect sympathy trait can tame {INSECT_indefinite}. -->
-  <MessageInsectTameDesignated>Chỉ những người có đặc điểm cảm thông với côn trùng mới có thể thuần hóa {INSECT_indefinite}.</MessageInsectTameDesignated>
+  <MessageInsectTameDesignated>Chỉ người có tính cách đồng cảm với côn trùng mới thuần hóa được {INSECT_indefinite}.</MessageInsectTameDesignated>
   <!-- EN: No colonists are assigned to hunt. -->
   <MessageNoHuntersAvailable>Không có cư dân nào được phân công săn bắn.</MessageNoHuntersAvailable>
   <!-- EN: No hunter has a valid hunting weapon. Equip a hunter with a suitable ranged weapon. -->
-  <MessageNoHuntersWithProperWeapon>Không thợ săn nào có vũ khí săn bắn hợp lệ. Hãy trang bị vũ khí tầm xa phù hợp cho một thợ săn.</MessageNoHuntersWithProperWeapon>
+  <MessageNoHuntersWithProperWeapon>Chưa thợ săn nào có vũ khí phù hợp. Hãy trang bị vũ khí tầm xa thích hợp cho một thợ săn.</MessageNoHuntersWithProperWeapon>
 
   <!-- EN: Warning: The {PAWN_labelShort} is hostile and will attack while your colonist tries to tame it. -->
-  <MessageInsectsHostileOnTaming>CẢNH BÁO: {PAWN_labelShort} là thù địch và sẽ tấn công trong khi cư dân của bạn cố gắng chế ngự nó.</MessageInsectsHostileOnTaming>
+  <MessageInsectsHostileOnTaming>Cảnh báo: {PAWN_labelShort} đang thù địch và sẽ tấn công khi cư dân của bạn thử thuần hóa nó.</MessageInsectsHostileOnTaming>
   
   <!-- EN: New recruit -->
-  <LetterLabelMessageRecruitSuccess>Người mới</LetterLabelMessageRecruitSuccess>
+  <LetterLabelMessageRecruitSuccess>Cư dân mới</LetterLabelMessageRecruitSuccess>
   <!-- EN: {RECRUITER_nameFull} successfully recruited {RECRUITEE_nameFull}. -->
-  <MessageRecruitSuccess>{RECRUITER_nameFull} đã chiêu mộ thành công {RECRUITEE_nameFull} ({2} cơ hội).</MessageRecruitSuccess>
+  <MessageRecruitSuccess>{RECRUITER_nameFull} đã chiêu mộ thành công {RECRUITEE_nameFull}.</MessageRecruitSuccess>
   <!-- EN: {RECRUITER_labelShort} successfully tamed {1}. -->
-  <MessageTameSuccess>{RECRUITER_labelShort} đã thuần hóa thành công {1} ({2} cơ hội)</MessageTameSuccess>
+  <MessageTameSuccess>{RECRUITER_labelShort} đã thuần hóa thành công {1}.</MessageTameSuccess>
   <!-- EN: {RECRUITER_labelShort} successfully tamed {1}. It is now called {RECRUITEE_nameFull}. -->
-  <MessageTameAndNameSuccess>{RECRUITER_labelShort} thuần hóa thành công {1} ({2} cơ hội) và đặt tên là {RECRUITEE_objective} {RECRUITEE_nameFull}.</MessageTameAndNameSuccess>
+  <MessageTameAndNameSuccess>{RECRUITER_labelShort} đã thuần hóa thành công {1}. Từ giờ nó có tên là {RECRUITEE_nameFull}.</MessageTameAndNameSuccess>
   <!-- EN: There is no suitable animal pen for {ANIMAL_labelShort}. It will eventually roam away. -->
-  <MessageTameNoSuitablePens>Không có chuồng thú phù hợp cho {ANIMAL_labelShort}. Cuối cùng nó sẽ đi lang thang.</MessageTameNoSuitablePens>
+  <MessageTameNoSuitablePens>Chưa có chuồng phù hợp cho {ANIMAL_labelShort}. Sớm muộn gì nó cũng đi lạc rồi bỏ đi.</MessageTameNoSuitablePens>
   <!-- EN: {RECRUITEE} has joined your colony. -->
-  <MessageRecruitJoinOfferAccepted>{RECRUITEE} đã tham gia thuộc địa của bạn.</MessageRecruitJoinOfferAccepted>
+  <MessageRecruitJoinOfferAccepted>{RECRUITEE} đã gia nhập thuộc địa của bạn.</MessageRecruitJoinOfferAccepted>
 
   <!-- EN: The colony cannot afford this deal. -->
-  <MessageColonyCannotAfford>Thị trấn không thể thực hiện giao dịch này.</MessageColonyCannotAfford>
+  <MessageColonyCannotAfford>Thuộc địa của bạn không đủ khả năng chi trả cho giao dịch này.</MessageColonyCannotAfford>
   <!-- EN: You do not have enough silver ready to trade. -->
-  <MessageColonyNotEnoughSilver>Bạn không có đủ bạc để giao dịch.</MessageColonyNotEnoughSilver>
+  <MessageColonyNotEnoughSilver>Bạn không có đủ bạc sẵn để giao dịch.</MessageColonyNotEnoughSilver>
 
   <!-- EN: Critical alert: {0} -->
   <MessageCriticalAlert>Cảnh báo khẩn: {0}</MessageCriticalAlert>
 
   <!-- EN: Must designate harvestable sufficiently-grown plants. -->
-  <MessageMustDesignateHarvestable>Phải chỉ định thực vật có thể đủ lớn để thu hoạch được.</MessageMustDesignateHarvestable>
+  <MessageMustDesignateHarvestable>Hãy chọn cây đã đủ lớn để thu hoạch.</MessageMustDesignateHarvestable>
   <!-- EN: Must designate wood-yielding, sufficiently-grown plants. -->
-  <MessageMustDesignateHarvestableWood>Phải chỉ định trên cây đã đủ trưởng thành để thu hoạch.</MessageMustDesignateHarvestableWood>
+  <MessageMustDesignateHarvestableWood>Hãy chọn cây lấy gỗ đã đủ lớn để đốn.</MessageMustDesignateHarvestableWood>
   <!-- EN: Prevent cutting is enabled for this plant. -->
-  <MessageMustPlantCuttingForbidden>Cây này đang bật chế độ cấm chặt.</MessageMustPlantCuttingForbidden>
+  <MessageMustPlantCuttingForbidden>Cây này đang bật lệnh Cấm chặt cây.</MessageMustPlantCuttingForbidden>
   <!-- EN: Must designate plants. -->
-  <MessageMustDesignatePlants>Phải chỉ định thực vật.</MessageMustDesignatePlants>
+  <MessageMustDesignatePlants>Hãy chọn cây.</MessageMustDesignatePlants>
   <!-- EN: Must designate haulable items. Some items are always haulable and can't be designated. -->
-  <MessageMustDesignateHaulable>Phải chỉ định trên vật có thể khiên được. Vài vật được tự động mang đi nên không cần chỉ định nó.</MessageMustDesignateHaulable>
+  <MessageMustDesignateHaulable>Hãy chọn vật phẩm có thể vận chuyển. Không thể dùng lệnh Vận chuyển cho vật phẩm luôn được tự động thu gom.</MessageMustDesignateHaulable>
   <!-- EN: Must designate impassable mineable rocks. -->
-  <MessageMustDesignateMineable>Phải chỉ định trên vách đá có thể khai thác được.</MessageMustDesignateMineable>
+  <MessageMustDesignateMineable>Hãy chọn đá chắn lối có thể khai khoáng.</MessageMustDesignateMineable>
   <!-- EN: Must designate huntable animals. -->
-  <MessageMustDesignateHuntable>Phải chỉ định trên con vật có thể săn được.</MessageMustDesignateHuntable>
+  <MessageMustDesignateHuntable>Hãy chọn động vật có thể săn.</MessageMustDesignateHuntable>
   <!-- EN: Must designate tameable animals. -->
-  <MessageMustDesignateTameable>Phải chỉ định trên con vật có thể thuần hóa được.</MessageMustDesignateTameable>
+  <MessageMustDesignateTameable>Hãy chọn động vật có thể thuần hóa.</MessageMustDesignateTameable>
   <!-- EN: Must designate abandoned claimable structures or items. -->
-  <MessageMustDesignateClaimable>Phải chỉ định công trình nhân tạo của người khác.</MessageMustDesignateClaimable>
+  <MessageMustDesignateClaimable>Hãy chọn công trình hoặc vật phẩm bỏ hoang có thể tiếp quản.</MessageMustDesignateClaimable>
   <!-- EN: Must designate paintable buildings not already painted {0_label}. -->
-  <MessageMustDesignatePaintableBuildings>Phải chỉ định các tòa nhà có thể sơn chưa sơn {0_label}.</MessageMustDesignatePaintableBuildings>
+  <MessageMustDesignatePaintableBuildings>Hãy chọn công trình có thể sơn và chưa có màu {0_label}.</MessageMustDesignatePaintableBuildings>
   <!-- EN: Must designate paintable floors which are not already painted {0_label}. -->
-  <MessageMustDesignatePaintableFloors>Phải chỉ định các tầng có thể sơn được chưa sơn {0_label}.</MessageMustDesignatePaintableFloors>
+  <MessageMustDesignatePaintableFloors>Hãy chọn sàn có thể sơn và chưa có màu {0_label}.</MessageMustDesignatePaintableFloors>
   <!-- EN: Must designate painted buildings or floors. -->
-  <MessageMustDesignatePainted>Phải chỉ định các tòa nhà hoặc sàn nhà được sơn.</MessageMustDesignatePainted>
+  <MessageMustDesignatePainted>Hãy chọn công trình hoặc sàn đã sơn.</MessageMustDesignatePainted>
   <!-- EN: You must defeat a mech cluster before you can deconstruct it. -->
-  <MessageMustDesignateDeconstructibleMechCluster>Bạn phải đánh bại cụm cỗ máy cơ trước khi bạn có thể phân giải cấu trúc nó.</MessageMustDesignateDeconstructibleMechCluster>
+  <MessageMustDesignateDeconstructibleMechCluster>Bạn phải đánh bại cụm robot Mechanoid thì mới tháo dỡ được.</MessageMustDesignateDeconstructibleMechCluster>
   <!-- EN: Must designate rough stone surfaces. -->
-  <MessageMustDesignateSmoothableSurface>Phải chỉ định ở mặt đá gồ ghễ.</MessageMustDesignateSmoothableSurface>
+  <MessageMustDesignateSmoothableSurface>Hãy chọn bề mặt đá thô.</MessageMustDesignateSmoothableSurface>
   <!-- EN: Must designate rough stone terrain. -->
-  <MessageMustDesignateSmoothableFloor>Phải chỉ định địa hình đá thô.</MessageMustDesignateSmoothableFloor>
+  <MessageMustDesignateSmoothableFloor>Hãy chọn nền đá thô.</MessageMustDesignateSmoothableFloor>
   <!-- EN: Must designate rough stone wall. -->
-  <MessageMustDesignateSmoothableWall>Phải chỉ định tường đá thô.</MessageMustDesignateSmoothableWall>
+  <MessageMustDesignateSmoothableWall>Hãy chọn tường đá thô.</MessageMustDesignateSmoothableWall>
   <!-- EN: Nothing can remove thick roofs. -->
-  <MessageNothingCanRemoveThickRoofs>Không thể dỡ được mái nhà (dày).</MessageNothingCanRemoveThickRoofs>
+  <MessageNothingCanRemoveThickRoofs>Không thể tháo dỡ trần đá dày.</MessageNothingCanRemoveThickRoofs>
   <!-- EN: This is already in storage and will be moved to high-priority storage as necessary. -->
-  <MessageAlreadyInStorage>Đây đã là kho chứa và sẽ chuyển sang độ ưu tiên cao hơn nếu cần thiết.</MessageAlreadyInStorage>
+  <MessageAlreadyInStorage>Vật này đã ở trong kho và sẽ được chuyển tới kho có độ ưu tiên cao hơn khi cần.</MessageAlreadyInStorage>
   <!-- EN: Must designate corpse or downed character with strippable apparel. -->
-  <MessageMustDesignateStrippable>Phải chỉ định trên xác chết hoặc người đã ngã gục có thể lột đồ.</MessageMustDesignateStrippable>
+  <MessageMustDesignateStrippable>Hãy chọn xác chết hoặc người đã gục ngã còn trang phục để lột đồ.</MessageMustDesignateStrippable>
   <!-- EN: Must designate tame animal that belongs to the colony. -->
-  <MessageMustDesignateSlaughterable>Phải chỉ định vật nuôi của thị trấn.</MessageMustDesignateSlaughterable>
+  <MessageMustDesignateSlaughterable>Hãy chọn vật nuôi đã thuần hóa của thuộc địa.</MessageMustDesignateSlaughterable>
   <!-- EN: Must designate full graves or containers. -->
-  <MessageMustDesignateOpenable>Phải chỉ định ở mộ hoặc kén ngủ.</MessageMustDesignateOpenable>
+  <MessageMustDesignateOpenable>Hãy chọn mộ hoặc vật chứa có đồ bên trong.</MessageMustDesignateOpenable>
   <!-- EN: Must designate unforbidden items. -->
-  <MessageMustDesignateForbiddable>Phải chỉ định vật bình thường.</MessageMustDesignateForbiddable>
+  <MessageMustDesignateForbiddable>Hãy chọn vật phẩm đang cho phép.</MessageMustDesignateForbiddable>
   <!-- EN: Must designate forbidden items. -->
-  <MessageMustDesignateUnforbiddable>Phải chỉ định vật bị cấm.</MessageMustDesignateUnforbiddable>
+  <MessageMustDesignateUnforbiddable>Hãy chọn vật phẩm đang cấm.</MessageMustDesignateUnforbiddable>
   <!-- EN: Cannot claim {CLAIMABLE_labelShort} while there are combat-capable {THREAT_factionPawnsPlural} nearby. -->
-  <MessageCannotClaimWhenPawnThreatsAreNear>Không thể chiếm {CLAIMABLE_labelShort} khi có {THREAT_factionPawnsPlural} còn khả năng chiến đấu ở gần.</MessageCannotClaimWhenPawnThreatsAreNear>
+  <MessageCannotClaimWhenPawnThreatsAreNear>Không thể tiếp quản {CLAIMABLE_labelShort} khi còn {THREAT_factionPawnsPlural} có khả năng chiến đấu ở gần.</MessageCannotClaimWhenPawnThreatsAreNear>
   <!-- EN: Cannot adopt {CLAIMABLE_labelShort} while there are combat-capable {THREAT_factionPawnsPlural} nearby. -->
   <MessageCannotAdoptWhilePawnThreatsAreNear>Không thể thu nhận {CLAIMABLE_labelShort} khi có {THREAT_factionPawnsPlural} còn khả năng chiến đấu ở gần.</MessageCannotAdoptWhilePawnThreatsAreNear>
   <!-- EN: Cannot claim {CLAIMABLE_labelShort} while there is {THREAT} nearby. -->
-  <MessageCannotClaimWhenThreatsAreNear>Không thể yêu cầu {CLAIMABLE_labelShort} trong khi có {THREAT_factionPawnsPlural} có khả năng chiến đấu ở gần.</MessageCannotClaimWhenThreatsAreNear>
+  <MessageCannotClaimWhenThreatsAreNear>Không thể tiếp quản {CLAIMABLE_labelShort} khi có {THREAT} ở gần.</MessageCannotClaimWhenThreatsAreNear>
   <!-- EN: Cannot adopt {CLAIMABLE_labelShort} while there is {THREAT} nearby. -->
-  <MessageCannotAdoptWhileThreatsAreNear>Không thể chọn {CLAIMABLE_labelShort} trong khi có {THREAT_factionPawnsPlural} có khả năng chiến đấu ở gần.</MessageCannotAdoptWhileThreatsAreNear>
+  <MessageCannotAdoptWhileThreatsAreNear>Không thể thu nhận {CLAIMABLE_labelShort} khi có {THREAT} ở gần.</MessageCannotAdoptWhileThreatsAreNear>
   <!-- EN: Cannot remove foundation that supports a building. -->
-  <MessageCannotRemoveSupportingFoundation>Không thể dỡ móng đang chống đỡ một công trình.</MessageCannotRemoveSupportingFoundation>
+  <MessageCannotRemoveSupportingFoundation>Không thể tháo dỡ nền móng đang đỡ công trình.</MessageCannotRemoveSupportingFoundation>
 
   <!-- EN: {1_labelShort} has refused to be arrested! -->
-  <MessageRefusedArrest>{1_labelShort} không chịu bị bắt giam!</MessageRefusedArrest>
+  <MessageRefusedArrest>{1_labelShort} chống cự khi bị bắt giữ!</MessageRefusedArrest>
   
   <!-- EN: There are no medical beds available. -->
   <MessageNoMedicalBeds>Không có giường y tế nào trống cả.</MessageNoMedicalBeds>
   <!-- EN: There are no animal beds available. -->
-  <MessageNoAnimalBeds>Không có đệm thú nào trống cả.</MessageNoAnimalBeds>
+  <MessageNoAnimalBeds>Không còn giường thú nuôi nào trống.</MessageNoAnimalBeds>
   <!-- EN: Warning: {PAWN_nameDef}'s medicine restriction ({RESTRICTIONLABEL}) prevents doing this operation. Consider changing {PAWN_possessive} medicine restriction. -->
-  <MessageWarningNoMedicineForRestriction>Cảnh báo: Hạn chế về thuốc của {PAWN_nameDef} ({RESTRICTIONLABEL}) ngăn cản việc thực hiện thao tác này. Cân nhắc thay đổi quy định hạn chế về thuốc {PAWN_possessive}.</MessageWarningNoMedicineForRestriction>
+  <MessageWarningNoMedicineForRestriction>Cảnh báo: Mức thuốc cho phép của {PAWN_nameDef} ({RESTRICTIONLABEL}) không đủ để tiến hành ca phẫu thuật này. Bạn có thể điều chỉnh mức thuốc cho phép {PAWN_possessive}.</MessageWarningNoMedicineForRestriction>
   
   <!-- EN: {PAWN_labelShort} has died. Cause: {1}. -->
   <PawnDiedBecauseOf>{PAWN_labelShort} đã chết do {1}.</PawnDiedBecauseOf>
@@ -183,10 +183,10 @@
   <PawnDied>{1_labelShort} đã chết.</PawnDied>
 
   <!-- EN: {1_label} is no longer incapable of walking. -->
-  <MessageNoLongerDowned>{1_label} không còn ngã gục nữa.</MessageNoLongerDowned>
+  <MessageNoLongerDowned>{1_label} đã đi lại được.</MessageNoLongerDowned>
 
   <!-- EN: {1_labelShort} has collapsed due to extreme exhaustion. -->
-  <MessageInvoluntarySleep>{1_labelShort} đã bất tỉnh vì quá kiệt sức.</MessageInvoluntarySleep>
+  <MessageInvoluntarySleep>{1_labelShort} đã gục xuống vì quá kiệt sức.</MessageInvoluntarySleep>
 
   <!-- EN: This operation will anger {0}. -->
   <MessageMedicalOperationWillAngerFaction>Ca phẫu thuật này sẽ làm {0} nổi giận.</MessageMedicalOperationWillAngerFaction>
@@ -194,295 +194,295 @@
   <!-- EN: {PAWN_nameDef} is pregnant! -->
   <MessageAnimalIsPregnant>{PAWN_nameDef} đang mang thai!</MessageAnimalIsPregnant>
   <!-- EN: {0} has miscarried due to starvation. -->
-  <MessageMiscarriedStarvation>{0} đã sẩy thai vì bị bỏ đói.</MessageMiscarriedStarvation>
+  <MessageMiscarriedStarvation>{0} bị sảy thai vì đói lả.</MessageMiscarriedStarvation>
   <!-- EN: {0} has miscarried due to poor health. -->
-  <MessageMiscarriedPoorHealth>{0} đã sẩy thai vì sức khỏe yếu.</MessageMiscarriedPoorHealth>
+  <MessageMiscarriedPoorHealth>{0} bị sảy thai vì sức khỏe yếu.</MessageMiscarriedPoorHealth>
   <!-- EN: {0} has given birth. -->
-  <MessageGaveBirth>{0} đã hạ sinh.</MessageGaveBirth>
+  <MessageGaveBirth>{0} đã sinh con.</MessageGaveBirth>
   
   <!-- EN: {PAWN_labelShort} won't be able to use the psylink while {PAWN_pronoun} has zero psychic sensitivity. -->
-  <MessagePsylinkNoSensitivity>{PAWN_labelShort} sẽ không thể sử dụng liên kết tâm linh khi {PAWN_pronoun} có độ nhạy tâm linh bằng không.</MessagePsylinkNoSensitivity>
+  <MessagePsylinkNoSensitivity>{PAWN_labelShort} không thể dùng liên kết tâm linh khi độ nhạy tâm linh của {PAWN_pronoun} bằng 0.</MessagePsylinkNoSensitivity>
   <!-- EN: {PAWN_labelShort} has lost a {1} implant level due to {2}. -->
-  <MessageLostImplantLevelFromHediff>{PAWN_labelShort} đã mất cấp độ cấy ghép {1} do {2}.</MessageLostImplantLevelFromHediff>
+  <MessageLostImplantLevelFromHediff>{PAWN_labelShort} bị giảm một cấp ở bộ phận cấy ghép {1} do {2}.</MessageLostImplantLevelFromHediff>
   <!-- EN: {PAWN_labelShort} has suffered {1} points of brain damage due to {2}. -->
-  <MessageReceivedBrainDamageFromHediff>{PAWN_labelShort} đã bị tổn thương não {1} do {2}.</MessageReceivedBrainDamageFromHediff>
+  <MessageReceivedBrainDamageFromHediff>{PAWN_labelShort} bị {1} điểm tổn thương não do {2}.</MessageReceivedBrainDamageFromHediff>
   <!-- EN: {PAWN_labelShort} has exceeded the normal limit of neural heat. -->
-  <MessageWentOverPsychicEntropyLimit>{PAWN_labelShort} đã vượt quá giới hạn an toàn của nhiệt thần kinh.</MessageWentOverPsychicEntropyLimit>
+  <MessageWentOverPsychicEntropyLimit>Nhiệt thần kinh của {PAWN_labelShort} đã vượt giới hạn bình thường.</MessageWentOverPsychicEntropyLimit>
 
   <!-- EN: No handler capable of taming {ANIMAL_kindBase} (requires level {1} in {2}, best capable handler {HANDLER_labelShort} has {4}). -->
-  <MessageNoHandlerSkilledEnough>Không thợ nuôi thú nào có thể thuần hóa {ANIMAL_kindBase} (yêu cầu cấp {1} ở kĩ năng {2}, người cao nhất là {HANDLER_labelShort} ở cấp độ {4})</MessageNoHandlerSkilledEnough>
+  <MessageNoHandlerSkilledEnough>Chưa có dân chăn nuôi nào đủ trình độ thuần hóa {ANIMAL_kindBase} (cần kỹ năng {2} cấp {1}, người giỏi nhất là {HANDLER_labelShort} ở cấp {4}).</MessageNoHandlerSkilledEnough>
   
   <!-- EN: {EATEN_labelShort} has been eaten by {PREDATOR}. -->
-  <MessageEatenByPredator>{EATEN_labelShort} đã bị nuốt chửng bởi {PREDATOR}.</MessageEatenByPredator>
+  <MessageEatenByPredator>{PREDATOR} đã ăn thịt {EATEN_labelShort}.</MessageEatenByPredator>
   <!-- EN: {PREY_labelShort} is being attacked by {PREDATOR}! -->
-  <MessageAttackedByPredator>{PREY_labelShort} đã bị tấn công bởi {PREDATOR}!</MessageAttackedByPredator>
+  <MessageAttackedByPredator>{PREDATOR} đang tấn công {PREY_labelShort}!</MessageAttackedByPredator>
 
   <!-- EN: {PAWN_labelShort} has started to roam away! {PAWN_pronoun} will leave the map unless an animal handler ropes {PAWN_objective} back to a pen. -->
-  <MessageRoamerLeaving>{PAWN_labelShort} đã bắt đầu chuyển vùng! {PAWN_pronoun} sẽ rời khỏi bản đồ trừ khi người xử lý động vật buộc {PAWN_objective} trở lại chuồng.</MessageRoamerLeaving>
+  <MessageRoamerLeaving>{PAWN_labelShort} đang bỏ đi! {PAWN_pronoun} sẽ rời khu vực nếu dân chăn nuôi không dùng dây dắt {PAWN_objective} về chuồng.</MessageRoamerLeaving>
 
   <!-- EN: A bug hive has reproduced itself. -->
-  <MessageHiveReproduced>Một ổ bọ đã tự sản sinh.</MessageHiveReproduced>
+  <MessageHiveReproduced>Một tổ bọ đã sinh thêm tổ mới.</MessageHiveReproduced>
   
   <!-- EN: The trade caravan from {0} is leaving. -->
-  <MessageTraderCaravanLeaving>Thương nhân từ {0} đang rời đi.</MessageTraderCaravanLeaving>
+  <MessageTraderCaravanLeaving>Đoàn lữ hành từ {0} đang rời đi.</MessageTraderCaravanLeaving>
   <!-- EN: The trade caravan from {0} has been dismissed. -->
-  <MessageTraderCaravanDismissed>Đoàn thương nhân từ {0} đã bị yêu cầu rời đi.</MessageTraderCaravanDismissed>
+  <MessageTraderCaravanDismissed>Đoàn lữ hành từ {0} đã được yêu cầu rời đi.</MessageTraderCaravanDismissed>
 
   <!-- EN: {1_labelShort} is dead. -->
   <MessageCantSelectDeadPawn>{1_labelShort} đã chết.</MessageCantSelectDeadPawn>
   <!-- EN: {1_labelShort} is off the map. -->
-  <MessageCantSelectOffMapPawn>{1_labelShort} đã rời khỏi khu vực.</MessageCantSelectOffMapPawn>
+  <MessageCantSelectOffMapPawn>{1_labelShort} đang ở ngoài bản đồ.</MessageCantSelectOffMapPawn>
   
   <!-- EN: {PAWN1_labelShort} started a social fight with {PAWN2_labelShort}. -->
-  <MessageSocialFight>{PAWN1_labelShort} đang đánh nhau với {PAWN2_labelShort}.</MessageSocialFight>
+  <MessageSocialFight>{PAWN1_labelShort} đã lao vào đánh nhau với {PAWN2_labelShort}.</MessageSocialFight>
   
   <!-- EN: Colonists are gathering to celebrate {PAWN1_labelShort} and {PAWN2_labelShort}'s marriage. -->
-  <MessageNewMarriageCeremony>Mọi người đang tụ tập để tham dự lễ cưới của {PAWN1_labelShort} và {PAWN2_labelShort}.</MessageNewMarriageCeremony>
+  <MessageNewMarriageCeremony>Cư dân đang tụ họp để dự hôn lễ của {PAWN1_labelShort} và {PAWN2_labelShort}.</MessageNewMarriageCeremony>
   <!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} are beginning their marriage ceremony! -->
-  <MessageMarriageCeremonyStarts>{PAWN1_labelShort} và {PAWN2_labelShort} đang bắt đầu lễ cưới!</MessageMarriageCeremonyStarts>
+  <MessageMarriageCeremonyStarts>{PAWN1_labelShort} và {PAWN2_labelShort} đang bắt đầu hôn lễ!</MessageMarriageCeremonyStarts>
   <!-- EN: The marriage ceremony for {PAWN1_labelShort} and {PAWN2_labelShort} has been called off. -->
-  <MessageMarriageCeremonyCalledOff>Lễ cưới của {PAWN1_labelShort} và {PAWN2_labelShort} đã bị hủy.</MessageMarriageCeremonyCalledOff>
+  <MessageMarriageCeremonyCalledOff>Hôn lễ của {PAWN1_labelShort} và {PAWN2_labelShort} đã bị hủy.</MessageMarriageCeremonyCalledOff>
   <!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} have married. Colonists are now celebrating the occasion. -->
-  <MessageNewlyMarried>{PAWN1_labelShort} và {PAWN2_labelShort} đã kết hôn. Mọi người đang chúc phúc cho cả 2.</MessageNewlyMarried>
+  <MessageNewlyMarried>{PAWN1_labelShort} và {PAWN2_labelShort} đã kết hôn. Cư dân đang ăn mừng.</MessageNewlyMarried>
   <!-- EN: The marriage ceremony for {PAWN1_labelShort} and {PAWN2_labelShort} has finished. -->
-  <MessageMarriageCeremonyAfterPartyFinished>Buổi kết hôn của {PAWN1_labelShort} và {PAWN2_labelShort} đã kết thúc.</MessageMarriageCeremonyAfterPartyFinished>
+  <MessageMarriageCeremonyAfterPartyFinished>Hôn lễ của {PAWN1_labelShort} và {PAWN2_labelShort} đã kết thúc.</MessageMarriageCeremonyAfterPartyFinished>
   
   <!-- EN: {HUMAN_labelShort} and {ANIMAL_labelShort} have formed a bond. -->
-  <MessageNewBondRelation>{HUMAN_labelShort} và {ANIMAL_labelShort} đà hình thành tình cảm liên kết.</MessageNewBondRelation>
+  <MessageNewBondRelation>{HUMAN_labelShort} và {ANIMAL_labelShort} đã trở nên gắn bó.</MessageNewBondRelation>
   <!-- EN: {HUMAN_labelShort} and {1} have formed a bond. {HUMAN_labelShort} has named {ANIMAL_objective} {ANIMAL_nameFull}. -->
-  <MessageNewBondRelationNewName>{HUMAN_labelShort} và {1} đà hình thành tình cảm liên kết. {HUMAN_labelShort} đã đặt tên cho {ANIMAL_objective} là {ANIMAL_nameFull}.</MessageNewBondRelationNewName>
+  <MessageNewBondRelationNewName>{HUMAN_labelShort} và {1} đã trở nên gắn bó. {HUMAN_labelShort} đã đặt tên cho {ANIMAL_objective} là {ANIMAL_nameFull}.</MessageNewBondRelationNewName>
   
   <!-- EN: {ANIMAL} has had a mental break because of {HUMAN_labelShort}'s death. -->
   <MessageBondedAnimalMentalBreak>{ANIMAL} đã bị suy sụp tinh thần vì cái chết của {HUMAN_labelShort}.</MessageBondedAnimalMentalBreak>
   <!-- EN: {ANIMAL_kindIndef} named {ANIMAL_label} has had a mental break because of {HUMAN_labelShort}'s death. -->
   <MessageNamedBondedAnimalMentalBreak>{ANIMAL_kindIndef} tên {ANIMAL_label} đã bị suy sụp tinh thần vì cái chết của {HUMAN_labelShort}.</MessageNamedBondedAnimalMentalBreak>
   <!-- EN: {0} animals have a mental break because of {HUMAN_labelShort}'s death. -->
-  <MessageBondedAnimalsMentalBreak>{0} động vật đã bị suy sụp tinh thần vì cái chết của {HUMAN_labelShort}.</MessageBondedAnimalsMentalBreak>
+  <MessageBondedAnimalsMentalBreak>{0} con vật đã suy sụp tinh thần vì {HUMAN_labelShort} qua đời.</MessageBondedAnimalsMentalBreak>
   
   <!-- EN: {SURGEON_labelShort} has successfully removed {PATIENT_labelShort}'s {HEDIFF}. -->
-  <MessageSuccessfullyRemovedHediff>{SURGEON_labelShort} đã lấy thành công {HEDIFF} của {PATIENT_labelShort}.</MessageSuccessfullyRemovedHediff>
+  <MessageSuccessfullyRemovedHediff>{SURGEON_labelShort} đã loại bỏ thành công {HEDIFF} cho {PATIENT_labelShort}.</MessageSuccessfullyRemovedHediff>
   
   <!-- EN: Chunks of a spacecraft have impacted nearby. You can deconstruct them to yield resources. -->
-  <MessageShipChunkDrop>Có mảnh phi thuyền rơi gần đây. Bạn có thể phá hủy nó để thu lại tài nguyên.</MessageShipChunkDrop>
+  <MessageShipChunkDrop>Mảnh vỡ phi thuyền vừa rơi xuống gần đây. Bạn có thể tháo dỡ chúng để lấy tài nguyên.</MessageShipChunkDrop>
 
   <!-- EN: Some items cannot be traded because of:  -->
-  <MessageCannotSellItemsReason>Một vài vật phẩm không thể trao đổi vì:</MessageCannotSellItemsReason>
+  <MessageCannotSellItemsReason>Một số vật phẩm không thể giao dịch vì: </MessageCannotSellItemsReason>
 
   <!-- EN: {WORKER_labelShort} failed while constructing a {0}. Some resources have been wasted. -->
-  <MessageConstructionFailed>{WORKER_labelShort} thất bại trong lúc xây dựng {0}. Một ít tài nguyên đã bị thất thoát.</MessageConstructionFailed>
+  <MessageConstructionFailed>{WORKER_labelShort} làm hỏng việc khi xây {0}, khiến một phần tài nguyên bị phí mất.</MessageConstructionFailed>
 
   <!-- EN: Screenshot saved as: {0} -->
-  <MessageScreenshotSavedAs>Lưu ảnh chụp dưới tên: {0}</MessageScreenshotSavedAs>
+  <MessageScreenshotSavedAs>Ảnh chụp màn hình đã lưu thành: {0}</MessageScreenshotSavedAs>
   
   <!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} are no longer social fighting. -->
-  <MessageNoLongerSocialFighting>{PAWN1_labelShort} và {PAWN2_labelShort} không còn "bụp" nhau nữa.</MessageNoLongerSocialFighting>
+  <MessageNoLongerSocialFighting>{PAWN1_labelShort} và {PAWN2_labelShort} đã thôi đánh nhau.</MessageNoLongerSocialFighting>
   
   <!-- EN: {2_labelShort} is no longer binging on {1}. -->
-  <MessageNoLongerBingingOnDrug>{2_labelShort} không còn ham {1} nữa.</MessageNoLongerBingingOnDrug>
+  <MessageNoLongerBingingOnDrug>{2_labelShort} đã qua cơn dùng {1} vô độ.</MessageNoLongerBingingOnDrug>
 
   <!-- EN: {PAWN_labelShort} is no longer on an insulting spree against {TARGET_label}. -->
-  <MessageNoLongerOnTargetedInsultingSpree>{PAWN_labelShort} không còn chỉ trích {TARGET_label} nữa.</MessageNoLongerOnTargetedInsultingSpree>
+  <MessageNoLongerOnTargetedInsultingSpree>{PAWN_labelShort} đã thôi buông lời xúc phạm {TARGET_label}.</MessageNoLongerOnTargetedInsultingSpree>
 
   <!-- EN: {1_label} has rotted away in storage. -->
-  <MessageRottedAwayInStorage>{1_label} trong kho đã hư.</MessageRottedAwayInStorage>
+  <MessageRottedAwayInStorage>{1_label} đã thối rữa hoàn toàn trong kho.</MessageRottedAwayInStorage>
   
   <!-- EN: {PAWN_labelShort} has gotten food poisoning from: {FOOD_labelShort}. Cause: {2}. -->
-  <MessageFoodPoisoning>{PAWN_labelShort} đã ngộ độc thực phẩm từ: {FOOD_labelShort}. Bởi: {2}.</MessageFoodPoisoning>
+  <MessageFoodPoisoning>{PAWN_labelShort} bị ngộ độc thực phẩm sau khi ăn {FOOD_labelShort}. Nguyên nhân: {2}.</MessageFoodPoisoning>
   
   <!-- EN: {0} has been removed from the caravan. -->
   <MessagePawnLostWhileFormingCaravan>{0} đã bị rút khỏi đoàn lữ hành.</MessagePawnLostWhileFormingCaravan>
   <!-- EN: The caravan formation process has been terminated. -->
-  <MessagePawnLostWhileFormingCaravan_AllLost>Quá trình tập hợp đoàn đã bị hủy.</MessagePawnLostWhileFormingCaravan_AllLost>
+  <MessagePawnLostWhileFormingCaravan_AllLost>Việc tập hợp đoàn lữ hành đã bị hủy.</MessagePawnLostWhileFormingCaravan_AllLost>
   <!-- EN: No colonist capable of forming caravan. The caravan formation process has been terminated. -->
-  <MessageForceSendingCaravan_AllLost>Không có cư dân nào đủ khả năng lập đoàn lữ hành. Quá trình lập đoàn lữ hành đã bị hủy.</MessageForceSendingCaravan_AllLost>
+  <MessageForceSendingCaravan_AllLost>Không còn cư dân nào có thể tập hợp đoàn lữ hành. Việc tập hợp đã bị hủy.</MessageForceSendingCaravan_AllLost>
   <!-- EN: The caravan formation process will continue when everyone recovers from their mental break. -->
-  <MessageCaravanFormationPaused>Quá trình lập đoàn lữ hành sẽ tiếp tục khi mọi người hồi phục khỏi cơn suy sụp tinh thần.</MessageCaravanFormationPaused>
+  <MessageCaravanFormationPaused>Đoàn lữ hành sẽ tập hợp tiếp khi mọi người hồi phục sau cơn suy sụp tinh thần.</MessageCaravanFormationPaused>
   <!-- EN: Your colonists will now continue forming a caravan. -->
-  <MessageCaravanFormationUnpaused>Dân của bạn sẽ tiếp tục tập hợp thành đoàn vận chuyển.</MessageCaravanFormationUnpaused>
+  <MessageCaravanFormationUnpaused>Cư dân sẽ tiếp tục tập hợp đoàn lữ hành.</MessageCaravanFormationUnpaused>
   
   <!-- EN: One of the caravan members has had a mental break. -->
   <MessageCaravanMemberHasExtremeMentalBreak>Một thành viên trong đoàn lữ hành đã bị suy sụp tinh thần.</MessageCaravanMemberHasExtremeMentalBreak>
   
   <!-- EN: Warning: It can take a very long time to generate an entire planet. -->
-  <MessageMaxPlanetCoveragePerformanceWarning>CẢNH BÁO: Sẽ mất khá lâu để tạo ra cả hành tinh này.</MessageMaxPlanetCoveragePerformanceWarning>
+  <MessageMaxPlanetCoveragePerformanceWarning>Cảnh báo: Tạo toàn bộ hành tinh có thể mất rất nhiều thời gian.</MessageMaxPlanetCoveragePerformanceWarning>
 
   <!-- EN: {0} has died because of cold. -->
   <MessagePlantDiedOfCold>{0} đã chết vì lạnh.</MessagePlantDiedOfCold>
   <!-- EN: {0} has died from rotting due to being left unharvested. -->
-  <MessagePlantDiedOfRot_LeftUnharvested>{0} đã thối rữa vì không thu hoạch khi đã chín.</MessagePlantDiedOfRot_LeftUnharvested>
+  <MessagePlantDiedOfRot_LeftUnharvested>{0} đã thối rữa vì để quá lâu mà chưa thu hoạch.</MessagePlantDiedOfRot_LeftUnharvested>
   <!-- EN: {0} has died due to being exposed to light. -->
-  <MessagePlantDiedOfRot_ExposedToLight>{0} đã chết vì tiếp xúc với ánh sáng.</MessagePlantDiedOfRot_ExposedToLight>
+  <MessagePlantDiedOfRot_ExposedToLight>{0} đã chết vì bị chiếu sáng.</MessagePlantDiedOfRot_ExposedToLight>
   <!-- EN: {0} has died from rotting. -->
-  <MessagePlantDiedOfRot>{0} đã chết vì mục rữa.</MessagePlantDiedOfRot>
+  <MessagePlantDiedOfRot>{0} đã chết vì thối rữa.</MessagePlantDiedOfRot>
   <!-- EN: {0} has died because of poison. -->
   <MessagePlantDiedOfPoison>{0} đã chết vì nhiễm độc.</MessagePlantDiedOfPoison>
   <!-- EN: {1_label} has died because of blight. -->
   <MessagePlantDiedOfBlight>{1_label} đã chết vì bệnh cháy lá.</MessagePlantDiedOfBlight>
 
   <!-- EN: {1_labelShort} is being burned by superheated air! -->
-  <MessagePawnBeingBurned>{1_labelShort} đã bị thiêu cháy bởi không khí cực nóng.</MessagePawnBeingBurned>
+  <MessagePawnBeingBurned>Không khí nóng bỏng đang thiêu đốt {1_labelShort}!</MessagePawnBeingBurned>
 
   <!-- EN: {INGESTER} has accidentally overdosed while consuming {DRUG_labelShort}! -->
-  <MessageAccidentalOverdose>{INGESTER} đã vô tình dùng quá liều khi sử dụng {DRUG_labelShort}!.</MessageAccidentalOverdose>
+  <MessageAccidentalOverdose>{INGESTER} đã lỡ dùng {DRUG_labelShort} quá liều!</MessageAccidentalOverdose>
   
   <!-- EN: {0} has arrived at its destination. -->
   <MessageCaravanArrivedAtDestination>{0} đã đến đích.</MessageCaravanArrivedAtDestination>
   
   <!-- EN: {1_labelShort} has left the area and formed a caravan. -->
-  <MessagePawnLeftMapAndCreatedCaravan>{1_labelShort} đã rời khu vực và tập hợp thành một đoàn vận chuyển.</MessagePawnLeftMapAndCreatedCaravan>
+  <MessagePawnLeftMapAndCreatedCaravan>{1_labelShort} đã rời khu vực và tập hợp một đoàn lữ hành.</MessagePawnLeftMapAndCreatedCaravan>
   <!-- EN: Your animals are moving to join it. -->
-  <MessagePawnLeftMapAndCreatedCaravan_AnimalsWantToJoin>Thú nuôi của bạn đang di chuyển và tham gia vào.</MessagePawnLeftMapAndCreatedCaravan_AnimalsWantToJoin>
+  <MessagePawnLeftMapAndCreatedCaravan_AnimalsWantToJoin>Vật nuôi của bạn đang đi theo để nhập đoàn.</MessagePawnLeftMapAndCreatedCaravan_AnimalsWantToJoin>
   
   <!-- EN: You have successfully settled in a new area. -->
-  <MessageSettledInExistingMap>Bạn đã định cư ở chỗ mới.</MessageSettledInExistingMap>
+  <MessageSettledInExistingMap>Bạn đã định cư thành công ở khu vực mới.</MessageSettledInExistingMap>
   
   <!-- EN: {PAWN_labelShort}'s {2} has healed. Cause: {0} -->
-  <MessagePermanentWoundHealed>{2} của {PAWN_labelShort} đã lành do: {0}.</MessagePermanentWoundHealed>
+  <MessagePermanentWoundHealed>{2} của {PAWN_labelShort} đã lành. Nguyên nhân: {0}</MessagePermanentWoundHealed>
   
   <!-- EN: [PAWN_nameDef] has recovered and decided to leave. -->
   <MessageRescueeDidntJoin>[PAWN_nameDef] đã hồi phục và quyết định rời đi.</MessageRescueeDidntJoin>
   
   <!-- EN: Some transport pods are unreachable. -->
-  <MessageTransporterUnreachable>Một vài kén vận chuyển không thể tương tác được.</MessageTransporterUnreachable>
+  <MessageTransporterUnreachable>Không có lối đi tới một số khoang vận chuyển.</MessageTransporterUnreachable>
   <!-- EN: All pod launchers connected to the selected transport pods must be adjacent. -->
-  <MessageTransportersNotAdjacent>Tất cả các bệ phóng phải nằm cạnh kén vận chuyển.</MessageTransportersNotAdjacent>
+  <MessageTransportersNotAdjacent>Tất cả bệ phóng nối với các khoang vận chuyển đã chọn phải nằm liền kề nhau.</MessageTransportersNotAdjacent>
   
   <!-- EN: The loading process has been canceled because one of the transport pods has been destroyed. -->
-  <MessageTransportersLoadCanceled_TransporterDestroyed>Quá trình tải hàng lên đã bị hủy do một trong các kén vận chuyển đã bị phá hủy.</MessageTransportersLoadCanceled_TransporterDestroyed>
+  <MessageTransportersLoadCanceled_TransporterDestroyed>Đã hủy chất hàng vì một khoang vận chuyển bị phá hủy.</MessageTransportersLoadCanceled_TransporterDestroyed>
   <!-- EN: The loading process has been canceled because the shuttle has been destroyed. -->
-  <MessageTransporterSingleLoadCanceled_TransporterDestroyed>Quá trình tải đã bị hủy vì tàu con thoi đã bị phá hủy.</MessageTransporterSingleLoadCanceled_TransporterDestroyed>
+  <MessageTransporterSingleLoadCanceled_TransporterDestroyed>Đã hủy chất hàng vì tàu con thoi bị phá hủy.</MessageTransporterSingleLoadCanceled_TransporterDestroyed>
   <!-- EN: The loading process has been canceled because one of the pod launchers has been destroyed. -->
-  <MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>Quá trình tải hàng lên đã bị hủy do một trong các bệ phóng đã bị phá hủy.</MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>
+  <MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>Đã hủy chất hàng vì một bệ phóng bị phá hủy.</MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>
   
   <!-- EN: Assigned items and people will now be loaded into the transport pods. -->
-  <MessageTransportersLoadingProcessStarted>cư dân của bạn sẽ chất hàng hóa chỉ định vào kén vận chuyển.</MessageTransportersLoadingProcessStarted>
+  <MessageTransportersLoadingProcessStarted>Người và vật phẩm đã chọn sẽ được đưa lên các khoang vận chuyển.</MessageTransportersLoadingProcessStarted>
   <!-- EN: Assigned items and people will now be loaded into the transport pod. -->
-  <MessageTransporterSingleLoadingProcessStarted>Các mặt hàng được chỉ định và mọi người sẽ được đưa vào tàu con thoi.</MessageTransporterSingleLoadingProcessStarted>
+  <MessageTransporterSingleLoadingProcessStarted>Người và vật phẩm đã chọn sẽ được đưa lên khoang vận chuyển.</MessageTransporterSingleLoadingProcessStarted>
   <!-- EN: Assigned items and people will now be loaded into the shuttle. -->
-  <MessageShuttleLoadingProcessStarted>Các vật phẩm và người được chỉ định giờ sẽ được đưa vào tàu con thoi.</MessageShuttleLoadingProcessStarted>
+  <MessageShuttleLoadingProcessStarted>Người và vật phẩm đã chọn sẽ được đưa lên tàu con thoi.</MessageShuttleLoadingProcessStarted>
 
   <!-- EN: Your transport pods have arrived. -->
-  <MessageTransportPodsArrived>Kén vận chuyển của bạn đã đến nơi.</MessageTransportPodsArrived>
+  <MessageTransportPodsArrived>Các khoang vận chuyển của bạn đã đến nơi.</MessageTransportPodsArrived>
   <!-- EN: Your transport pods have arrived, but since there were no colonists inside, the contents are lost. -->
-  <MessageTransportPodsArrivedAndLost>Kén vận chuyển của bạn đã đến nơi nhưng vì không có ai theo giữ hàng hóa nên toàn bộ đã bị mất.</MessageTransportPodsArrivedAndLost>
+  <MessageTransportPodsArrivedAndLost>Các khoang vận chuyển của bạn đã đến nơi, nhưng mọi thứ bên trong đã mất vì không có cư dân đi cùng.</MessageTransportPodsArrivedAndLost>
   <!-- EN: Your transport pods have arrived. The contents have been added to {0}. -->
-  <MessageTransportPodsArrivedAndAddedToCaravan>Kén vận chuyển của bạn đã đến nơi. Vật phẩm đã được đưa cho {0}.</MessageTransportPodsArrivedAndAddedToCaravan>
+  <MessageTransportPodsArrivedAndAddedToCaravan>Các khoang vận chuyển của bạn đã đến nơi. Mọi thứ bên trong đã được chuyển sang {0}.</MessageTransportPodsArrivedAndAddedToCaravan>
   
   <!-- EN: Transport pod loading complete. Launch when ready. -->
-  <MessageFinishedLoadingTransporters>Dân của bạn đã hoàn tất chất hàng hóa lên kén vận chuyển.</MessageFinishedLoadingTransporters>
+  <MessageFinishedLoadingTransporters>Đã chất hàng xong lên khoang vận chuyển. Có thể phóng khi sẵn sàng.</MessageFinishedLoadingTransporters>
   <!-- EN: {SHUTTLE_label} is loaded with required cargo and can launch when ready. -->
-  <MessageFinishedLoadingShuttle>{SHUTTLE_label} đã chất đủ hàng yêu cầu và có thể cất cánh khi sẵn sàng.</MessageFinishedLoadingShuttle>
+  <MessageFinishedLoadingShuttle>{SHUTTLE_label} đã chở đủ hàng yêu cầu và có thể cất cánh khi sẵn sàng.</MessageFinishedLoadingShuttle>
 
   <!-- EN: Your {1} can't finish loading the transport pods because some items or people became unavailable ({2_labelShort}). -->
-  <MessageCantLoadMoreIntoTransporters>{1} của bạn không thể hoàn tất việc tải các nhóm vận chuyển vì một số mặt hàng hoặc người không khả dụng ({2_labelShort}).</MessageCantLoadMoreIntoTransporters>
+  <MessageCantLoadMoreIntoTransporters>{1} của bạn không thể chất hàng xong lên khoang vận chuyển vì một số vật phẩm hoặc người không còn sẵn sàng ({2_labelShort}).</MessageCantLoadMoreIntoTransporters>
   <!-- EN: Your {1} can't finish loading the shuttle because some items or people became unavailable ({2_labelShort}). -->
-  <MessageCantLoadMoreIntoShuttle>{1} của bạn không thể chất xong hàng lên tàu con thoi vì một số vật phẩm hoặc người không còn khả dụng ({2_labelShort}).</MessageCantLoadMoreIntoShuttle>
+  <MessageCantLoadMoreIntoShuttle>{1} của bạn không thể chất hàng xong lên tàu con thoi vì một số vật phẩm hoặc người không còn sẵn sàng ({2_labelShort}).</MessageCantLoadMoreIntoShuttle>
   <!-- EN: Your {1} can't finish entering the {0} because some items or people became unavailable ({2_labelShort}). -->
-  <MessageCantLoadMoreIntoPortal>{1} của bạn không thể vào {0} xong vì một số vật phẩm hoặc người không còn khả dụng ({2_labelShort}).</MessageCantLoadMoreIntoPortal>
+  <MessageCantLoadMoreIntoPortal>{1} của bạn chưa thể vào hết trong {0} vì thiếu người hoặc vật phẩm đã chọn ({2_labelShort}).</MessageCantLoadMoreIntoPortal>
   
   <!-- EN: Selected destination is invalid. -->
-  <MessageTransportPodsDestinationIsInvalid>Đích đến không khả dụng.</MessageTransportPodsDestinationIsInvalid>
+  <MessageTransportPodsDestinationIsInvalid>Điểm đến đã chọn không hợp lệ.</MessageTransportPodsDestinationIsInvalid>
   <!-- EN: {OBJECT_labelCap} is not a valid destination. -->
   <MessageWorldObjectIsInvalid>{OBJECT_labelCap} không phải là điểm đến hợp lệ.</MessageWorldObjectIsInvalid>
   <!-- EN: Each pod launcher would need at least {0}x chemfuel to send transport pods that far. -->
-  <MessageTransportPodsDestinationIsTooFar>Mỗi bệ phóng sẽ cần ít nhất {0}x xăng để đưa kến vận chuyển đi xa đến vậy.</MessageTransportPodsDestinationIsTooFar>
+  <MessageTransportPodsDestinationIsTooFar>Mỗi bệ phóng cần ít nhất {0}x nhiên liệu để phóng khoang vận chuyển đi xa đến vậy.</MessageTransportPodsDestinationIsTooFar>
   
   <!-- EN: The caravan has been reformed. -->
-  <MessageReformedCaravan>Đoàn đã tập hợp lại xong.</MessageReformedCaravan>
+  <MessageReformedCaravan>Đoàn lữ hành đã tập hợp lại.</MessageReformedCaravan>
   
   <!-- EN: You can't banish the last colonist. -->
-  <MessageCantBanishLastColonist>Bạn không thể từ bỏ cư dân cuối cùng của mình.</MessageCantBanishLastColonist>
+  <MessageCantBanishLastColonist>Bạn không thể trục xuất cư dân cuối cùng.</MessageCantBanishLastColonist>
 
   <!-- EN: Cannot equip: {0}. -->
   <MessageCantEquipCustom>Không thể trang bị: {0}.</MessageCantEquipCustom>
   <!-- EN: Cannot equip: {1_labelShort} is incapable of violence. -->
-  <MessageCantEquipIncapableOfViolence>Không thể trang bị: {1_labelShort} yêu hòa bình và ghét bạo lực.</MessageCantEquipIncapableOfViolence>
+  <MessageCantEquipIncapableOfViolence>Không thể trang bị: {1_labelShort} không có khả năng bạo lực.</MessageCantEquipIncapableOfViolence>
   <!-- EN: Cannot equip: {1_labelShort} is incapable of shooting. -->
-  <MessageCantEquipIncapableOfShooting>Không thể trang bị: {1_labelShort} không có khả năng chụp.</MessageCantEquipIncapableOfShooting>
+  <MessageCantEquipIncapableOfShooting>Không thể trang bị: {1_labelShort} không có khả năng bắn súng.</MessageCantEquipIncapableOfShooting>
   <!-- EN: Cannot equip: Incapable. -->
-  <MessageCantEquipIncapableOfManipulation>Không thể trang bị: không có khả năng.</MessageCantEquipIncapableOfManipulation>
+  <MessageCantEquipIncapableOfManipulation>Không thể trang bị vì thiếu khả năng thao tác.</MessageCantEquipIncapableOfManipulation>
   <!-- EN: Cannot wear: {1_labelShort} is missing required body parts. -->
   <MessageCantWearApparelMissingBodyParts>Không thể mặc: {1_labelShort} bị thiếu các bộ phận cơ thể cần thiết.</MessageCantWearApparelMissingBodyParts>
   <!-- EN: This person refuses to remove this. -->
-  <MessageCantUnequipLockedApparel>Người này từ chối loại bỏ điều này.</MessageCantUnequipLockedApparel>
+  <MessageCantUnequipLockedApparel>Người này không chịu cởi món đồ đó.</MessageCantUnequipLockedApparel>
   <!-- EN: Cannot wear: This would replace apparel {1_labelShort} refues to remove. -->
-  <MessageWouldReplaceLockedApparel>Không thể mặc: Điều này sẽ thay thế trang phục {1_labelShort} để loại bỏ.</MessageWouldReplaceLockedApparel>
+  <MessageWouldReplaceLockedApparel>Không thể mặc vì phải thay món trang phục mà {1_labelShort} không chịu cởi.</MessageWouldReplaceLockedApparel>
   
   <!-- EN: Because they are bonded, slaughtering {DESIGNATED_labelShort} will make {BONDED_labelShort} unhappy. -->
-  <MessageSlaughteringBondedAnimal>Vì có liên kết nên "làm thịt" {DESIGNATED_labelShort} sẽ khiến {BONDED_labelShort} không vui.</MessageSlaughteringBondedAnimal>
+  <MessageSlaughteringBondedAnimal>Giết mổ {DESIGNATED_labelShort} sẽ khiến {BONDED_labelShort} buồn vì cả hai rất gắn bó.</MessageSlaughteringBondedAnimal>
   <!-- EN: Because they are bonded, releasing {DESIGNATED_labelShort} will make {BONDED_labelShort} unhappy. -->
-  <MessageReleaseBondedAnimal>Vì chúng được liên kết với nhau nên việc phát hành {DESIGNATED_labelShort} sẽ khiến {BONDED_labelShort} không hài lòng.</MessageReleaseBondedAnimal>
+  <MessageReleaseBondedAnimal>Thả {DESIGNATED_labelShort} về tự nhiên sẽ khiến {BONDED_labelShort} buồn vì cả hai rất gắn bó.</MessageReleaseBondedAnimal>
   
   <!-- EN: {0} has run out of food. -->
-  <MessageCaravanRanOutOfFood>{0} đã hết thức ăn ({PAWN_label}).</MessageCaravanRanOutOfFood>
+  <MessageCaravanRanOutOfFood>{0} đã hết lương thực.</MessageCaravanRanOutOfFood>
   <!-- EN: {PAWN_definite}'s corpse has been picked up by the caravan. It is heavy and may immobilize the caravan, but can be left behind in the caravan items tab. -->
-  <MessageCaravanDeathCorpseAddedToInventory>Xác chết của {PAWN_definite} đã được đoàn lữ hành nhặt được. Nó nặng và có thể làm chậm lại đoàn lữ hành, nhưng có thể bị bỏ lại trong tab vật phẩm đoàn lữ hành.</MessageCaravanDeathCorpseAddedToInventory>
+  <MessageCaravanDeathCorpseAddedToInventory>Đoàn lữ hành đã mang theo thi thể của {PAWN_definite}. Thi thể nặng đến mức có thể khiến đoàn không đi tiếp được. Bạn có thể bỏ lại thi thể trong thẻ Vật phẩm của đoàn lữ hành.</MessageCaravanDeathCorpseAddedToInventory>
 
   <!-- EN: To form a caravan, select your own colony or a site where you have people. -->
-  <MessageSelectOwnBaseToFormCaravan>Để thành lập đoàn giao thương, chọn nhà của bạn hoặc nơi mà bạn có cư dân của mình.</MessageSelectOwnBaseToFormCaravan>
+  <MessageSelectOwnBaseToFormCaravan>Hãy chọn thuộc địa của bạn hoặc một địa điểm có người của bạn để tập hợp đoàn lữ hành.</MessageSelectOwnBaseToFormCaravan>
 
   <!-- EN: At this resolution and UI scale, the game interface would not fit on-screen. Please reduce UI scale or increase resolution. -->
-  <MessageScreenResTooSmallForUIScale>Ở độ phân giải và độ lớn của thanh điều khiển này, tương tác với trò chơi sẽ không vừa màn hình. Xin hãy giảm độ lớn hoặc tăng độ phân giải lên.</MessageScreenResTooSmallForUIScale>
+  <MessageScreenResTooSmallForUIScale>Với độ phân giải và tỉ lệ giao diện hiện tại, giao diện sẽ không vừa màn hình. Hãy giảm tỉ lệ giao diện hoặc tăng độ phân giải.</MessageScreenResTooSmallForUIScale>
   
   <!-- EN: You have to reform the caravan now. Everyone left behind will be abandoned. -->
-  <MessageYouHaveToReformCaravanNow>Bạn đã tập hợp xong đoàn vận chuyển. Những ai rơi lại đằng sau sẽ bị bỏ rơi.</MessageYouHaveToReformCaravanNow>
+  <MessageYouHaveToReformCaravanNow>Bạn phải tập hợp lại đoàn lữ hành ngay. Ai không đi cùng sẽ bị bỏ lại.</MessageYouHaveToReformCaravanNow>
   
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <MessageDefendersAttacking>{0} từ {1} đang tấn công {2} của bạn.</MessageDefendersAttacking>
   <!-- EN: Mechanoids have been gestated and will defend their cluster. -->
-  <MessageMechanoidsAssembled>Các cỗ máy chiến đấu cơ đã được tập hợp và sẽ bảo vệ cụm của chúng.</MessageMechanoidsAssembled>
+  <MessageMechanoidsAssembled>Robot Mechanoid đã được tạo ra và sẽ bảo vệ cụm của chúng.</MessageMechanoidsAssembled>
   <!-- EN: Remaining mechanoids to gestate -->
-  <MessageMechanoidsLeftToAssemble>Các cỗ máy chiến đấu cơ còn lại để tập hợp</MessageMechanoidsLeftToAssemble>
+  <MessageMechanoidsLeftToAssemble>Robot Mechanoid còn chờ tạo</MessageMechanoidsLeftToAssemble>
   <!-- EN: Mech drop beacon has summoned reinforcements in drop pods nearby. -->
-  <MessageMechanoidsReinforcementsDrop>Kén thả cỗ máy cơ đã triệu tập quân tiếp viện trong các quả rơi gần đó.</MessageMechanoidsReinforcementsDrop>
+  <MessageMechanoidsReinforcementsDrop>Đèn hiệu thả robot Mechanoid đã gọi quân tiếp viện đáp xuống gần đây bằng khoang vận chuyển.</MessageMechanoidsReinforcementsDrop>
 
   <!-- EN: To self-tend, {1_labelShort} must also be assigned to Doctor work. -->
-  <MessageSelfTendUnsatisfied>Để tự chữa trị, {1_labelShort} phải được chỉ định làm Bác sĩ.</MessageSelfTendUnsatisfied>
+  <MessageSelfTendUnsatisfied>Để tự chữa trị, {1_labelShort} cũng phải được phân công làm Bác sĩ.</MessageSelfTendUnsatisfied>
   <!-- EN: {1_labelShort} is incapable of doing Doctor work, and so cannot ever self-tend. -->
-  <MessageCannotSelfTendEver>{1_labelShort} thiếu kiến thức Y học nên không thể tự chữa cho mình được.</MessageCannotSelfTendEver>
+  <MessageCannotSelfTendEver>{1_labelShort} không thể làm Bác sĩ nên không thể tự chữa trị.</MessageCannotSelfTendEver>
   
   <!-- EN: This tile is impassable. -->
-  <MessageCantAddWaypointBecauseImpassable>Ô này không thể đi qua được.</MessageCantAddWaypointBecauseImpassable>
+  <MessageCantAddWaypointBecauseImpassable>Không thể đi qua ô này.</MessageCantAddWaypointBecauseImpassable>
   <!-- EN: It's not possible to reach this tile from the last waypoint. -->
-  <MessageCantAddWaypointBecauseUnreachable>Không đến được vị trí này từ điểm đến cuối cùng.</MessageCantAddWaypointBecauseUnreachable>
+  <MessageCantAddWaypointBecauseUnreachable>Không thể tới ô này từ điểm dừng chân gần nhất trên lộ trình.</MessageCantAddWaypointBecauseUnreachable>
   <!-- EN: You can't add more than {0} waypoints. -->
-  <MessageCantAddWaypointBecauseLimit>Bạn không thể thêm nhiều hơn {0} điểm đến.</MessageCantAddWaypointBecauseLimit>
+  <MessageCantAddWaypointBecauseLimit>Bạn chỉ có thể thêm tối đa {0} điểm dừng chân.</MessageCantAddWaypointBecauseLimit>
   <!-- EN: You can't remove this waypoint. -->
-  <MessageCantRemoveWaypointBecauseFirst>Bạn không thể xóa điểm đến này.</MessageCantRemoveWaypointBecauseFirst>
+  <MessageCantRemoveWaypointBecauseFirst>Bạn không thể xóa điểm dừng chân này.</MessageCantRemoveWaypointBecauseFirst>
   
   <!-- EN: None of your wardens is capable of violence. The execution won't be performed. -->
-  <MessageCantDoExecutionBecauseNoWardenCapableOfViolence>Không quản ngục nào của bạn có khả năng bạo lực. Việc hành quyết sẽ không được thực hiện.</MessageCantDoExecutionBecauseNoWardenCapableOfViolence>
+  <MessageCantDoExecutionBecauseNoWardenCapableOfViolence>Không quản ngục nào có khả năng bạo lực, nên sẽ không có ai thi hành án.</MessageCantDoExecutionBecauseNoWardenCapableOfViolence>
   
   <!-- EN: Area is now safe. You can reform the caravan on the world map. -->
-  <MessageCanReformCaravanNowNoMoreEnemies>Khu vực bây giờ là an toàn. Bạn có thể cải cách đoàn lữ hành trên bản đồ thế giới.</MessageCanReformCaravanNowNoMoreEnemies>
+  <MessageCanReformCaravanNowNoMoreEnemies>Khu vực đã an toàn. Bạn có thể tập hợp lại đoàn lữ hành trên bản đồ thế giới.</MessageCanReformCaravanNowNoMoreEnemies>
   <!-- EN: Area is now safe, but some unexplored rooms remain. You can explore further or reform the caravan on the world map. -->
-  <MessageCanReformCaravanNowNoMoreEnemiesButUnexploredAreas>Khu vực hiện đã an toàn, nhưng vẫn còn một số phòng chưa được khám phá. Bạn có thể khám phá thêm hoặc cải tổ đoàn lữ hành trên bản đồ thế giới.</MessageCanReformCaravanNowNoMoreEnemiesButUnexploredAreas>
+  <MessageCanReformCaravanNowNoMoreEnemiesButUnexploredAreas>Khu vực đã an toàn, nhưng vẫn còn vài phòng chưa khám phá. Bạn có thể khám phá tiếp hoặc tập hợp lại đoàn lữ hành trên bản đồ thế giới.</MessageCanReformCaravanNowNoMoreEnemiesButUnexploredAreas>
 
   <!-- EN: Cannot banish {1_labelShort} since {1_pronoun} cannot walk. -->
-  <MessageCantBanishDownedPawn>Không thể bỏ rơi {1_labelShort} vì {1_pronoun} đã ngã gục.</MessageCantBanishDownedPawn>
+  <MessageCantBanishDownedPawn>Không thể trục xuất {1_labelShort} vì {1_pronoun} không đi lại được.</MessageCantBanishDownedPawn>
 
   <!-- EN: {0} have woken up. -->
   <MessageSleepingPawnsWokenUp>{0} đã tỉnh lại.</MessageSleepingPawnsWokenUp>
   <!-- EN: Mech cluster buildings have been defeated. -->
-  <MessageMechClusterDefeated>Cụm cỗ máy cơ đã bị đánh bại.</MessageMechClusterDefeated>
+  <MessageMechClusterDefeated>Các công trình trong cụm robot Mechanoid đã bị vô hiệu hóa.</MessageMechClusterDefeated>
 
   <!-- EN: Item produced: {0}. -->
-  <MessageCompSpawnerSpawnedItem>Vật phẩm đã sản xuất: {0}.</MessageCompSpawnerSpawnedItem>
+  <MessageCompSpawnerSpawnedItem>Đã tạo vật phẩm: {0}.</MessageCompSpawnerSpawnedItem>
 
   <!-- EN: Health condition healed: {0}. -->
-  <MessageHediffCuredByItem>Bệnh được chữa trị: {0}.</MessageHediffCuredByItem>
+  <MessageHediffCuredByItem>Đã chữa khỏi vấn đề sức khỏe: {0}.</MessageHediffCuredByItem>
   <!-- EN: Body part restored: {0}. -->
-  <MessageBodyPartCuredByItem>Phần cơ thể được phục hồi: {0}.</MessageBodyPartCuredByItem>
+  <MessageBodyPartCuredByItem>Đã phục hồi bộ phận cơ thể: {0}.</MessageBodyPartCuredByItem>
   <!-- EN: Technology given: {0}. -->
-  <MessageResearchProjectFinishedByItem>Công nghệ được trao: {0}.</MessageResearchProjectFinishedByItem>
+  <MessageResearchProjectFinishedByItem>Đã mở khóa công nghệ: {0}.</MessageResearchProjectFinishedByItem>
 
   <!-- EN: {0} has been brought back to life! -->
-  <MessagePawnResurrected>{0} đã được hồi sinh.</MessagePawnResurrected>
+  <MessagePawnResurrected>{0} đã được hồi sinh!</MessagePawnResurrected>
 
   <!-- EN: You have failed to rescue {PAWN_labelShort}. This will make {RELATIVE_labelShort} sad. -->
-  <MessageFailedToRescueRelative>Bạn đã giải cứu thất bại {PAWN_labelShort}. Điều này sẽ khiến {RELATIVE_labelShort} thất vọng.</MessageFailedToRescueRelative>
+  <MessageFailedToRescueRelative>Bạn không giải cứu được {PAWN_labelShort}. Chuyện này sẽ khiến {RELATIVE_labelShort} đau buồn.</MessageFailedToRescueRelative>
   <!-- EN: You have rescued {PAWN_labelShort}. This will make {RELATIVE_labelShort} happy. -->
-  <MessageRescuedRelative>Bạn đã giải cứu thành công {PAWN_labelShort}. Điều này sẽ khiến {RELATIVE_labelShort} rất vui.</MessageRescuedRelative>
+  <MessageRescuedRelative>Bạn đã giải cứu {PAWN_labelShort}. {RELATIVE_labelShort} sẽ rất vui.</MessageRescuedRelative>
 
   <!-- EN: The tornado has left the map. -->
   <MessageTornadoLeftMap>Cơn lốc đã đi khỏi khu vực.</MessageTornadoLeftMap>
@@ -490,19 +490,19 @@
   <MessageTornadoDissipated>Cơn lốc đã tan.</MessageTornadoDissipated>
 
   <!-- EN: No conscious, capable diplomat. -->
-  <MessagePeaceTalksNoDiplomat>Không có ai tỉnh táo để đàm phán cả.</MessagePeaceTalksNoDiplomat>
+  <MessagePeaceTalksNoDiplomat>Không có ai tỉnh táo và đủ khả năng tham gia đối thoại hòa bình.</MessagePeaceTalksNoDiplomat>
 
   <!-- EN: Warning: {0} cannot live when exposed to light. -->
-  <MessageWarningCavePlantsExposedToLight>CẢNH BÁO: {0} sẽ chết nếu gặp ánh sáng.</MessageWarningCavePlantsExposedToLight>
+  <MessageWarningCavePlantsExposedToLight>Cảnh báo: {0} không thể sống khi bị chiếu sáng.</MessageWarningCavePlantsExposedToLight>
 
   <!-- EN: {PAWN_labelShort} couldn't reach {OLDTARGET_label} so {PAWN_pronoun} decided to redirect {PAWN_possessive} anger at {TARGET_label}. -->
-  <MessageTargetedTantrumChangedTarget>{PAWN_labelShort} đã không thể gặp được {OLDTARGET_label} nên {PAWN_pronoun} đã quyết định chuyển cơn giận {PAWN_possessive} lên {TARGET_label}.</MessageTargetedTantrumChangedTarget>
+  <MessageTargetedTantrumChangedTarget>{PAWN_labelShort} không tới được chỗ {OLDTARGET_label}, nên {PAWN_pronoun} quyết định trút cơn giận {PAWN_possessive} lên {TARGET_label}.</MessageTargetedTantrumChangedTarget>
 
   <!-- EN: {PAWN_labelShort} couldn't reach {OLDTARGET_label} so {PAWN_pronoun} decided to redirect {PAWN_possessive} anger at {TARGET_label}. -->
-  <MessageTargetedInsultingSpreeChangedTarget>{PAWN_labelShort} không thể gặp được {OLDTARGET_label} nên {PAWN_pronoun} đã quyết định chuyển cơn giận {PAWN_possessive} lên {TARGET_label}.</MessageTargetedInsultingSpreeChangedTarget>
+  <MessageTargetedInsultingSpreeChangedTarget>{PAWN_labelShort} không tới được chỗ {OLDTARGET_label}, nên {PAWN_pronoun} quyết định trút cơn giận {PAWN_possessive} lên {TARGET_label}.</MessageTargetedInsultingSpreeChangedTarget>
 
   <!-- EN: {PAWN_labelShort} has decided to redirect {PAWN_possessive} anger at {TARGET_label}. -->
-  <MessageMurderousRageChangedTarget>{PAWN_labelShort} đã chuyển cơn giận {PAWN_possessive} lên {TARGET_label}.</MessageMurderousRageChangedTarget>
+  <MessageMurderousRageChangedTarget>{PAWN_labelShort} quyết định trút cơn giận {PAWN_possessive} lên {TARGET_label}.</MessageMurderousRageChangedTarget>
 
   <!-- EN: {0} cannot grow underneath a roof. -->
   <MessagePlantIncompatibleWithRoof>{0} không thể phát triển dưới mái nhà.</MessagePlantIncompatibleWithRoof>
@@ -510,194 +510,194 @@
   <MessageRoofIncompatibleWithPlant>Không thể xây mái nhà trên {0}.</MessageRoofIncompatibleWithPlant>
 
   <!-- EN: To leave the area, use the 'reform caravan' button in the world view. -->
-  <MessagePlayerTriedToLeaveMapViaExitGrid_CanReform>Để rời khỏi khu vực, sử dụng nút 'Tái tập hợp' trong chế độ xem thế giới.</MessagePlayerTriedToLeaveMapViaExitGrid_CanReform>
+  <MessagePlayerTriedToLeaveMapViaExitGrid_CanReform>Để rời khu vực, dùng lệnh “Tập hợp lại đoàn lữ hành” trên bản đồ thế giới.</MessagePlayerTriedToLeaveMapViaExitGrid_CanReform>
   <!-- EN: You can't leave the map now. -->
-  <MessagePlayerTriedToLeaveMapViaExitGrid_CantReform>Bạn không thể rời khỏi bản đồ bây giờ.</MessagePlayerTriedToLeaveMapViaExitGrid_CantReform>
+  <MessagePlayerTriedToLeaveMapViaExitGrid_CantReform>Bạn chưa thể rời bản đồ lúc này.</MessagePlayerTriedToLeaveMapViaExitGrid_CantReform>
 
   <!-- EN: Relations with {0} have changed from {1} to {2}. -->
-  <MessageGoodwillChanged>Điểm giao hảo với {0} đã đổi từ {1} sang {2}.</MessageGoodwillChanged>
+  <MessageGoodwillChanged>Thiện chí với {0} đã đổi từ {1} thành {2}.</MessageGoodwillChanged>
   <!-- EN: Relations with {0} have changed from {1} to {2} ({3}). -->
-  <MessageGoodwillChangedWithReason>Điểm giao hảo với {0} đã đổi từ {1} sang {2} ({3}).</MessageGoodwillChangedWithReason>
+  <MessageGoodwillChangedWithReason>Thiện chí với {0} đã đổi từ {1} thành {2} ({3}).</MessageGoodwillChangedWithReason>
   <!-- EN: attacked {1_labelShort} -->
   <GoodwillChangedReason_AttackedPawn>đã tấn công {1_labelShort}</GoodwillChangedReason_AttackedPawn>
   <!-- EN: used {ITEM_labelShort} on {TARGET_labelShort} -->
-  <GoodwillChangedReason_UsedItem>đã dùng {ITEM_labelShort} cho {TARGET_labelShort}</GoodwillChangedReason_UsedItem>
+  <GoodwillChangedReason_UsedItem>đã dùng {ITEM_labelShort} lên {TARGET_labelShort}</GoodwillChangedReason_UsedItem>
   <!-- EN: used {0} on {1} -->
-  <GoodwillChangedReason_UsedAbility>đã sử dụng {0} trên {1}</GoodwillChangedReason_UsedAbility>
+  <GoodwillChangedReason_UsedAbility>đã dùng {0} lên {1}</GoodwillChangedReason_UsedAbility>
   <!-- EN: harvested {0} -->
   <GoodwillChangedReason_RemovedBodyPart>đã lấy {0}</GoodwillChangedReason_RemovedBodyPart>
   <!-- EN: removed {0} -->
-  <GoodwillChangedReason_RemovedImplant>đã loại bỏ {0}</GoodwillChangedReason_RemovedImplant>
+  <GoodwillChangedReason_RemovedImplant>đã tháo bộ phận cấy ghép {0}</GoodwillChangedReason_RemovedImplant>
   <!-- EN: downgraded {0} -->
-  <GoodwillChangedReason_DowngradedImplant>đã hạ cấp {0}</GoodwillChangedReason_DowngradedImplant>
+  <GoodwillChangedReason_DowngradedImplant>đã hạ cấp bộ phận cấy ghép {0}</GoodwillChangedReason_DowngradedImplant>
   <!-- EN: needlessly installed {0} -->
-  <GoodwillChangedReason_NeedlesslyInstalledWorseBodyPart>không cần cài đặt {0}</GoodwillChangedReason_NeedlesslyInstalledWorseBodyPart>
+  <GoodwillChangedReason_NeedlesslyInstalledWorseBodyPart>đã cấy ghép {0} dù không cần thiết</GoodwillChangedReason_NeedlesslyInstalledWorseBodyPart>
   <!-- EN: captured {1_labelShort} -->
-  <GoodwillChangedReason_CapturedPawn>đã bắt {1_labelShort}</GoodwillChangedReason_CapturedPawn>
+  <GoodwillChangedReason_CapturedPawn>đã bắt giữ {1_labelShort}</GoodwillChangedReason_CapturedPawn>
   <!-- EN: {1_labelShort} crushed -->
-  <GoodwillChangedReason_PawnCrushed>{1_labelShort} đã "cảm nắng"</GoodwillChangedReason_PawnCrushed>
+  <GoodwillChangedReason_PawnCrushed>{1_labelShort} bị đè bẹp</GoodwillChangedReason_PawnCrushed>
   <!-- EN: {1_labelShort} died -->
   <GoodwillChangedReason_PawnDied>{1_labelShort} đã chết</GoodwillChangedReason_PawnDied>
   <!-- EN: {0_labelShort} stripped -->
   <GoodwillChangedReason_PawnStripped>{0_labelShort} bị lột đồ</GoodwillChangedReason_PawnStripped>
   <!-- EN: traded -->
-  <GoodwillChangedReason_Traded>đã giao thương</GoodwillChangedReason_Traded>
+  <GoodwillChangedReason_Traded>đã giao dịch</GoodwillChangedReason_Traded>
   <!-- EN: attacked a caravan -->
-  <GoodwillChangedReason_AttackedCaravan>đã tấn công đoàn vận chuyển</GoodwillChangedReason_AttackedCaravan>
+  <GoodwillChangedReason_AttackedCaravan>đã tấn công đoàn lữ hành</GoodwillChangedReason_AttackedCaravan>
   <!-- EN: {1_labelShort} exited the map healthy -->
-  <GoodwillChangedReason_ExitedMapHealthy>{1_labelShort} đã rời khỏi bản đồ an toàn</GoodwillChangedReason_ExitedMapHealthy>
+  <GoodwillChangedReason_ExitedMapHealthy>{1_labelShort} rời khu vực trong tình trạng khỏe mạnh</GoodwillChangedReason_ExitedMapHealthy>
   <!-- EN: tended to {1_labelShort} -->
-  <GoodwillChangedReason_Tended>đã chăm sóc {1_labelShort}</GoodwillChangedReason_Tended>
+  <GoodwillChangedReason_Tended>đã chữa trị cho {1_labelShort}</GoodwillChangedReason_Tended>
   <!-- EN: received a gift -->
   <GoodwillChangedReason_ReceivedGift>đã nhận quà</GoodwillChangedReason_ReceivedGift>
   <!-- EN: fulfilled a trade offer -->
-  <GoodwillChangedReason_FulfilledTradeRequest>đã đáp ứng yêu cầu trao đổi</GoodwillChangedReason_FulfilledTradeRequest>
+  <GoodwillChangedReason_FulfilledTradeRequest>đã trả đơn giao thương</GoodwillChangedReason_FulfilledTradeRequest>
   <!-- EN: finished a quest -->
-  <GoodwillChangedReason_FinishedQuest>hoàn thành một nhiệm vụ</GoodwillChangedReason_FinishedQuest>
+  <GoodwillChangedReason_FinishedQuest>đã hoàn thành một nhiệm vụ</GoodwillChangedReason_FinishedQuest>
   <!-- EN: {PAWN_labelShort} used {CULPRIT} -->
   <GoodwillChangedReason_UsedForbiddenThing>{PAWN_labelShort} đã sử dụng {CULPRIT}</GoodwillChangedReason_UsedForbiddenThing>
   <!-- EN: sold {0_labelShort} -->
   <GoodwillChangedReason_SoldPawn>đã bán {0_labelShort}</GoodwillChangedReason_SoldPawn>
   <!-- EN: euthanized {PAWN_labelShort} -->
-  <GoodwillChangedReason_EuthanizedPawn>giết {PAWN_labelShort} một cách nhẹ nhàng</GoodwillChangedReason_EuthanizedPawn>
+  <GoodwillChangedReason_EuthanizedPawn>đã trợ tử cho {PAWN_labelShort}</GoodwillChangedReason_EuthanizedPawn>
   <!-- EN: requested military aid -->
-  <GoodwillChangedReason_RequestedMilitaryAid>yêu cầu hỗ trợ quân sự</GoodwillChangedReason_RequestedMilitaryAid>
+  <GoodwillChangedReason_RequestedMilitaryAid>đã gọi viện binh khẩn cấp</GoodwillChangedReason_RequestedMilitaryAid>
   <!-- EN: requested trader caravan -->
-  <GoodwillChangedReason_RequestedTrader>yêu cầu đoàn giao thương</GoodwillChangedReason_RequestedTrader>
+  <GoodwillChangedReason_RequestedTrader>đã gọi đoàn lữ hành</GoodwillChangedReason_RequestedTrader>
   <!-- EN: caused neuroquake echo -->
-  <GoodwillChangedReason_CausedNeuroquakeEcho>gây ra bởi tiếng vang thần kinh</GoodwillChangedReason_CausedNeuroquakeEcho>
+  <GoodwillChangedReason_CausedNeuroquakeEcho>đã gây dư chấn thần kinh</GoodwillChangedReason_CausedNeuroquakeEcho>
   <!-- EN: caused berserk on {PAWN_labelShort} -->
-  <GoodwillChangedReason_CausedBerserk>gây ra bởi căng thẳng trên {PAWN_labelShort}</GoodwillChangedReason_CausedBerserk>
+  <GoodwillChangedReason_CausedBerserk>đã khiến {PAWN_labelShort} phát điên cuồng</GoodwillChangedReason_CausedBerserk>
   <!-- EN: attacked {0_name} -->
   <GoodwillChangeReason_AttackedFaction>đã tấn công {0_name}</GoodwillChangeReason_AttackedFaction>
   <!-- EN: shuttle destroyed -->
   <GoodwillChangeReason_ShuttleDestroyed>tàu con thoi bị phá hủy</GoodwillChangeReason_ShuttleDestroyed>
   <!-- EN: civilians lost -->
-  <GoodwillChangeReason_CiviliansLost>thường dân mất</GoodwillChangeReason_CiviliansLost>
+  <GoodwillChangeReason_CiviliansLost>mất thường dân</GoodwillChangeReason_CiviliansLost>
   <!-- EN: commander lost -->
-  <GoodwillChangeReason_CommanderLost>chỉ huy mất</GoodwillChangeReason_CommanderLost>
+  <GoodwillChangeReason_CommanderLost>mất chỉ huy</GoodwillChangeReason_CommanderLost>
 
   <!-- EN: {0} accept your gift but they don't appreciate it. -->
-  <MessageGiftGivenButNotAppreciated>{0} chấp nhận quà của bạn nhưng không có lời cảm ơn nào cả.</MessageGiftGivenButNotAppreciated>
+  <MessageGiftGivenButNotAppreciated>{0} nhận quà của bạn nhưng chẳng mấy coi trọng món quà ấy.</MessageGiftGivenButNotAppreciated>
 
   <!-- EN: The caravan is already encumbered and can't carry anything else. -->
-  <MessageCantGiveGiftBecauseCantCarryEncumbered>Đoàn vận chuyển đã quá tải trọng và không thể mang gì thêm nữa.</MessageCantGiveGiftBecauseCantCarryEncumbered>
+  <MessageCantGiveGiftBecauseCantCarryEncumbered>Đoàn lữ hành đã quá tải, không thể mang thêm gì nữa.</MessageCantGiveGiftBecauseCantCarryEncumbered>
   <!-- EN: The caravan can't carry that much. The gifts weigh {0} but the caravan can only carry {1} more. -->
-  <MessageCantGiveGiftBecauseCantCarry>Đoàn không thể vận chuyển nhiều đến vậy. Món quà nặng {0} nhưng đoàn vận chuyển có thể mang {1} nữa thôi.</MessageCantGiveGiftBecauseCantCarry>
+  <MessageCantGiveGiftBecauseCantCarry>Đoàn lữ hành không chở nổi chừng đó. Quà nặng {0}, trong khi đoàn chỉ chở thêm được {1}.</MessageCantGiveGiftBecauseCantCarry>
 
   <!-- EN: {0} has formed and is now traveling on the world map. -->
-  <MessageFormedCaravan>{0} đã tạp hợp xong và đang di chuyển trên bản đồ thế giới.</MessageFormedCaravan>
+  <MessageFormedCaravan>{0} đã tập hợp xong và đang di chuyển trên bản đồ thế giới.</MessageFormedCaravan>
   <!-- EN: Orders -->
   <MessageFormedCaravan_Orders>Mệnh lệnh</MessageFormedCaravan_Orders>
 
   <!-- EN: {1}'s "{0}" can no longer deliver to deleted stockpile {2}. -->
-  <MessageBillValidationStoreZoneDeleted>"{0}" của {1} không thể mang vật phẩm tới kho {2} đã xóa nữa.</MessageBillValidationStoreZoneDeleted>
+  <MessageBillValidationStoreZoneDeleted>Công việc "{0}" ở {1} không thể đưa sản phẩm tới vùng kho chứa {2} vì vùng này đã bị xóa.</MessageBillValidationStoreZoneDeleted>
   <!-- EN: {1}'s "{0}" can no longer deliver to unavailable stockpile {2}. -->
-  <MessageBillValidationStoreZoneUnavailable>"{0}" của {1} không thể mang vật phẩm tới kho không khả dụng {2} nữa.</MessageBillValidationStoreZoneUnavailable>
+  <MessageBillValidationStoreZoneUnavailable>Công việc "{0}" ở {1} không thể đưa sản phẩm tới vùng kho chứa {2} vì vùng này hiện không dùng được.</MessageBillValidationStoreZoneUnavailable>
   <!-- EN: {0} can no longer work on "{1}" at {2}. The restriction has been removed. -->
-  <MessageBillValidationPawnUnavailable>{0} không thể làm "{1}" ở {2} nữa. Lệnh giới nghiêm đã được gỡ.</MessageBillValidationPawnUnavailable>
+  <MessageBillValidationPawnUnavailable>{0} không thể làm việc "{1}" ở {2} nữa. Giới hạn người thực hiện đã được gỡ bỏ.</MessageBillValidationPawnUnavailable>
   <!-- EN: {1}'s "{0}" can no longer count items in deleted stockpile {2}. -->
-  <MessageBillValidationIncludeZoneDeleted>"{0}" của {1} không còn đếm vật phẩm ở kho {2} đã xóa nữa.</MessageBillValidationIncludeZoneDeleted>
+  <MessageBillValidationIncludeZoneDeleted>Công việc "{0}" ở {1} không thể đếm vật phẩm trong vùng kho chứa {2} vì vùng này đã bị xóa.</MessageBillValidationIncludeZoneDeleted>
   <!-- EN: {1}'s "{0}" can no longer count items in deleted building {2}. -->
-  <MessageBillValidationIncludeBuildingDeleted>Lệnh "{0}" của {1} không còn có thể tính các vật phẩm trong công trình đã bị xóa {2}.</MessageBillValidationIncludeBuildingDeleted>
+  <MessageBillValidationIncludeBuildingDeleted>Công việc "{0}" ở {1} không thể đếm vật phẩm trong công trình {2} vì công trình đã bị xóa.</MessageBillValidationIncludeBuildingDeleted>
   <!-- EN: {1}'s "{0}" can no longer count items in deleted storage group {2}. -->
-  <MessageBillValidationIncludeStorageGroupDeleted>Lệnh "{0}" của {1} không còn có thể tính các vật phẩm trong nhóm lưu trữ đã bị xóa {2}.</MessageBillValidationIncludeStorageGroupDeleted>
+  <MessageBillValidationIncludeStorageGroupDeleted>Công việc "{0}" ở {1} không thể đếm vật phẩm trong nhóm lưu trữ {2} vì nhóm đã bị xóa.</MessageBillValidationIncludeStorageGroupDeleted>
   <!-- EN: {1}'s "{0}" can no longer count items in unavailable stockpile {2}. -->
-  <MessageBillValidationIncludeZoneUnavailable>"{0}" của {1} không còn đếm vật phẩm ở kho không khả dụng {2} nữa.</MessageBillValidationIncludeZoneUnavailable>
+  <MessageBillValidationIncludeZoneUnavailable>Công việc "{0}" ở {1} không thể đếm vật phẩm trong vùng kho chứa {2} vì vùng này hiện không dùng được.</MessageBillValidationIncludeZoneUnavailable>
   <!-- EN: {1}'s "{0}" can no longer deliver all products to stockpile {2}. -->
-  <MessageBillValidationStoreZoneInsufficient>"{0}" của {1} không còn vận chuyển sản phẩm tới kho {2} nữa.</MessageBillValidationStoreZoneInsufficient>
+  <MessageBillValidationStoreZoneInsufficient>Công việc "{0}" ở {1} không thể đưa tất cả sản phẩm tới vùng kho chứa {2} nữa.</MessageBillValidationStoreZoneInsufficient>
 
   <!-- EN: Because of a lack of taming maintenance, {1_labelShort} has returned to the wild. -->
-  <MessageAnimalReturnedWild>Vì thiếu sự quan tâm nên {1_labelShort} đã trở về với tự nhiên.</MessageAnimalReturnedWild>
+  <MessageAnimalReturnedWild>Vì lâu ngày không được thuần hóa lại, {1_labelShort} đã trở về tự nhiên.</MessageAnimalReturnedWild>
   <!-- EN: {1_labelShort} has been returned to the wild. -->
-  <MessageAnimalReturnedWildReleased>{1_labelShort} đã được trả về trạng thái tự nhiên.</MessageAnimalReturnedWildReleased>
+  <MessageAnimalReturnedWildReleased>{1_labelShort} đã được thả về tự nhiên.</MessageAnimalReturnedWildReleased>
   <!-- EN: Due to a lack of maintenance training, {ANIMAL_labelShort} has lost a skill: {1} -->
-  <MessageAnimalLostSkill>Vì thiếu huấn luyện nên {ANIMAL_labelShort} đã mất kĩ năng: {1}</MessageAnimalLostSkill>
+  <MessageAnimalLostSkill>{ANIMAL_labelShort} đã mất kỹ năng {1} vì lâu ngày không được huấn luyện</MessageAnimalLostSkill>
 
   <!-- EN: Translation report written to {0} -->
-  <MessageTranslationReportSaved>Báo cáo bản dịch được lưu ở {0}</MessageTranslationReportSaved>
+  <MessageTranslationReportSaved>Đã lưu báo cáo bản dịch tại {0}</MessageTranslationReportSaved>
 
   <!-- EN: {0} couldn't reach its destination. -->
-  <MessageCaravanArrivalActionNoLongerValid>{0} không thể tới được đích.</MessageCaravanArrivalActionNoLongerValid>
+  <MessageCaravanArrivalActionNoLongerValid>{0} không thể tới điểm đến.</MessageCaravanArrivalActionNoLongerValid>
 
   <!-- EN: Too dangerous to re-enter for {0}. -->
-  <MessageEnterCooldownBlocksEntering>Bạn không thể vào lại trong vòng {0} ngày.</MessageEnterCooldownBlocksEntering>
+  <MessageEnterCooldownBlocksEntering>Quá nguy hiểm để vào lại trong {0} tới.</MessageEnterCooldownBlocksEntering>
 
   <!-- EN: {0_labelShort} can now freely use "{1}". -->
-  <MessagePermitCooldownFinished>{0_labelShort} hiện có thể tự do sử dụng "{1}".</MessagePermitCooldownFinished>
+  <MessagePermitCooldownFinished>{0_labelShort} đã hết thời gian chờ và có thể tự do sử dụng “{1}”.</MessagePermitCooldownFinished>
 
   <!-- EN: {PREDATOR} is hunting {PREY_definite} ({PREY_kindBase}) for food! -->
-  <MessagePredatorHuntingPlayerAnimal>{PREDATOR} đang săn {PREY_definite} của bạn để làm thức ăn!</MessagePredatorHuntingPlayerAnimal>
+  <MessagePredatorHuntingPlayerAnimal>{PREDATOR} đang săn {PREY_definite} ({PREY_kindBase}) để ăn thịt!</MessagePredatorHuntingPlayerAnimal>
 
   <!-- EN: Prisoner {PRISONER_labelShort}'s resistance has been broken by {WARDEN_labelShort}. -->
-  <MessagePrisonerResistanceBroken>Sự kháng cự của tù nhân {PRISONER_labelShort} đã bị {WARDEN_labelShort} phá vỡ.</MessagePrisonerResistanceBroken>
+  <MessagePrisonerResistanceBroken>{WARDEN_labelShort} đã giảm độ phản kháng của tù nhân {PRISONER_labelShort} xuống 0.</MessagePrisonerResistanceBroken>
   <!-- EN: Recruitment attempts will begin. -->
-  <MessagePrisonerResistanceBroken_RecruitAttempsWillBegin>Nỗ lực tuyển dụng sẽ bắt đầu.</MessagePrisonerResistanceBroken_RecruitAttempsWillBegin>
+  <MessagePrisonerResistanceBroken_RecruitAttempsWillBegin>Sẽ bắt đầu chiêu mộ.</MessagePrisonerResistanceBroken_RecruitAttempsWillBegin>
 
   <!-- EN: Another mod with the package ID {0} is already active. Deactivate {1} before trying to activate this. -->
-  <MessageModWithPackageIdAlreadyEnabled>Một mod khác có package ID {0} đã hoạt động. Vô hiệu hóa {1} trước khi thử kích hoạt tính năng này.</MessageModWithPackageIdAlreadyEnabled>
+  <MessageModWithPackageIdAlreadyEnabled>Một mod khác đang dùng cùng ID gói {0}. Hãy tắt {1} trước khi bật mod này.</MessageModWithPackageIdAlreadyEnabled>
   <!-- EN: Disable all mods before using this tool. -->
-  <MessageDisableModsBeforeCleaningTranslationFiles>Vô hiệu hóa tất cả các mod trước khi sử dụng công cụ này.</MessageDisableModsBeforeCleaningTranslationFiles>
+  <MessageDisableModsBeforeCleaningTranslationFiles>Hãy tắt tất cả mod trước khi dùng công cụ này.</MessageDisableModsBeforeCleaningTranslationFiles>
   <!-- EN: Unpack and then delete all compressed translation files for this language before using this tool. -->
-  <MessageUnpackBeforeCleaningTranslationFiles>Giải nén và sau đó xóa tất cả các tệp dịch nén cho ngôn ngữ này trước khi sử dụng công cụ này.</MessageUnpackBeforeCleaningTranslationFiles>
+  <MessageUnpackBeforeCleaningTranslationFiles>Hãy giải nén các tệp bản dịch của ngôn ngữ này, rồi xóa các tệp nén trước khi dùng công cụ.</MessageUnpackBeforeCleaningTranslationFiles>
   <!-- EN: Done. Affected folders: {0} -->
-  <MessageTranslationFilesCleanupDone>Hoàn Thành. Thư mục bị ảnh hưởng: {0}</MessageTranslationFilesCleanupDone>
+  <MessageTranslationFilesCleanupDone>Đã dọn dẹp xong. Các thư mục bị ảnh hưởng: {0}</MessageTranslationFilesCleanupDone>
 
   <!-- EN: One of the translation files ({0}) couldn't be loaded. All XML parsing errors must be resolved first. -->
-  <MessageCantCleanupTranslationFilesBeucaseOfXmlError>Không thể tải một trong các tệp dịch ({0}). Tất cả các lỗi phân tích cú pháp XML phải được giải quyết trước tiên.</MessageCantCleanupTranslationFilesBeucaseOfXmlError>
+  <MessageCantCleanupTranslationFilesBeucaseOfXmlError>Không tải được tệp bản dịch {0}. Hãy sửa mọi lỗi đọc XML trước.</MessageCantCleanupTranslationFilesBeucaseOfXmlError>
 
   <!-- EN: Warning: Capturing {PAWN_nameDef} will anger {PAWN_possessive} faction {PAWN_factionName}. -->
-  <MessageCapturingWillAngerFaction>Cảnh báo: Bắt {PAWN_nameDef} sẽ chọc giận {PAWN_possessive} phe {PAWN_factionName}.</MessageCapturingWillAngerFaction>
+  <MessageCapturingWillAngerFaction>Cảnh báo: Bắt giữ {PAWN_nameDef} sẽ chọc giận phe {PAWN_possessive} ({PAWN_factionName}).</MessageCapturingWillAngerFaction>
 
   <!-- EN: Warning: Stripping {PAWN_nameDef} will anger {PAWN_factionName}. -->
-  <MessageStrippingWillAngerFaction>Lột đồ {PAWN_nameDef} sẽ làm {PAWN_factionName} tức giận.</MessageStrippingWillAngerFaction>
+  <MessageStrippingWillAngerFaction>Cảnh báo: Lột đồ {PAWN_nameDef} sẽ chọc giận {PAWN_factionName}.</MessageStrippingWillAngerFaction>
 
   <!-- EN: Cannot shoot in melee. -->
-  <MessageCantShootInMelee>Không thể bắn trong cận chiến.</MessageCantShootInMelee>
+  <MessageCantShootInMelee>Không thể bắn khi đang cận chiến.</MessageCantShootInMelee>
 
   <!-- EN: None of your {0} can accept this quest now. -->
-  <MessageNoColonistCanAcceptQuest>Không ai trong số {0} của bạn có thể chấp nhận nhiệm vụ này ngay bây giờ.</MessageNoColonistCanAcceptQuest>
+  <MessageNoColonistCanAcceptQuest>Hiện không ai trong số {0} của bạn có thể nhận nhiệm vụ này.</MessageNoColonistCanAcceptQuest>
   <!-- EN: Cannot accept this quest. -->
-  <MessageCannotAcceptQuest>Không thể chấp nhận nhiệm vụ này.</MessageCannotAcceptQuest>
+  <MessageCannotAcceptQuest>Không thể nhận nhiệm vụ này.</MessageCannotAcceptQuest>
   <!-- EN: {0_definite} has accepted a quest: {1} -->
-  <MessageQuestAccepted>{0_definite} đã chấp nhận một nhiệm vụ: {1}</MessageQuestAccepted>
+  <MessageQuestAccepted>{0_definite} đã nhận nhiệm vụ {1}</MessageQuestAccepted>
   <!-- EN: {0} is leaving. -->
   <MessagePawnLeaving>{0} đang rời đi.</MessagePawnLeaving>
   <!-- EN: {0} are leaving. -->
   <MessagePawnsLeaving>{0} đang rời đi.</MessagePawnsLeaving>
 
   <!-- EN: The monument has been destroyed because you've built a disallowed building inside. -->
-  <MessageMonumentDestroyedBecauseOfDisallowedBuilding>Tượng đài đã bị phá hủy vì bạn đã xây dựng một tòa nhà không được phép bên trong.</MessageMonumentDestroyedBecauseOfDisallowedBuilding>
+  <MessageMonumentDestroyedBecauseOfDisallowedBuilding>Đài tưởng niệm bị phá hủy vì bạn đã xây một công trình bị cấm bên trong.</MessageMonumentDestroyedBecauseOfDisallowedBuilding>
 
   <!-- EN: Cannot apply: No reachable, un-reserved research bench available. -->
-  <MessageNoResearchBenchForTechprint>Không thể áp dụng: Không có bàn nghiên cứu có thể tiếp cận.</MessageNoResearchBenchForTechprint>
+  <MessageNoResearchBenchForTechprint>Không thể áp dụng bản thiết kế công nghệ. Cần bàn nghiên cứu có lối đi tới và chưa bị chiếm dụng.</MessageNoResearchBenchForTechprint>
 
   <!-- EN: No valid destination found for {0} -->
-  <NoValidDestinationFound>Không tìm thấy đích hợp lệ cho {0}</NoValidDestinationFound>
+  <NoValidDestinationFound>Không tìm thấy điểm đến hợp lệ cho {0}</NoValidDestinationFound>
 
   <!-- EN: An extracted tree just died. -->
-  <MessageMinifiedTreeDied>Một cây chiết vừa chết.</MessageMinifiedTreeDied>
+  <MessageMinifiedTreeDied>Một cây vừa bứng đã chết.</MessageMinifiedTreeDied>
   
   <!-- Research -->
   <!-- EN: Warning: Research will not begin until you build a research bench. -->
-  <MessageResearchMenuWithoutBench>Cảnh báo: Nghiên cứu sẽ không bắt đầu cho đến khi bạn xây dựng một bàn nghiên cứu.</MessageResearchMenuWithoutBench>
+  <MessageResearchMenuWithoutBench>Cảnh báo: Chưa thể bắt đầu nghiên cứu cho đến khi bạn xây bàn nghiên cứu.</MessageResearchMenuWithoutBench>
 
   <!-- EN: {0_indefinite} has triggered a proximity activator. -->
-  <MessageActivatorProximityTriggered>{0_indefinite} đã kích hoạt trình kích hoạt vùng lân cận.</MessageActivatorProximityTriggered>
+  <MessageActivatorProximityTriggered>{0_indefinite} đã làm bộ kích hoạt tầm gần hoạt động.</MessageActivatorProximityTriggered>
 
   <!-- EN: {0_label} is currently hidden. -->
   <MessageCannotSelectInvisibleStat>{0_label} hiện đang bị ẩn.</MessageCannotSelectInvisibleStat>
 
   <!-- EN: {PAWN_nameDef} is a prisoner -->
-  <MessagePrisonerCannotEquipWeapon>{PAWN_nameDef} là một tù nhân</MessagePrisonerCannotEquipWeapon>
+  <MessagePrisonerCannotEquipWeapon>{PAWN_nameDef} là tù nhân</MessagePrisonerCannotEquipWeapon>
 
   <!-- EN: Warning: {0_nameDef}'s beliefs oppose {1} work. {0_pronoun} may become unhappy. -->
-  <MessageIdeoOpposedWorkTypeSelected>Cảnh báo: Niềm tin của {0_nameDef} phản đối công việc của {1}. {0_pronoun} có thể trở nên không vui.</MessageIdeoOpposedWorkTypeSelected>
+  <MessageIdeoOpposedWorkTypeSelected>Cảnh báo: Tín ngưỡng của {0_nameDef} phản đối việc {1}. {0_pronoun} có thể không vui.</MessageIdeoOpposedWorkTypeSelected>
 
   <!-- EN: {0} is no longer assigned to {1_nameDef}. -->
-  <MessageBedLostAssignment>{0} không còn được chỉ định cho {1_nameDef}.</MessageBedLostAssignment>
+  <MessageBedLostAssignment>{0} không còn dành cho {1_nameDef}.</MessageBedLostAssignment>
   <!-- EN: {0} assigned to {1_nameDef} was destroyed. -->
-  <MessageBedDestroyed>{0} được nhượng lại cho {1_nameDef} đã bị hủy.</MessageBedDestroyed>
+  <MessageBedDestroyed>{0} dành cho {1_nameDef} đã bị phá hủy.</MessageBedDestroyed>
 
   <!-- Lord jobs -->
   <!-- EN: You need {0_indefinite}. -->
@@ -707,59 +707,59 @@
 
   <!-- Rituals -->
   <!-- EN: spectate -->
-  <Spectate>chiêm ngưỡng</Spectate>
+  <Spectate>dự khán</Spectate>
   <!-- EN: Assign to {0} -->
-  <AssignToRole>Giao cho {0}</AssignToRole>
+  <AssignToRole>Chỉ định vào vai {0}</AssignToRole>
   <!-- EN: {0} has begun. -->
   <RitualBegun>{0} đã bắt đầu.</RitualBegun>
   <!-- EN: The maximum number of {0}s is {1}. -->
-  <MaxPawnsPerRole>Số tối đa của {0} là {1}.</MaxPawnsPerRole>
+  <MaxPawnsPerRole>Vai trò {0} có tối đa {1} người.</MaxPawnsPerRole>
   <!-- EN: Role of {0} is locked. -->
   <RoleIsLocked>Vai trò của {0} đã bị khóa.</RoleIsLocked>
   <!-- EN: You need at least one participant. -->
   <MessageRitualNeedsAtLeastOnePerson>Bạn cần ít nhất một người tham gia.</MessageRitualNeedsAtLeastOnePerson>
   <!-- EN: You need at least one spectator. -->
-  <MessageRitualNeedsAtLeastOneSpectator>Bạn cần ít nhất một khán giả.</MessageRitualNeedsAtLeastOneSpectator>
+  <MessageRitualNeedsAtLeastOneSpectator>Bạn cần ít nhất một người dự khán.</MessageRitualNeedsAtLeastOneSpectator>
   <!-- EN: {0_labelShort} is downed. -->
-  <MessageRitualPawnDowned>{0_labelShort} đã ngã gục.</MessageRitualPawnDowned>
+  <MessageRitualPawnDowned>{0_labelShort} đã gục ngã.</MessageRitualPawnDowned>
   <!-- EN: {0_labelShort} is currently escaping. -->
-  <MessageRitualPawnPrisonerNotSecured>{0_labelShort} hiện đang trốn chạy.</MessageRitualPawnPrisonerNotSecured>
+  <MessageRitualPawnPrisonerNotSecured>{0_labelShort} đang bỏ trốn.</MessageRitualPawnPrisonerNotSecured>
   <!-- EN: {0_labelShort} is currently rebelling. -->
-  <MessageRitualPawnSlaveNotSecured>{0_labelShort} hiện đang nổi dậy.</MessageRitualPawnSlaveNotSecured>
+  <MessageRitualPawnSlaveNotSecured>{0_labelShort} đang nổi dậy.</MessageRitualPawnSlaveNotSecured>
   <!-- EN: {0_labelShort} is being released. -->
   <MessageRitualPawnReleased>{0_labelShort} đang được phóng thích.</MessageRitualPawnReleased>
   <!-- EN: {0_labelShort} is injured. -->
   <MessageRitualPawnInjured>{0_labelShort} bị thương.</MessageRitualPawnInjured>
   <!-- EN: {0_labelShort} must hold one of these roles -->
-  <MessageRitualRoleRequired>{0_labelShort} phải giữ một trong những vai trò này</MessageRitualRoleRequired>
+  <MessageRitualRoleRequired>{0_labelShort} phải đảm nhận một trong các vai trò sau</MessageRitualRoleRequired>
   <!-- EN: {0} must be a prisoner. -->
-  <MessageRitualRoleMustBePrisoner>{0} hẳn là một tù nhân.</MessageRitualRoleMustBePrisoner>
+  <MessageRitualRoleMustBePrisoner>{0} phải là tù nhân.</MessageRitualRoleMustBePrisoner>
   <!-- EN: {0} must be an animal. -->
-  <MessageRitualRoleMustBeAnimal>{0} hẳn là một con vật.</MessageRitualRoleMustBeAnimal>
+  <MessageRitualRoleMustBeAnimal>{0} phải là động vật.</MessageRitualRoleMustBeAnimal>
   <!-- EN: {0} must be a human. -->
-  <MessageRitualRoleMustBeHumanlike>{0} hẳn là một con người.</MessageRitualRoleMustBeHumanlike>
+  <MessageRitualRoleMustBeHumanlike>{0} phải là người.</MessageRitualRoleMustBeHumanlike>
   <!-- EN: {0} cannot be a baby. -->
-  <MessageRitualRoleCannotBeABaby>{0} không thể là trẻ con</MessageRitualRoleCannotBeABaby>
+  <MessageRitualRoleCannotBeABaby>{0} không được là em bé.</MessageRitualRoleCannotBeABaby>
   <!-- EN: No roles available for {0_labelShort}. -->
   <MessageRitualNoRolesAvailable>Không có vai trò nào cho {0_labelShort}.</MessageRitualNoRolesAvailable>
   <!-- EN: {0_labelShort} is not a member of any colony ideoligion. -->
-  <MessageRitualNotOfPlayerIdeo>{0_labelShort} không phải là thành viên của bất kỳ tín ngưỡng nào.</MessageRitualNotOfPlayerIdeo>
+  <MessageRitualNotOfPlayerIdeo>{0_labelShort} không theo tín ngưỡng nào của thuộc địa.</MessageRitualNotOfPlayerIdeo>
   <!-- EN: {0} must have eyes -->
   <MessageRitualRoleMustHaveEyes>{0} phải có mắt</MessageRitualRoleMustHaveEyes>
   <!-- EN: {0_labelShort} does not require further scarification. -->
-  <MessageRitualRoleMustRequireScarification>{0_labelShort} không yêu cầu quét thêm.</MessageRitualRoleMustRequireScarification>
+  <MessageRitualRoleMustRequireScarification>{0_labelShort} đã có đủ sẹo nghi lễ.</MessageRitualRoleMustRequireScarification>
   <!-- EN: {0_labelShort} does not require blinding. -->
-  <MessageRitualRoleMustRequireBlinding>{0_labelShort} không yêu cầu trám.</MessageRitualRoleMustRequireBlinding>
+  <MessageRitualRoleMustRequireBlinding>{0_labelShort} không cần làm lễ móc mắt.</MessageRitualRoleMustRequireBlinding>
   <!-- EN: {0} must be a prisoner or slave. -->
-  <MessageRitualRoleMustBePrisonerOrSlave>{0} hẳn là tù nhân hoặc nô lệ.</MessageRitualRoleMustBePrisonerOrSlave>
+  <MessageRitualRoleMustBePrisonerOrSlave>{0} phải là tù nhân hoặc nô lệ.</MessageRitualRoleMustBePrisonerOrSlave>
   <!-- EN: {0_labelShort} must be capable of fighting. -->
-  <MessageRitualRoleMustBeCapableOfFighting>{0_labelShort} hẳn là có khả năng chiến đấu.</MessageRitualRoleMustBeCapableOfFighting>
+  <MessageRitualRoleMustBeCapableOfFighting>{0_labelShort} phải có khả năng chiến đấu.</MessageRitualRoleMustBeCapableOfFighting>
   <!-- EN: this role cannot be played by someone else. -->
-  <MessageRitualRoleCannotReplaceRequiredPawn>vai trò này không thể được làm bởi người khác.</MessageRitualRoleCannotReplaceRequiredPawn>
+  <MessageRitualRoleCannotReplaceRequiredPawn>vai trò này không thể giao cho người khác.</MessageRitualRoleCannotReplaceRequiredPawn>
   <!-- EN: {0_labelShort} cannot connect to a Gauranlen tree because {0_possessive} connection was recently torn. -->
-  <MessageRitualRolePawnRecentlyTornConnection>{0_labelShort} không thể kết nối với cây Gauranlen vì kết nối {0_possessive} gần đây đã bị đứt.</MessageRitualRolePawnRecentlyTornConnection>
+  <MessageRitualRolePawnRecentlyTornConnection>{0_labelShort} không thể kết nối với cây Gauranlen vì mối liên kết {0_possessive} vừa bị cắt đứt.</MessageRitualRolePawnRecentlyTornConnection>
   <!-- EN: {0_labelShort} has the same ideoligion as the converter. -->
-  <MessageRitualRolePawnHasSameIdeo>{0_labelShort} có cùng tín ngưỡng như trình chuyển đổi.</MessageRitualRolePawnHasSameIdeo>
+  <MessageRitualRolePawnHasSameIdeo>{0_labelShort} có cùng tín ngưỡng với người chủ trì cải đạo.</MessageRitualRolePawnHasSameIdeo>
   <!-- EN: {0_labelShort} must be capable of wardening. -->
   <MessageRitualRoleMustBeCapableOfWardening>{0_labelShort} phải có khả năng làm quản ngục.</MessageRitualRoleMustBeCapableOfWardening>
   <!-- EN: {0} must be capable of {1}. -->
@@ -769,102 +769,102 @@
   <!-- EN: prisoners cannot {0}. -->
   <MessageRitualRoleMustNotBePrisonerToSpectate>tù nhân không thể {0}.</MessageRitualRoleMustNotBePrisonerToSpectate>
   <!-- EN: only {0} can {1}. -->
-  <MessageRitualRoleMustHaveIdeoToSpectate>chỉ {0} có thể {1}.</MessageRitualRoleMustHaveIdeoToSpectate>
+  <MessageRitualRoleMustHaveIdeoToSpectate>chỉ {0} mới có thể {1}.</MessageRitualRoleMustHaveIdeoToSpectate>
   <!-- EN: only {0} can fill the role of {1}. -->
-  <MessageRitualRoleMustHaveIdeoToDoRole>chỉ {0} mới có thể thực hiện vai trò của {1}.</MessageRitualRoleMustHaveIdeoToDoRole>
+  <MessageRitualRoleMustHaveIdeoToDoRole>chỉ {0} mới có thể đảm nhận vai trò {1}.</MessageRitualRoleMustHaveIdeoToDoRole>
   <!-- EN: must be colonist for the {0} role. -->
-  <MessageRitualRoleMustBeColonist>phải là cư dân cho vai trò {0}.</MessageRitualRoleMustBeColonist>
+  <MessageRitualRoleMustBeColonist>phải là cư dân mới được đảm nhận vai trò {0}.</MessageRitualRoleMustBeColonist>
   <!-- EN: must not be a prisoner for the {0} role. -->
-  <MessageRitualRoleMustBeFree>không được là tù nhân để đảm nhận vai trò {0}.</MessageRitualRoleMustBeFree>
+  <MessageRitualRoleMustBeFree>không được là tù nhân nếu muốn đảm nhận vai trò {0}.</MessageRitualRoleMustBeFree>
   <!-- EN: {0_labelShort} won't attend due to extreme temperature in the ritual area. -->
-  <MessageRitualWontAttendExtremeTemperature>{0_labelShort} sẽ không tham dự do nhiệt độ quá cao ở khu vực nghi lễ.</MessageRitualWontAttendExtremeTemperature>
+  <MessageRitualWontAttendExtremeTemperature>{0_labelShort} sẽ không tham dự vì khu vực làm lễ quá nóng hoặc quá lạnh.</MessageRitualWontAttendExtremeTemperature>
   <!-- EN: must be colonist and not enslaved for the {0} role. -->
-  <MessageRitualRoleMustBeFreeColonist>phải là cư dân và không phải là nô lệ cho vai trò {0}.</MessageRitualRoleMustBeFreeColonist>
+  <MessageRitualRoleMustBeFreeColonist>phải là cư dân tự do mới được đảm nhận vai trò {0}.</MessageRitualRoleMustBeFreeColonist>
   <!-- EN: {0} must have an animal with min body size of {1}. -->
-  <MessageRitualRoleMustHaveLargerBodySize>{0} phải có động vật có kích thước cơ thể tối thiểu là {1}.</MessageRitualRoleMustHaveLargerBodySize>
+  <MessageRitualRoleMustHaveLargerBodySize>{0} phải có một con vật có kích thước cơ thể từ {1} trở lên.</MessageRitualRoleMustHaveLargerBodySize>
   <!-- EN: {0_labelShort} is in a mental state. -->
-  <MessageRitualPawnMentalState>{0_labelShort} đang ở trạng thái tinh thần.</MessageRitualPawnMentalState>
+  <MessageRitualPawnMentalState>{0_labelShort} đang trong cơn rối loạn tinh thần.</MessageRitualPawnMentalState>
   <!-- EN: {0_labelShort} is already {1}. -->
   <MessageRitualPawnIsAlreadyBelievingIdeo>{0_labelShort} đã là {1}.</MessageRitualPawnIsAlreadyBelievingIdeo>
   <!-- EN: {0_labelShort} cannot take any other role than spectator. -->
-  <MessageRitualCannotAssignAnyRoleFromSpectating>{0_labelShort} không thể thực hiện bất kỳ vai trò nào khác ngoài người xem.</MessageRitualCannotAssignAnyRoleFromSpectating>
+  <MessageRitualCannotAssignAnyRoleFromSpectating>{0_labelShort} chỉ có thể tham gia với vai trò người dự khán.</MessageRitualCannotAssignAnyRoleFromSpectating>
   <!-- EN: {0} cannot be an imprisoned wild man/woman. -->
-  <MessageRitualRoleMustNotBeImprisonedWildMan>{0} không được là một người đàn ông/phụ nữ hoang dã bị giam cầm.</MessageRitualRoleMustNotBeImprisonedWildMan>
+  <MessageRitualRoleMustNotBeImprisonedWildMan>{0} không được là người hoang dã đang bị giam.</MessageRitualRoleMustNotBeImprisonedWildMan>
   <!-- EN: {0} must be free. -->
-  <MessageRitualRoleMustNotBeImprisoned>{0} phải miễn phí.</MessageRitualRoleMustNotBeImprisoned>
+  <MessageRitualRoleMustNotBeImprisoned>{0} phải là người tự do.</MessageRitualRoleMustNotBeImprisoned>
   <!-- EN: {0} cannot be a child. -->
-  <MessageRitualRoleCannotBeChild>{0} không thể là trẻ con.</MessageRitualRoleCannotBeChild>
+  <MessageRitualRoleCannotBeChild>{0} không được là trẻ em.</MessageRitualRoleCannotBeChild>
   <!-- EN: {0} cannot be a baby. -->
-  <MessageRitualRoleCannotBeBaby>{0} không thể là em bé.</MessageRitualRoleCannotBeBaby>
+  <MessageRitualRoleCannotBeBaby>{0} không được là em bé.</MessageRitualRoleCannotBeBaby>
   <!-- EN: {0} is busy. -->
   <MessageRitualRoleBusy>{0} đang bận.</MessageRitualRoleBusy>
 
   <!-- EN: You must select a site to continue. -->
-  <MessagePlayerMustSelectTile>Bạn phải chọn một nơi để tiếp tục.</MessagePlayerMustSelectTile>
+  <MessagePlayerMustSelectTile>Bạn phải chọn một địa điểm để tiếp tục.</MessagePlayerMustSelectTile>
 
   <!-- EN: Cannot plant {0_labelShort} -->
   <CannotPlantThing>Không thể trồng {0_labelShort}</CannotPlantThing>
   <!-- EN: Need more fertile terrain. -->
-  <MessageWarningNotEnoughFertility>Cần nhiều địa hình màu mỡ.</MessageWarningNotEnoughFertility>
+  <MessageWarningNotEnoughFertility>Cần đất màu mỡ hơn.</MessageWarningNotEnoughFertility>
   <!-- EN: Temperature too extreme. -->
   <CannotPlantExtremeTemp>Nhiệt độ quá khắc nghiệt.</CannotPlantExtremeTemp>
   <!-- EN: Plants cannot grow on this terrain. -->
   <CannotPlantMissingTerrainTag>Cây không thể mọc trên địa hình này.</CannotPlantMissingTerrainTag>
   <!-- EN: blocked by {0_label}. -->
-  <BlockedBy>bị chặn bởi {0_label}</BlockedBy>
+  <BlockedBy>bị {0_label} chắn.</BlockedBy>
   <!-- EN: Cannot be planted next to {0_label}. -->
   <AdjacentSowBlocker>Không thể trồng bên cạnh {0_label}.</AdjacentSowBlocker>
   <!-- EN: Too close to {0_label}. -->
-  <TooCloseToOtherPlant>Quá gần với {0_label}.</TooCloseToOtherPlant>
+  <TooCloseToOtherPlant>Quá gần {0_label}.</TooCloseToOtherPlant>
   <!-- EN: Too close to {0}'s planting location. -->
-  <TooCloseToOtherSeedPlantCell>Quá gần vị trí trồng của {0}.</TooCloseToOtherSeedPlantCell>
+  <TooCloseToOtherSeedPlantCell>Quá gần chỗ trồng {0}.</TooCloseToOtherSeedPlantCell>
   <!-- EN: Cannot be placed on {0}. -->
   <MessageCannotBePlacedOn>Không thể đặt trên {0}.</MessageCannotBePlacedOn>
 
   <!-- EN: Warning: {0} has been marked for cutting. -->
-  <MessageWarningCutImportantPlant>Cảnh báo: {0} đã được đánh dấu để cắt.</MessageWarningCutImportantPlant>
+  <MessageWarningCutImportantPlant>Cảnh báo: {0} đã được đánh dấu để chặt bỏ.</MessageWarningCutImportantPlant>
 
   <!-- EN: {0_labelShort} is incapable of manipulation. -->
-  <MessageIncapableOfManipulation>{0_labelShort} không thể thao túng.</MessageIncapableOfManipulation>
+  <MessageIncapableOfManipulation>{0_labelShort} không có khả năng thao tác.</MessageIncapableOfManipulation>
 
   <!-- EN: {0_labelShort} activation canceled -->
   <MessageActivationCanceled>Đã hủy kích hoạt {0_labelShort}</MessageActivationCanceled>
 
   <!-- EN: Nothing is currently buildable in category -->
-  <NothingAvailableInCategory>Hiện tại không có gì có thể xây dựng được trong danh mục</NothingAvailableInCategory>
+  <NothingAvailableInCategory>Hiện chưa xây được công trình nào trong nhóm này</NothingAvailableInCategory>
 
   <!-- EN: Storage settings linked for {0} buildings. -->
-  <SettingsLinkedFor>Cài đặt khu vực kho được tích hợp cho {0} tòa nhà.</SettingsLinkedFor>
+  <SettingsLinkedFor>Đã liên kết thiết lập kho chứa của {0} công trình.</SettingsLinkedFor>
   <!-- EN: Storage settings linked for 1 building. -->
-  <SettingsLinkedForSingular>Đã liên kết thiết lập lưu trữ cho 1 công trình.</SettingsLinkedForSingular>
+  <SettingsLinkedForSingular>Đã liên kết thiết lập kho chứa của 1 công trình.</SettingsLinkedForSingular>
   <!-- EN: Storage settings unlinked for {0} buildings. -->
-  <SettingsUnlinkedFor>Đã hủy tích hợp cài đặt khu vực kho cho {0} tòa nhà.</SettingsUnlinkedFor>
+  <SettingsUnlinkedFor>Đã hủy liên kết thiết lập kho chứa của {0} công trình.</SettingsUnlinkedFor>
   <!-- EN: Storage settings unlinked for 1 building. -->
-  <SettingsUnlinkedForSingular>Đã hủy liên kết thiết lập lưu trữ cho 1 công trình.</SettingsUnlinkedForSingular>
+  <SettingsUnlinkedForSingular>Đã hủy liên kết thiết lập kho chứa của 1 công trình.</SettingsUnlinkedForSingular>
   <!-- EN: Storage settings copied to clipboard. -->
-  <StorageSettingsCopiedToClipboard>Đã sao chép cài đặt khu vực kho vào bộ nhớ tạm.</StorageSettingsCopiedToClipboard>
+  <StorageSettingsCopiedToClipboard>Đã sao chép thiết lập kho chứa vào bộ nhớ tạm.</StorageSettingsCopiedToClipboard>
   <!-- EN: Storage settings pasted from clipboard. -->
-  <StorageSettingsPastedFromClipboard>Đã dán cài đặt khu vực kho từ bộ nhớ tạm.</StorageSettingsPastedFromClipboard>
+  <StorageSettingsPastedFromClipboard>Đã dán thiết lập kho chứa từ bộ nhớ tạm.</StorageSettingsPastedFromClipboard>
   
   <!-- EN: {0_label} requires adjacent walls to function. -->
   <MessageBuildingRequiresAdjacentWalls>{0_label} cần có tường liền kề để hoạt động.</MessageBuildingRequiresAdjacentWalls>
 
   <!-- EN: Cannot skip: Refugee -->
-  <MessageLodgersCantFarskip>Không thể dịch chuyển: Người tị nạn</MessageLodgersCantFarskip>
+  <MessageLodgersCantFarskip>Không thể dịch chuyển: Dân tị nạn</MessageLodgersCantFarskip>
   
   <!-- EN: {HACKER_nameDef}'s hacking has been detected. {HACKER_pronoun} has been locked out for {DURATION}. -->
-  <MessageHackerLockedOut>Việc xâm nhập của {HACKER_nameDef} đã bị phát hiện. {HACKER_pronoun} bị khóa truy cập trong {DURATION}.</MessageHackerLockedOut>
+  <MessageHackerLockedOut>Vụ hack của {HACKER_nameDef} đã bị phát hiện. {HACKER_pronoun} bị khóa quyền truy cập trong {DURATION}.</MessageHackerLockedOut>
   <!-- EN: {HACKER_nameDef}'s hacking has been detected. {HACKER_pronoun} has been locked out permanently. -->
-  <MessageHackerLockedOutPermanently>Việc xâm nhập của {HACKER_nameDef} đã bị phát hiện. {HACKER_pronoun} bị khóa truy cập vĩnh viễn.</MessageHackerLockedOutPermanently>
+  <MessageHackerLockedOutPermanently>Vụ hack của {HACKER_nameDef} đã bị phát hiện. {HACKER_pronoun} bị khóa quyền truy cập vĩnh viễn.</MessageHackerLockedOutPermanently>
   <!-- EN: {0_labelShort} can be hacked again. -->
-  <MessageHackableUnlocked>Có thể xâm nhập {0_labelShort} lần nữa.</MessageHackableUnlocked>
+  <MessageHackableUnlocked>Có thể hack {0_labelShort} trở lại.</MessageHackableUnlocked>
 
   <!-- EN: Shuttle cannot land here -->
   <ShuttleCannotLand>Tàu con thoi không thể hạ cánh ở đây</ShuttleCannotLand>
   <!-- EN: The shuttle has arrived. -->
-  <MessageShuttleArrived>Tàu đưa đón đã đến.</MessageShuttleArrived>
+  <MessageShuttleArrived>Tàu con thoi đã đến.</MessageShuttleArrived>
 
   <!-- EN: Warning: {THING_labelCap} will not function in this biome -->
-  <MessageGroundPenetratingScannerNoBedrock>Cảnh báo: {THING_labelCap} sẽ không hoạt động trong quần xã này</MessageGroundPenetratingScannerNoBedrock>
+  <MessageGroundPenetratingScannerNoBedrock>Cảnh báo: {THING_labelCap} sẽ không hoạt động trong quần xã sinh vật này</MessageGroundPenetratingScannerNoBedrock>
 
 </LanguageData>

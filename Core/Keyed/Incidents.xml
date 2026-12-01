@@ -167,7 +167,7 @@
   <!-- EN: {1} contacts you on radio. They are holding former colonist {PAWN_labelShort} for ransom.\n\nThey're willing to release {PAWN_objective} back to you in exchange for {2} silver. -->
   <RansomDemand>{1} liên lạc với bạn qua bộ đàm. Chúng đang bắt giữ cựu cư dân {PAWN_labelShort} để đòi tiền chuộc.\n\nChúng đồng ý thả {PAWN_objective} về với bạn để đổi lấy {2} bạc.</RansomDemand>
   <!-- EN: Accept -->
-  <RansomDemand_Accept>Chấp nhận</RansomDemand_Accept>
+  <RansomDemand_Accept>Đồng ý</RansomDemand_Accept>
   <!-- EN: Reject -->
   <RansomDemand_Reject>Từ chối</RansomDemand_Reject>
   
@@ -197,9 +197,9 @@
   
   <!-- Caravan request -->
   <!-- EN: Caravan request -->
-  <LetterLabelCaravanRequest>Yêu cầu đoàn lữ hành</LetterLabelCaravanRequest>
+  <LetterLabelCaravanRequest>Đơn giao thương</LetterLabelCaravanRequest>
   <!-- EN: A nearby settlement, {0}, contacts you with a special trade request. They would like to purchase:\n\n  {1} (worth {2})\n\nIn return, they offer:\n\n  {3} (worth {4})\n\nThis request expires after: {5}\n\nIf you want to make the trade, send a caravan with the requested supplies. The estimated travel time is {6}. You can review this offer by selecting {0} on the world map. -->
-  <LetterCaravanRequest>Một khu định cư gần đó là {0} vừa liên hệ với bạn kèm theo một yêu cầu giao dịch đặc biệt. Họ muốn mua:\n\n  {1} (trị giá {2})\n\nĐổi lại, họ sẽ trả:\n\n  {3} (trị giá {4})\n\nYêu cầu này sẽ hết hạn sau: {5}\n\nNếu muốn thực hiện giao dịch, hãy cử một đoàn lữ hành mang theo số vật tư được yêu cầu tới đó. Thời gian di chuyển ước tính là {6}. Bạn có thể xem lại lời đề nghị này bằng cách chọn {0} trên bản đồ thế giới.</LetterCaravanRequest>
+  <LetterCaravanRequest>Khu định cư {0} ở gần đây vừa gửi cho bạn một đơn giao thương đặc biệt. Họ muốn mua:\n\n  {1} (trị giá {2})\n\nĐổi lại, họ sẽ trả:\n\n  {3} (trị giá {4})\n\nĐơn giao thương này sẽ hết hạn sau: {5}\n\nNếu muốn giao dịch, hãy cử một đoàn lữ hành mang theo số vật tư được yêu cầu tới đó. Thời gian di chuyển ước tính là {6}. Bạn có thể xem lại đơn giao thương bằng cách chọn {0} trên bản đồ thế giới.</LetterCaravanRequest>
   <!-- EN: Requesting: {0} ({2}) ({1} left) -->
   <CaravanRequestInfo>Yêu cầu: {0} ({2}) (còn {1})</CaravanRequestInfo>
   <!-- EN: normal quality or better -->

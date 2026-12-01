@@ -20,7 +20,7 @@
   <!-- EN: Reset all -->
   <ResetAll>Đặt lại tất cả</ResetAll>
   <!-- EN: Disable -->
-  <Disable>Vô hiệu hóa</Disable>
+  <Disable>Tắt</Disable>
   <!-- EN: Modify -->
   <Modify>Tùy chỉnh</Modify>
   <!-- EN: Settle here anyway? -->
@@ -485,7 +485,7 @@
   <!-- EN: Misc -->
   <MiscRecordsCategory>Thông tin khác</MiscRecordsCategory>
   <!-- EN: Chemical -->
-  <Chemical>Hóa chất</Chemical>
+  <Chemical>Hoạt chất</Chemical>
   <!-- EN: High gain per dose -->
   <HighGain>Mức phê tăng mỗi liều</HighGain>
   <!-- EN: High fall rate -->
@@ -615,7 +615,7 @@
   <!-- EN: has trait -->
   <MeditationFocusEnabledByTrait>có tính cách</MeditationFocusEnabledByTrait>
   <!-- EN: has health condition -->
-  <MeditationFocusEnabledByHediff>có tình trạng sức khỏe</MeditationFocusEnabledByHediff> 
+  <MeditationFocusEnabledByHediff>có vấn đề sức khỏe</MeditationFocusEnabledByHediff>
   <!-- EN: does not have trait -->
   <MeditationFocusDisabledByTrait>không có tính cách</MeditationFocusDisabledByTrait>
   <!-- EN: Enables meditation focus types -->
@@ -659,9 +659,9 @@
   <!-- EN: Negotiator: {0} (+{1}) -->
   <NegotiatorTradeDialogInfo>Người đàm phán: {0} (+{1})</NegotiatorTradeDialogInfo>
   <!-- EN: Your negotiator {1_labelShort} cannot talk properly because of poor health. -->
-  <NegotiatorTalkingImpaired>Người đàm phán {1_labelShort} của bạn gặp khó khăn khi nói do tình trạng sức khỏe.</NegotiatorTalkingImpaired>
+  <NegotiatorTalkingImpaired>Người đàm phán {1_labelShort} của bạn gặp khó khăn khi nói do vấn đề sức khỏe.</NegotiatorTalkingImpaired>
   <!-- EN: Your negotiator {1_labelShort} cannot hear properly because of poor health. -->
-  <NegotiatorHearingImpaired>Người đàm phán {1_labelShort} của bạn gặp khó khăn khi nghe do tình trạng sức khỏe.</NegotiatorHearingImpaired>
+  <NegotiatorHearingImpaired>Người đàm phán {1_labelShort} của bạn gặp khó khăn khi nghe do vấn đề sức khỏe.</NegotiatorHearingImpaired>
   <!-- EN: This will affect trade prices.\n\nConsider using a healthier negotiator. -->
   <NegotiatorCapacityImpaired>Điều này sẽ ảnh hưởng đến giá giao dịch.\n\nBạn có thể chọn một người đàm phán khỏe hơn.</NegotiatorCapacityImpaired>
   <!-- EN: Trader has insufficient silver to fully cover this transaction.  Proceed anyways? -->
@@ -763,7 +763,7 @@
   <!-- EN: Includes carried items and equipped items. Carrying less than the maximum gives a speed bonus. -->
   <CaravanMassUsageTooltip>Tính cả vật phẩm mang theo và đồ đang trang bị. Đoàn di chuyển nhanh hơn nếu mang dưới tải trọng tối đa.</CaravanMassUsageTooltip>
   <!-- EN: Visibility is how easy your caravan is to notice.\n\nIt multiplies the chance that your caravan will be waylaid by enemies.\n\nVisibility does not affect your ability to find things you want.\n\nVisibility is based on the total body size of all people and animals in the caravan. -->
-  <CaravanVisibilityTip>Độ dễ bị phát hiện cho biết đoàn lữ hành của bạn dễ lọt vào mắt người khác đến đâu.\n\nTỉ lệ bị kẻ thù phục kích được nhân với chỉ số này.\n\nChỉ số này không ảnh hưởng đến khả năng tìm thấy thứ bạn đang kiếm.\n\nChỉ số này phụ thuộc vào tổng kích thước cơ thể của người và động vật trong đoàn.</CaravanVisibilityTip>
+  <CaravanVisibilityTip>Độ gây chú ý cho biết đoàn lữ hành của bạn dễ bị phát hiện đến mức nào.\n\nTỉ lệ bị kẻ thù phục kích được nhân với chỉ số này.\n\nChỉ số này không ảnh hưởng đến khả năng tìm thấy thứ bạn đang kiếm.\n\nChỉ số này phụ thuộc vào tổng kích thước cơ thể của người và vật nuôi trong đoàn.</CaravanVisibilityTip>
   <!-- EN: Days of food -->
   <DaysWorthOfFood>Số ngày lương thực đủ dùng</DaysWorthOfFood>
   <!-- EN: rot in {0} -->
@@ -1213,7 +1213,7 @@
   <!-- EN: {0_labelShort} has scaria, which can only be treated medically. -->
   <AbilityCantApplyToScaria>{0_labelShort} mắc scaria. Bệnh này phải được chữa trị y tế.</AbilityCantApplyToScaria>
   <!-- EN: {0} doesn't work on the '{1}' mental state. -->
-  <AbilityDoesntWorkOnMentalState>{0} không có tác dụng với trạng thái tinh thần '{1}'.</AbilityDoesntWorkOnMentalState>
+  <AbilityDoesntWorkOnMentalState>{0} không có tác dụng với rối loạn tinh thần '{1}'.</AbilityDoesntWorkOnMentalState>
   <!-- EN: {0_labelShort} has zero resistance. -->
   <AbilityCantApplyNoResistance>Độ phản kháng của {0_labelShort} đã về 0.</AbilityCantApplyNoResistance>
   <!-- EN: {0_labelShort} is downed. -->
@@ -1302,7 +1302,7 @@
   <!-- EN: Pregnant -->
   <AnimalPregnant>Mang thai</AnimalPregnant>
   <!-- EN: Bonded -->
-  <AnimalBonded>Đã liên kết</AnimalBonded>
+  <AnimalBonded>Đã gắn bó</AnimalBonded>
   <!-- EN: Slaughter -->
   <AllowSlaughter>Giết mổ</AllowSlaughter>
 
@@ -1333,9 +1333,9 @@
   <!-- EN: Allow pregnant animals to be slaughtered along with other females of the same species. -->
   <AutoSlaughterHeaderTooltipAllowSlaughterPregnant>Cho phép giết mổ động vật có thai cùng với những con cái khác cùng loài.</AutoSlaughterHeaderTooltipAllowSlaughterPregnant>
   <!-- EN: The current number of bonded animals in the colony. -->
-  <AutoSlaughterHeaderTooltipCurrentBonded>Số lượng động vật trong đàn hiện tại ở thuộc địa.</AutoSlaughterHeaderTooltipCurrentBonded>
+  <AutoSlaughterHeaderTooltipCurrentBonded>Số vật nuôi gắn bó hiện có trong thuộc địa.</AutoSlaughterHeaderTooltipCurrentBonded>
   <!-- EN: Allow bonded animals to be slaughtered. -->
-  <AutoSlaughterHeaderTooltipAllowSlaughterBonded>Cho phép giết mổ động vật ngoại quan.</AutoSlaughterHeaderTooltipAllowSlaughterBonded>
+  <AutoSlaughterHeaderTooltipAllowSlaughterBonded>Cho phép giết mổ vật nuôi gắn bó.</AutoSlaughterHeaderTooltipAllowSlaughterBonded>
 
   <!-- EN: Click to set an animal count limit. -->
   <AutoSlaughterTooltipSetLimit>Nhấp để đặt giới hạn số lượng động vật.</AutoSlaughterTooltipSetLimit>
@@ -1423,7 +1423,7 @@
   <ColorTemperatureTooltip>Chọn một màu bằng cách đặt bảng màu. Lưu ý: Điều này chỉ ảnh hưởng đến màu sắc trực quan, không ảnh hưởng đến lượng nhiệt tỏa ra.</ColorTemperatureTooltip>
 
   <!-- EN: {0_labelShort} is psychically deaf. -->
-  <CannotShootPawnIsPsychicallyDeaf>{0_labelShort} điếc tâm linh.</CannotShootPawnIsPsychicallyDeaf>
+  <CannotShootPawnIsPsychicallyDeaf>{0_labelShort} vía nặng như chì.</CannotShootPawnIsPsychicallyDeaf>
 
   <!-- EN: Search the current map. -->
   <SearchTheMap>Tìm trên bản đồ hiện tại</SearchTheMap>

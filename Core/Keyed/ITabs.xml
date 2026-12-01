@@ -101,7 +101,7 @@
   <!-- EN: Relations gain on release -->
   <PrisonerReleasePotentialRelationGains>Thiện chí nhận được khi phóng thích</PrisonerReleasePotentialRelationGains>
   <!-- EN: The faction goodwill you will get from the prisoner's faction if you release them. This is affected by the prisoner's identity, health, and mental condition. -->
-  <PrisonerReleaseRelationGainsDesc>Điểm thiện chí bạn nhận được từ phe của tù nhân nếu trả tự do cho họ. Mức này phụ thuộc vào thân phận, sức khỏe và trạng thái tinh thần của tù nhân.</PrisonerReleaseRelationGainsDesc>
+  <PrisonerReleaseRelationGainsDesc>Điểm thiện chí bạn nhận được từ phe của tù nhân khi phóng thích họ. Mức này phụ thuộc vào thân phận, sức khỏe và trạng thái tinh thần của tù nhân.</PrisonerReleaseRelationGainsDesc>
   <!-- EN: Prison break interval -->
   <PrisonBreakMTBDays>Chu kỳ vượt ngục</PrisonBreakMTBDays>
   <!-- EN: The average days awake between prison breaks. This is affected by mood, mobility, the number of prison doors, and time since the last prison break.\n\nNote that this does not include time spent asleep. -->
@@ -349,7 +349,7 @@
   <!-- EN: Loaded -->
   <LoadedItems>Vật phẩm đã chất lên</LoadedItems>
   <!-- EN: pack animals -->
-  <PackAnimalsCountLower>thú thồ hàng</PackAnimalsCountLower>
+  <PackAnimalsCountLower>thú thồ</PackAnimalsCountLower>
   <!-- EN: mentally broken -->
   <InMentalStateCountLower>suy sụp tinh thần</InMentalStateCountLower>
 

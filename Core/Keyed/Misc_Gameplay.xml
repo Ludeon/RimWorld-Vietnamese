@@ -167,15 +167,15 @@
   <!-- EN: Broken down -->
   <BrokenDown>Hỏng hóc</BrokenDown>
   <!-- EN: (bond) -->
-  <BondBrackets>(liên kết)</BondBrackets>
+  <BondBrackets>(gắn bó)</BondBrackets>
   <!-- EN: Fuel -->
   <Fuel>Nhiên liệu</Fuel>
   <!-- EN: Fuel -->
   <FuelLevelGizmoLabel>Nhiên liệu</FuelLevelGizmoLabel>
   <!-- EN: Set target fuel level to {0} -->
-  <SetTargetFuelLevel>Đặt mức nhiên liệu ở {0}</SetTargetFuelLevel>
+  <SetTargetFuelLevel>Đặt mức nhiên liệu mục tiêu thành {0}</SetTargetFuelLevel>
   <!-- EN: Set target fuel level to {0}\nMax distance: {1} tiles -->
-  <SetPodLauncherTargetFuelLevel>Đặt mức nhiên liệu ở {0}\nTầm bay tối đa: {1} ô</SetPodLauncherTargetFuelLevel>
+  <SetPodLauncherTargetFuelLevel>Đặt mức nhiên liệu mục tiêu thành {0}\nTầm bay tối đa: {1} ô</SetPodLauncherTargetFuelLevel>
   <!-- EN: Target fuel level: {0} -->
   <ConfiguredTargetFuelLevel>Mức nhiên liệu mục tiêu: {0}</ConfiguredTargetFuelLevel>
   <!-- EN: enemies -->
@@ -223,7 +223,7 @@
   <!-- EN: {0} prisoners -->
   <CaravanPrisonersCount>{0} tù nhân</CaravanPrisonersCount>
   <!-- EN: {0} in mental state -->
-  <CaravanPawnsInMentalState>{0} đang suy sụp tinh thần</CaravanPawnsInMentalState>
+  <CaravanPawnsInMentalState>{0} đang trong cơn rối loạn tinh thần</CaravanPawnsInMentalState>
   <!-- EN: {0} downed -->
   <CaravanPawnsDowned>{0} đã gục ngã</CaravanPawnsDowned>
   <!-- EN: Traveling. -->
@@ -372,7 +372,7 @@
   <DownedLower>gục ngã</DownedLower>
   <!-- EN: resting -->
  <!-- EN: resting -->
-  <Carried>đang cõng</Carried>
+  <Carried>đang nghỉ</Carried>
   <!-- EN: Rideable animals / people -->
   <RideableAnimalsPerPeople>Thú cưỡi / người</RideableAnimalsPerPeople>
   <!-- EN: Multiplier from ridden animals -->
@@ -416,7 +416,7 @@
   <!-- EN: {0} wildness -->
   <CreatureWildness>{0} hoang dã</CreatureWildness>
   <!-- EN: {0} trainability -->
-  <CreatureTrainability>Mức độ thuần hóa: {0}</CreatureTrainability>
+  <CreatureTrainability>Khả năng huấn luyện của {0}</CreatureTrainability>
   <!-- EN: Follow master while drafted -->
   <CreatureFollowDrafted>Theo chủ khi chủ được triệu tập</CreatureFollowDrafted>
   <!-- EN: Follow master while doing field work -->
@@ -639,7 +639,7 @@
  <!-- EN: Resulting from trait -->
   <ComesFromTrait>Do tính cách</ComesFromTrait>
   <!-- EN: Resulting from condition -->
-  <ComesFromHediff>Do tình trạng sức khỏe</ComesFromHediff>
+  <ComesFromHediff>Do vấn đề sức khỏe</ComesFromHediff>
   <!-- EN: Adds need -->
   <AddsNeed>Thêm nhu cầu</AddsNeed>
   <!-- EN: Adds needs -->
@@ -1141,7 +1141,7 @@
   <!-- EN: Cannot hit target. -->
   <CannotHit>Không thể bắn trúng mục tiêu.</CannotHit>
   <!-- EN: Manhunter chance per hit -->
-  <ManhunterPerHit>Tỉ lệ thú hóa điên mỗi phát bắn</ManhunterPerHit>
+  <ManhunterPerHit>Tỉ lệ thú nổi điên mỗi phát bắn</ManhunterPerHit>
 
   <!-- Meal -->
   <!-- EN: Ingredients -->
@@ -1293,7 +1293,7 @@
   <!-- EN: Toggle visibility of names of landforms. -->
   <ShowWorldFeaturesToggleButton>Bật/tắt hiển thị tên các địa danh tự nhiên.</ShowWorldFeaturesToggleButton>
   <!-- EN: Toggle heat overlay. This shows the air temperature in each room and outdoors.\n\nColonists will be unhappy if the temperature is too high or too low. Exposure to extreme temperatures can lead to hypothermia, frostbite, heatstroke, burns, and death. -->
-  <ShowTemperatureOverlayToggleButton>Bật/tắt lớp phủ nhiệt độ.\n\nHiển thị nhiệt độ không khí trong từng căn phòng cũng như ngoài trời.\n\nCư dân sẽ bất mãn nếu nhiệt độ quá nóng hoặc quá lạnh. Tiếp xúc với nền nhiệt khắc nghiệt có thể gây hạ thân nhiệt, tê cóng, sốc nhiệt, bỏng và tử vong.</ShowTemperatureOverlayToggleButton>
+  <ShowTemperatureOverlayToggleButton>Bật/tắt lớp phủ nhiệt độ. Lớp phủ cho biết nhiệt độ không khí trong từng phòng và ngoài trời.\n\nCư dân sẽ khó chịu nếu trời quá nóng hoặc quá lạnh. Nhiệt độ khắc nghiệt có thể khiến họ bị hạ thân nhiệt, tê cóng, sốc nhiệt, bỏng hoặc tử vong.</ShowTemperatureOverlayToggleButton>
 
 <!-- Hotkeys -->
   <!-- EN: Hotkey -->
@@ -1485,7 +1485,7 @@
   <!-- EN: Everyone is dead or gone. Perhaps someone will find a use for the ruins of this place.\n\nChoose new wanderers arrive at your colony and continue the story. -->
   <GameOverCreateNewWanderersText>Mọi người đều đã chết hoặc rời đi. Có lẽ kẻ khác sẽ tìm thấy công dụng cho đống phế tích này.\n\nHãy chọn những lữ khách mới đặt chân đến thuộc địa và viết tiếp câu chuyện.</GameOverCreateNewWanderersText>
   <!-- EN: Main menu -->
-  <GameOverMainMenu>Màn hình chính</GameOverMainMenu>
+  <GameOverMainMenu>Menu chính</GameOverMainMenu>
   <!-- EN: No colony -->
   <NoColony>Không có thuộc địa</NoColony>
   <!-- EN: cannot reach any destination -->
@@ -1615,9 +1615,9 @@
   <!-- EN: {Key:Cancel}: Exit planning mode. -->
   <RoutePlannerPressEscapeToExitController>{Key:Cancel}: Thoát chế độ hoạch định.</RoutePlannerPressEscapeToExitController>
   <!-- EN: ESC: Return to the caravan formation dialog. -->
-  <RoutePlannerPressEscapeToReturnToCaravanFormationDialog>ESC: Quay lại bảng lập đoàn lữ hành.</RoutePlannerPressEscapeToReturnToCaravanFormationDialog>
+  <RoutePlannerPressEscapeToReturnToCaravanFormationDialog>ESC: Quay lại hộp thoại Tập hợp đoàn lữ hành.</RoutePlannerPressEscapeToReturnToCaravanFormationDialog>
   <!-- EN: {Key:Cancel}: Return to the caravan formation dialog. -->
-  <RoutePlannerPressEscapeToReturnToCaravanFormationDialogController>{Key:Cancel}: Quay lại bảng lập đoàn lữ hành.</RoutePlannerPressEscapeToReturnToCaravanFormationDialogController>
+  <RoutePlannerPressEscapeToReturnToCaravanFormationDialogController>{Key:Cancel}: Quay lại hộp thoại Tập hợp đoàn lữ hành.</RoutePlannerPressEscapeToReturnToCaravanFormationDialogController>
   <!-- EN: Est. travel time: {0} -->
   <EstimatedTimeToWaypoint>Thời gian di chuyển dự kiến: {0}</EstimatedTimeToWaypoint>
   <!-- EN: Est. travel time (from previous waypoint): {0} -->
@@ -1937,7 +1937,7 @@
   <!-- EN: must be drafted. -->
   <AbilityDisabledUndrafted>phải được triệu tập.</AbilityDisabledUndrafted>
   <!-- EN: ability on cooldown. It will be available in {0}. -->
-  <AbilityOnCooldown>năng lực đang hồi chiêu. Sẽ sẵn sàng sau {0}.</AbilityOnCooldown>
+  <AbilityOnCooldown>chưa hết thời gian hồi. Có thể dùng lại sau {0}.</AbilityOnCooldown>
   <!-- EN: ability out of charges. -->
   <AbilityNoCharges>năng lực đã hết lượt dùng.</AbilityNoCharges>
   <!-- EN: ability already queued. -->
@@ -1954,9 +1954,9 @@
   <Charges>Số lượt dùng</Charges>
 
   <!-- EN: {0_nameDef} is in a mental state. -->
-  <PawnIsInMentalState>{0_nameDef} đang mất kiểm soát.</PawnIsInMentalState>
+  <PawnIsInMentalState>{0_nameDef} đang trong cơn rối loạn tinh thần.</PawnIsInMentalState>
   <!-- EN: {0_nameDef} is in an aggressive mental state. -->
-  <PawnIsInAggroMentalState>{0_nameDef} đang phát cuồng.</PawnIsInAggroMentalState>
+  <PawnIsInAggroMentalState>{0_nameDef} đang trong cơn rối loạn tinh thần và có hành vi hung hăng.</PawnIsInAggroMentalState>
 
   <!-- EN: Disabled work -->
   <DisabledWorkLabel>Công việc bị vô hiệu hóa</DisabledWorkLabel>
@@ -2156,11 +2156,11 @@
   <!-- EN: Shield energy -->
   <ShieldEnergy>Năng lượng khiên</ShieldEnergy>
   <!-- EN: Shield cooldown -->
-  <ShieldTimeToRecovery>Thời gian hồi phục</ShieldTimeToRecovery>
+  <ShieldTimeToRecovery>Thời gian hồi khiên</ShieldTimeToRecovery>
   <!-- EN: Shield duration -->
   <ShieldDuration>Thời lượng khiên</ShieldDuration>
   <!-- EN: On cooldown -->
-  <ShieldOnCooldown>Đang hồi phục</ShieldOnCooldown>
+  <ShieldOnCooldown>Khiên đang hồi</ShieldOnCooldown>
   <!-- EN: Below minimum energy -->
   <ShieldBelowMinHitpoints>Dưới mức năng lượng tối thiểu</ShieldBelowMinHitpoints>
   <!-- EN: A low-angle projected shield that will attempt to stop incoming projectiles or shrapnel. It prevents the wearer from firing out, and shuts down instantly if hit by an EMP. -->
@@ -2176,7 +2176,7 @@
   <!-- EN: Blocked by roof -->
   <CannotUseScannerRoofed>Bị chặn bởi mái che</CannotUseScannerRoofed>
   <!-- EN: Biome does not contain drillable resources -->
-  <CannotUseScannerNoBedrock>Quần xã này không có tài nguyên có thể khoan</CannotUseScannerNoBedrock>
+  <CannotUseScannerNoBedrock>Quần xã sinh vật này không có tài nguyên có thể khoan</CannotUseScannerNoBedrock>
   
   <!-- Quests -->
   <!-- EN: Cannot accept this quest {GERUND} {LAYER}. -->

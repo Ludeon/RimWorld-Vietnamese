@@ -17,7 +17,7 @@
   <!-- EN: (none) -->
   <NoneBrackets>(không có)</NoneBrackets>
   <!-- EN: This colonist is not able to do any work of this type because of their health condition. -->
-  <IncapableOfWorkTypeBecauseOfCapacities>Cư dân này không thể làm bất kỳ công việc nào thuộc loại này do tình trạng sức khỏe.</IncapableOfWorkTypeBecauseOfCapacities>
+  <IncapableOfWorkTypeBecauseOfCapacities>Cư dân này không thể làm công việc nào thuộc loại này do vấn đề sức khỏe.</IncapableOfWorkTypeBecauseOfCapacities>
   <!-- EN: E -->
   <EmergencyWorkMarker>E</EmergencyWorkMarker>
   <!-- EN: Warning: The average of relevant skills is very low. -->
@@ -79,7 +79,7 @@
   <!-- EN: Pregnant ({0} / {1}) -->
   <PregnantIconDesc>Mang thai ({0} / {1})</PregnantIconDesc>
   <!-- EN: Bonded to -->
-  <BondedTo>Liên kết với</BondedTo>
+  <BondedTo>Gắn bó với</BondedTo>
   <!-- EN: Sterilize animal. -->
   <SterilizeAnimal>Thiến vật nuôi.</SterilizeAnimal>
   <!-- EN: Animal sterile. -->
@@ -89,7 +89,7 @@
   <!-- EN: This creature is a predator. When hungry, it will hunt smaller creatures - possibly including people. -->
   <IsPredator>Sinh vật này là loài săn mồi. Khi đói, nó sẽ săn các sinh vật nhỏ hơn - kể cả con người.</IsPredator>
   <!-- EN: This creature is currently in mental state: {0} -->
-  <IsInMentalState>Sinh vật này hiện đang ở trạng thái tinh thần: {0}</IsInMentalState>
+  <IsInMentalState>Sinh vật này đang trong trạng thái rối loạn tinh thần: {0}</IsInMentalState>
   
   <!-- Factions tab -->
   <!-- EN: Hostile -->
@@ -289,7 +289,7 @@
   <!-- EN: Accept with {0_labelShort} -->
   <AcceptWith>Nhận cùng {0_labelShort}</AcceptWith>
   <!-- EN: Accept for -->
-  <AcceptQuestFor>Nhận\nphần thưởng</AcceptQuestFor>
+  <AcceptQuestFor>Nhận kèm</AcceptQuestFor>
   <!-- EN: Click to accept this quest for this reward. -->
   <AcceptQuestForTip>Nhấp để nhận nhiệm vụ này và chọn phần thưởng tương ứng.</AcceptQuestForTip>
   <!-- EN: The offer expired. -->
