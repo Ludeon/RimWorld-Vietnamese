@@ -417,41 +417,41 @@
 
   <!-- Drugs -->
   <!-- EN: The active chemical in this.\n\nIn some cases, the same chemical is present in multiple different drugs. These different drugs will satisfy the same addiction in different ways. -->
-  <Stat_Thing_Drug_Chemical_Desc>Hóa chất hoạt tính trong này\n\nTrong một số trường hợp, cùng một loại hóa chất có trong nhiều loại thuốc khác nhau. Những loại thuốc khác nhau này sẽ thỏa mãn cùng một cơn nghiện theo những cách khác nhau.</Stat_Thing_Drug_Chemical_Desc>
+  <Stat_Thing_Drug_Chemical_Desc>Hoạt chất của vật phẩm này.\n\nNhiều loại chất kích thích có thể chứa cùng một hoạt chất. Mỗi loại có thể thỏa cùng một cơn nghiện theo cách khác nhau.</Stat_Thing_Drug_Chemical_Desc>
   <!-- EN: The category this drug belongs to. -->
-  <Stat_Thing_Drug_Category_Desc>Đây là số lượng hiệu quả bạn nhận được khi bạn dùng thuốc này.</Stat_Thing_Drug_Category_Desc>
+  <Stat_Thing_Drug_Category_Desc>Vật phẩm này thuộc nhóm chất kích thích nào.</Stat_Thing_Drug_Category_Desc>
   <!-- EN: The intensity of high gained per dose of this drug. -->
-  <Stat_Thing_Drug_HighGainPerDose_Desc>Cường độ cao đạt được trên mỗi liều thuốc này.</Stat_Thing_Drug_HighGainPerDose_Desc>
+  <Stat_Thing_Drug_HighGainPerDose_Desc>Mức phê tăng thêm sau mỗi liều.</Stat_Thing_Drug_HighGainPerDose_Desc>
   <!-- EN: How much this drug's high will decay each day. -->
-  <Stat_Thing_Drug_HighFallPerDay_Desc>Hiệu quả giảm dần hàng ngày của thuốc này.</Stat_Thing_Drug_HighFallPerDay_Desc>
+  <Stat_Thing_Drug_HighFallPerDay_Desc>Độ phê do chất này gây ra giảm bao nhiêu mỗi ngày.</Stat_Thing_Drug_HighFallPerDay_Desc>
   <!-- EN: How long this drug's high will last per dose.\n\nThis is calculated from the high gained per dose and the high fall rate. -->
-  <Stat_Thing_Drug_HighDurationPerDose_Desc>Thời gian phát huy tác dụng khi dùng thuốc này.\n\nGiá trị này được tính từ lượng hiệu quả có được tại thời điểm sử dụng và tốc độ giảm hiệu quả.</Stat_Thing_Drug_HighDurationPerDose_Desc>
+  <Stat_Thing_Drug_HighDurationPerDose_Desc>Một liều khiến người dùng phê trong bao lâu.\n\nThời gian này được tính từ mức phê tăng mỗi liều và tốc độ giảm độ phê.</Stat_Thing_Drug_HighDurationPerDose_Desc>
   <!-- EN: How much a user's tolerance to the chemical will increase for each dose of this drug.\n\nThis can be different for different forms of the same chemical. -->
-  <Stat_Thing_Drug_ToleranceGainPerDose_Desc>Mức dung nạp hoạt chất tăng thêm sau mỗi liều thuốc này.\n\nCác dạng thuốc chứa cùng một hoạt chất có thể làm mức dung nạp tăng khác nhau.</Stat_Thing_Drug_ToleranceGainPerDose_Desc>
+  <Stat_Thing_Drug_ToleranceGainPerDose_Desc>Mức dung nạp hoạt chất tăng thêm sau mỗi liều.\n\nCác loại chất kích thích chứa cùng một hoạt chất có thể làm mức dung nạp tăng khác nhau.</Stat_Thing_Drug_ToleranceGainPerDose_Desc>
   <!-- EN: How much a user's tolerance to the chemical will fall per day. -->
   <Stat_Thing_Drug_ToleranceFallPerDay_Desc>Mức dung nạp hoạt chất này giảm đi bao nhiêu mỗi ngày.</Stat_Thing_Drug_ToleranceFallPerDay_Desc>
   <!-- EN: The minimum tolerance required to become newly addicted to this drug.\n\nIf a user is below this tolerance level, they can't become newly addicted from taking a dose. -->
-  <Stat_Thing_Drug_MinToleranceForAddiction_Desc>Mức dung nạp tối thiểu để thuốc này có thể gây nghiện.\n\nNếu mức dung nạp còn dưới ngưỡng này, một liều sẽ chưa gây nghiện.</Stat_Thing_Drug_MinToleranceForAddiction_Desc>
+  <Stat_Thing_Drug_MinToleranceForAddiction_Desc>Mức dung nạp tối thiểu để chất này có thể gây nghiện.\n\nDưới ngưỡng này, dùng một liều sẽ không gây nghiện.</Stat_Thing_Drug_MinToleranceForAddiction_Desc>
   <!-- EN: An adult will only become addicted if they take the drug more often than this.\n\nThis is calculated from the drug's minimum tolerance to addict, the tolerance gain per dose, and the rate of tolerance decay. Some drugs don't have a safe interval. Such drugs can addict on any dose, even the first one.\n\nNote that the safe dose interval depends on a person's body size. -->
-  <Stat_Thing_Drug_SafeDoseInterval_Desc>Người lớn chỉ có thể bị nghiện nếu dùng thuốc thường xuyên hơn mức này.\n\nKhoảng nghỉ an toàn được tính từ ngưỡng dung nạp gây nghiện, mức dung nạp tăng mỗi liều và tốc độ giảm mức dung nạp. Một số thuốc không có khoảng nghỉ an toàn và có thể gây nghiện ngay từ liều đầu.\n\nKhoảng nghỉ an toàn còn phụ thuộc vào kích thước cơ thể của người dùng.</Stat_Thing_Drug_SafeDoseInterval_Desc>
+  <Stat_Thing_Drug_SafeDoseInterval_Desc>Người lớn chỉ có thể mắc nghiện nếu dùng các liều sát nhau hơn khoảng nghỉ này.\n\nKhoảng nghỉ an toàn được tính từ ngưỡng dung nạp gây nghiện, mức dung nạp tăng mỗi liều và tốc độ giảm mức dung nạp. Một số chất không có khoảng nghỉ an toàn và có thể gây nghiện ngay từ liều đầu.\n\nKhoảng nghỉ an toàn còn phụ thuộc vào kích thước cơ thể của người dùng.</Stat_Thing_Drug_SafeDoseInterval_Desc>
   <!-- EN: The chance of a random overdose when taking this drug. Random overdoses can happen on any dose, whether it's a new user's first try or an experienced addict's hundredth hit. -->
-  <Stat_Thing_Drug_RandomODChance_Desc>Xác suất xảy ra quá liều ngẫu nhiên khi dùng loại thuốc này. Quá liều có thể xảy ra bất cứ lúc nào, cho dù đó là lần uống đầu tiên cho người mới bắt đầu hoặc lần uống thứ 100 đối với những người nghiện có kinh nghiệm.</Stat_Thing_Drug_RandomODChance_Desc>
+  <Stat_Thing_Drug_RandomODChance_Desc>Tỉ lệ quá liều ngẫu nhiên khi dùng chất này. Liều nào cũng có thể gây quá liều, dù người dùng mới thử lần đầu hay đã nghiện và dùng đến lần thứ 100.</Stat_Thing_Drug_RandomODChance_Desc>
   <!-- EN: The chance of addiction per dose of this drug.\n\nIf the drug has a minimum tolerance to addict, the tolerance must be above that level for this to apply. If there is no minimum tolerance, any dose can cause an addiction. -->
-  <Stat_Thing_Drug_Addictiveness_Desc>Tỉ lệ gây nghiện sau mỗi liều thuốc này.\n\nNếu thuốc có ngưỡng dung nạp gây nghiện, tỉ lệ này chỉ áp dụng khi mức dung nạp vượt ngưỡng. Nếu thuốc không có ngưỡng, bất kỳ liều nào cũng có thể gây nghiện.</Stat_Thing_Drug_Addictiveness_Desc>
+  <Stat_Thing_Drug_Addictiveness_Desc>Tỉ lệ mắc nghiện sau mỗi liều.\n\nNếu chất này có ngưỡng dung nạp gây nghiện, tỉ lệ chỉ áp dụng khi mức dung nạp vượt ngưỡng. Nếu không có ngưỡng, bất kỳ liều nào cũng có thể gây nghiện.</Stat_Thing_Drug_Addictiveness_Desc>
   <!-- EN: New addictions caused by this drug begin at this severity level.\n\nTaking more of the drug will increase addiction severity, while time will reduce it. -->
-  <Stat_Thing_Drug_AddictionSeverityInitial_Desc>Cơn nghiện mới do ma túy gây ra bắt đầu ở mức độ nghiêm trọng này.\n\nHành động dùng nhiều thuốc làm tăng mức độ nghiện, nhưng mức độ nghiêm trọng giảm dần theo thời gian.</Stat_Thing_Drug_AddictionSeverityInitial_Desc>
+  <Stat_Thing_Drug_AddictionSeverityInitial_Desc>Mức độ nghiện khi người dùng vừa mắc nghiện chất này.\n\nDùng thêm sẽ làm nghiện nặng hơn. Mức độ nghiện giảm dần theo thời gian.</Stat_Thing_Drug_AddictionSeverityInitial_Desc>
   <!-- EN: How long it takes to recover from an initial addiction to this drug.\n\nThis is be calculated from the new addiction severity divided by the rate of addiction recovery. An addiction which has been fed will take longer. -->
-  <Stat_Thing_Drug_AddictionRecoveryTime_Desc>Thời gian cần thiết để hồi phục sau cơn nghiện ban đầu của loại ma túy này.\n\nĐiều này được tính bằng cách chia mức độ nghiêm trọng của cơn nghiện cho tốc độ hồi phục của cơn nghiện. Nghiện sẽ mất nhiều thời gian hơn để hồi phục.</Stat_Thing_Drug_AddictionRecoveryTime_Desc>
+  <Stat_Thing_Drug_AddictionRecoveryTime_Desc>Thời gian cần để cai một cơn nghiện mới do chất này gây ra.\n\nChỉ số này được tính bằng mức độ nghiện ban đầu chia cho tốc độ hồi phục. Nếu tiếp tục dùng để thỏa cơn nghiện, thời gian cai sẽ lâu hơn.</Stat_Thing_Drug_AddictionRecoveryTime_Desc>
   <!-- EN: How much severity is added to an existing addiction for each dose of this drug.\n\nAddiction severity cannot go above 100%. -->
-  <Stat_Thing_Drug_AddictionSeverityPerDose_Desc>Một giá trị cho biết mức độ nghiêm trọng của chứng nghiện hiện tại tăng lên như thế nào khi sử dụng loại thuốc này.\n\nMức độ nghiêm trọng của chứng nghiện không vượt quá 100%.</Stat_Thing_Drug_AddictionSeverityPerDose_Desc>
+  <Stat_Thing_Drug_AddictionSeverityPerDose_Desc>Mức độ nghiện tăng thêm mỗi khi người đã nghiện dùng một liều.\n\nMức độ nghiện không vượt quá 100%.</Stat_Thing_Drug_AddictionSeverityPerDose_Desc>
   <!-- EN: How often an addict needs to take a dose of this drug to feed the addiction and prevent withdrawal.\n\nThis is calculated from the addiction need fall rate and the need fill per dose. -->
-  <Stat_Thing_Drug_AddictionNeedDoseInterval_Desc>Tần suất mà người nghiện phải dùng loại thuốc này để thỏa mãn nhu cầu nghiện của họ để ngăn chặn sự phát triển của các triệu chứng cai nghiện.\n\nĐây là tốc độ giảm nhu cầu nghiện và số lượng nghiện cần được đáp ứng. Nó được tính toán từ đó.</Stat_Thing_Drug_AddictionNeedDoseInterval_Desc>
+  <Stat_Thing_Drug_AddictionNeedDoseInterval_Desc>Khoảng cách giữa các liều người nghiện cần dùng để thỏa cơn nghiện và tránh triệu chứng cai.\n\nKhoảng này được tính từ tốc độ giảm mức thỏa cơn nghiện và mức thỏa cơn nghiện mỗi liều.</Stat_Thing_Drug_AddictionNeedDoseInterval_Desc>
   <!-- EN: How much each dose of this drug fills an addict's need for the chemical. -->
-  <Stat_Thing_Drug_AddictionNeedOffset_Desc>Mong muốn của người nghiện đối với thành phần hóa học tương ứng có thể được đáp ứng như thế nào khi dùng thuốc này.</Stat_Thing_Drug_AddictionNeedOffset_Desc>
+  <Stat_Thing_Drug_AddictionNeedOffset_Desc>Mức nhu cầu dùng hoạt chất của người nghiện được đáp ứng sau mỗi liều.</Stat_Thing_Drug_AddictionNeedOffset_Desc>
   <!-- EN: How quickly an addict's need for the chemical will fall. -->
   <Stat_Thing_Drug_AddictionNeedFallRate_Desc>Sự ham muốn của người nghiện đối với thành phần hóa học giảm đi nhanh chóng như thế nào.</Stat_Thing_Drug_AddictionNeedFallRate_Desc>
   <!-- EN: The market value of drugs that must be consumed per day to support an addiction to this drug without going into withdrawal.\n\nThis value is calculated from the addict's chemical need per dose, the need fall rate, and the market value of this drug.\n\nNote that there may be other ways to get the same chemical with different costs. -->
-  <Stat_Thing_Drug_AddictionCost_Desc>Giá trị thị trường của lượng ma túy phải uống mỗi ngày để duy trì cơn nghiện mà không gây ra các triệu chứng cai nghiện.\n\nGiá trị này là lượng thuốc phục hồi và tốc độ giảm cơn nghiện. Và được tính từ giá trị thị trường của thuốc này.\n\nLưu ý rằng có thể có một cách để có được cùng một thành phần hóa học với chi phí khác.</Stat_Thing_Drug_AddictionCost_Desc>
+  <Stat_Thing_Drug_AddictionCost_Desc>Giá thị trường của lượng chất kích thích người nghiện cần dùng mỗi ngày để tránh triệu chứng cai.\n\nChi phí này được tính từ mức thỏa cơn nghiện mỗi liều, tốc độ giảm mức thỏa cơn nghiện và giá thị trường của chất này.\n\nCó thể có những cách khác để bổ sung cùng hoạt chất với chi phí khác.</Stat_Thing_Drug_AddictionCost_Desc>
 
   <!-- EN: Style -->
   <Stat_Thing_StyleLabel>Phong cách</Stat_Thing_StyleLabel>

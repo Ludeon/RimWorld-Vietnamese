@@ -75,6 +75,9 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Hostile / Hostiles** | thù địch / thế lực thù địch / kẻ thù | Dùng _chúng / bọn chúng_ khi nói về phe thù địch |
 | **Permanently hostile** | thù địch không đội trời chung | Phe thù địch vĩnh viễn, không thể giảng hòa  |
 | **Enemy of**         | kẻ thù của                | Thống nhất cho cả `Enemy of {0}` và `Enemy of:` |
+| **Trade** | giao dịch / giao thương | Dùng _Giao dịch_ cho nút bắt đầu mua bán với phe hoặc thương nhân, _giao thương_ khi nói về hoạt động buôn bán nói chung |
+| **Trade offer / Trade request** | đơn giao thương | Yêu cầu giao hàng từ một khu định cư để nhận thưởng. Lệnh hoàn tất là _Trả đơn giao thương_ |
+| **Faction permission (trade) / Trading permit requirement** | tước hiệu tối thiểu để giao dịch | Điều kiện giao dịch với một phe. Đoàn lữ hành cần có người mang tước hiệu được nêu hoặc cao hơn |
 
 ### B. Phương tiện, Lữ hành & Bản đồ thế giới
 
@@ -90,6 +93,17 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **World seed / Seed**        | mã kiến tạo           | Mã tạo thế giới, dùng cả khi tạo thế giới và trong thẻ Hành tinh |
 | **Biome**                    | quần xã sinh vật      |                                                             |
 | **Waypoint**                 | điểm dừng chân        |                                                             |
+| **Pod launcher** | bệ phóng | Công trình dùng để phóng khoang vận chuyển |
+| **Fueling port** | cổng tiếp nhiên liệu | Bộ phận trên bệ phóng mà khoang vận chuyển phải nối vào |
+| **Launch group** | nhóm phóng | Các khoang vận chuyển được chọn để chất hàng và phóng cùng nhau |
+| **Load / Unload / Autoload** | chất hàng / dỡ hàng / tự động chất hàng | Dùng cho lệnh đưa người hoặc vật phẩm lên và xuống phương tiện |
+| **Mass capacity** | tải trọng | Khối lượng tối đa đoàn lữ hành hoặc phương tiện có thể chở |
+| **Form caravan / Reform caravan** | tập hợp đoàn lữ hành / tập hợp lại đoàn lữ hành | Tên lệnh trên bản đồ và tiêu đề hộp thoại tương ứng |
+| **Caravan packing spot** | điểm tập kết | Nơi đoàn lữ hành gom người, hàng hóa và vật nuôi trước khi khởi hành |
+| **Caravan visibility** | độ gây chú ý | Tên chỉ số cho biết đoàn lữ hành dễ bị phát hiện đến mức nào |
+| **Forage for food** | kiếm thức ăn | Hoạt động tìm nguồn thức ăn trên đường hoặc khi nghỉ của đoàn lữ hành |
+| **Settle / Camp** | định cư / cắm trại | Lệnh lập thuộc địa mới hoặc dựng trại tạm trên bản đồ thế giới |
+| **Ship / Launch ship** | phi thuyền / phóng phi thuyền | Dùng cho phi thuyền rời hành tinh của Core |
 
 ### C. Công trình, Chăn nuôi & Vật phẩm
 
@@ -105,23 +119,44 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Animal pen**               | chuồng / chuồng gia súc        |                                           |
 | **Pen marker**               | cọc đánh dấu chuồng            |                                           |
 | **Hitching spot**            | cọc buộc gia súc / cọc gia súc |                                           |
+| **Zone** | vùng | Dùng cho vùng kho chứa, vùng bãi thải, vùng trồng trọt và các vùng quy hoạch trên bản đồ |
+| **Area** | khu vực | Dùng cho khu vực nhà, khu vực cho phép, khu vực chọn để sao chép quy hoạch và địa điểm trên bản đồ. Dùng _diện tích_ khi nói về độ lớn bề mặt |
 | **Stockpile zone**           | vùng kho chứa                  |                                           |
 | **Dumping stockpile**        | vùng bãi thải                  |                                           |
 | **Growing zone**             | vùng trồng trọt                |                                           |
 | **Plan**                     | quy hoạch                      |                                           |
 | **Extract tree**             | bứng cây                       |                                           |
-| **Drug**                     | thuốc / chất kích thích        | Dùng _thuốc_ trong chỉ số và mô tả cơ chế, _chất kích thích_ trong giao diện chính sách |
+| **Drug / Drugs** | chất kích thích | Tên nhóm vật phẩm trong kho, chính sách, lệnh dùng, giao dịch và chỉ số. Trong chú giải, có thể dùng _chất này_, _mỗi liều_ hoặc tên chất khi ngữ cảnh đã rõ. Giữ _thuốc_ khi nói rõ về công dụng y tế như thuốc phòng bệnh penoxycyline |
+| **Medical drug** | thuốc dùng trong y tế | Nhánh _dùng trong y tế_ của nhóm chất kích thích. Dịch theo công dụng của vật phẩm, chẳng hạn _thuốc phòng bệnh_ |
 | **Drug policy / Drug policies** | chính sách dùng chất kích thích | Tên chung trong thẻ Phân công, đoàn lữ hành và hộp thoại chính sách |
 | **Drug tolerance**           | mức dung nạp                   | Chỉ số dung nạp hoạt chất, tăng sau mỗi liều và giảm dần theo thời gian |
 | **New addiction min tolerance** | ngưỡng dung nạp gây nghiện   | Mức dung nạp tối thiểu để một liều có thể gây nghiện |
-| **Safe dose interval for adults** | khoảng nghỉ an toàn giữa các liều (người lớn) | Mốc dùng thuốc để tránh gây nghiện ở người lớn trong game |
+| **Safe dose interval for adults** | khoảng nghỉ an toàn giữa các liều (người lớn) | Mốc giãn cách các liều chất kích thích để tránh mắc nghiện ở người lớn trong game |
+| **High (drug effect)** | độ phê / mức phê | Dùng trong chỉ số mức phê tăng mỗi liều, tốc độ giảm độ phê và thời gian phê mỗi liều |
+| **Withdrawal (drug)** | triệu chứng cai / trạng thái cai nghiện | Các triệu chứng hoặc trạng thái khi người nghiện thiếu hoạt chất |
 | **Tainted (apparel)**        | ô uế                           | Quần áo lột từ xác chết                   |
 | **Tattered apparel**         | trang phục rách rưới           |                                           |
 | **Blight**                   | bệnh cháy lá                   |                                           |
 | **Wort**                     | hèm bia                        | Nguyên liệu ủ bia                         |
-| **Food** | lương thực / thức ăn | Dùng _lương thực_ cho kho dự trữ tổng, đoàn lữ hành, thu hoạch; dùng _thức ăn_ cho bữa ăn cá nhân, vật nuôi, nguyên liệu nấu nướng |
+| **Food** | lương thực / thức ăn | Dùng _lương thực_ cho dự trữ của thuộc địa, đoàn lữ hành và thu hoạch nói chung. Dùng _thức ăn_ cho bữa ăn cá nhân, khẩu phần vật nuôi, nguyên liệu nấu nướng và lượng thức ăn đoàn lữ hành kiếm được trên đường |
 | **Food restriction / policy** | chế độ ăn / chính sách ăn uống | Thiết lập khẩu phần trong tab Phân công (không dịch là _giới hạn thức ăn_) |
 | **Medicine restriction** | mức thuốc cho phép / chế độ dùng thuốc | Thiết lập loại thuốc được phép dùng trong tab Sức khỏe (không dịch là _giới hạn thuốc_) |
+| **Forbid / Allow** | cấm / cho phép | Lệnh điều khiển quyền tương tác với vật phẩm. Trạng thái tương ứng là _đang cấm_ hoặc _đang cho phép_ |
+| **Gather spot** | điểm tụ họp | Vị trí quanh một vật thể mà cư dân có thể tụ họp, chẳng hạn bàn ăn hoặc lửa trại |
+| **Medical bed** | giường y tế | Tên chế độ sử dụng giường cho bệnh nhân trên nút và trong hướng dẫn |
+| **Prisoner bed / For prisoners** | giường tù nhân / dành cho tù nhân | Tên loại giường và nhãn chuyển chế độ cho tù nhân |
+| **Mortar / Shell** | súng cối / đạn pháo | Thống nhất với nhóm lệnh chiến đấu và thẻ Đạn pháo |
+| **Blueprint** | bản thiết kế | Dấu đặt trước để xây công trình |
+| **Monument marker** | mốc đài tưởng niệm | Vật đánh dấu khu vực xây đài tưởng niệm của nhiệm vụ |
+| **Install / Reinstall / Uninstall** | lắp đặt / lắp lại / tháo gỡ | Dùng cho vật phẩm hoặc công trình có thể đóng gói và di chuyển |
+| **Orbital trade beacon** | đèn hiệu giao thương quỹ đạo | Công trình xác định vùng hàng hóa có thể giao dịch với tàu buôn vũ trụ |
+| **Sun lamp** | đèn mặt trời | Đèn trồng cây có lệnh tạo vùng trồng trọt theo phạm vi chiếu sáng |
+| **Vent** | lỗ thông gió | Công trình có thể mở hoặc đóng để điều hòa nhiệt độ giữa các phòng |
+| **Storage group / Storage settings** | nhóm lưu trữ / thiết lập kho chứa | Nhóm công trình dùng chung bộ lọc và độ ưu tiên của kho |
+| **Auto refuel / Target fuel level** | tự động tiếp nhiên liệu / mức nhiên liệu mục tiêu | Thiết lập việc tự nạp và lượng nhiên liệu cư dân cần nạp tới |
+| **Auto rearm / Auto rebuild** | tự động đặt lại bẫy / tự động xây lại | Dùng tên riêng cho cơ chế thay bẫy sau khi sập và thay công trình dùng một lần sau khi kích hoạt |
+| **Build copy** | xây bản sao | Lệnh đặt bản thiết kế để xây một công trình giống công trình đã chọn |
+
 ### D. Trạng thái, Tâm linh, Nghiên cứu & Công nghệ cao
 
 | Tiếng Anh (EN)              | Tiếng Việt chuẩn (VI)                     | Ghi chú ngữ cảnh                              |
@@ -129,7 +164,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Sharp (armor / damage)**  | xuyên cắt / chống xuyên cắt               | Đạn bắn, mũi tên, dao kiếm, móng vuốt (không dịch _nhọn_) |
 | **Blunt (armor / damage)**  | va đập / chống va đập                     | Chùy, búa, nắm đấm, chấn động (không dịch _cùn_) |
 | **Heat (armor / damage)**   | nhiệt / chống nhiệt                       | Lửa, laser, plasma                            |
-| **Draft / Drafted**         | triệu tập / được triệu tập                | Trạng thái điều khiển trực tiếp chiến đấu     |
+| **Draft / Drafted** | triệu tập / được triệu tập | Trạng thái điều khiển trực tiếp để chiến đấu. Lệnh _Undraft_ là _Hủy triệu tập_ |
 | **Mental break**            | suy sụp tinh thần                         |                                               |
 | **Incapacitated**           | mất khả năng hành động                    |                                               |
 | **Downed**                  | gục ngã                                   |                                               |
@@ -149,7 +184,12 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Techprint**               | bản thiết kế công nghệ                    |                                               |
 | **Research project**        | đề tài nghiên cứu                         | Dùng _đề tài_ thay cho _dự án_               |
 | **Study**                   | khảo sát                                  | Nghiên cứu thực thể/cổ vật (không dịch _học tập_) |
-| **Hack / Hacking**          | hack                                      | Giữ nguyên từ mượn _hack_ (tránh dùng _xâm nhập_ dễ nhầm với kẻ địch đột nhập căn cứ) |
+| **Hack / Hacking** | hack | Giữ nguyên từ mượn _hack_ trên nút và trong mô tả. Người được chỉ định thực hiện là _người hack_ |
+| **Fire at will / Hold fire** | bắn tự do / ngừng bắn | Dùng đúng tên nút trong mô tả và cảnh báo súng cối |
+| **Forced target** | mục tiêu chỉ định | Mục tiêu trụ súng phải bắn liên tục chừng nào còn có thể |
+| **Cooldown** | thời gian hồi / thời gian chờ | Dùng _thời gian hồi_ cho chỉ số năng lực, _thời gian chờ_ cho lệnh phóng chưa thể dùng lại |
+| **Meditation spot** | điểm thiền định | Tên công trình và vị trí thiền trong các lệnh chỉ định chủ |
+| **Ritual** | nghi lễ | Dùng cho sự kiện và các lệnh rời hoặc hủy |
 
 ## 4. Các lỗi dịch thô cần tránh (Do's & Don'ts)
 
