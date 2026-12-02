@@ -17,7 +17,7 @@
   <!-- EN: These colonists are critically stressed and may have an extreme (and possibly violent) mental break at any moment:\n{0} -->
   <BreakRiskExtremeDesc>Những cư dân này đang căng thẳng tột độ và có thể bị suy sụp tinh thần cực độ (có thể bạo lực) bất cứ lúc nào:\n{0}</BreakRiskExtremeDesc>
   <!-- EN: Check these colonists' Needs tab to see what's bothering them.\n\nTo make colonists feel better, you can do things like make them fancy meals, give them more recreation hours per day and nicer recreation objects, place them in beautiful environments, have them drink and smoke, and much more. -->
-  <BreakRiskDescEnding>Kiểm tra thẻ Nhu cầu của những cư dân này để xem điều gì đang làm họ phiền muộn.\n\nNhằm cải thiện tâm trạng của các cư dân, bạn có thể cho họ những bữa ăn tốt hơn, cho họ nhiều giờ giải trí hơn mỗi ngày và công trình giải trí đa dạng hơn, sắp xếp họ ở không gian sống tốt hơn, cho họ sử dụng chất kích thích, vân vân và mây mây.</BreakRiskDescEnding>
+  <BreakRiskDescEnding>Kiểm tra thẻ Nhu cầu của những cư dân này để biết điều gì đang khiến họ phiền lòng.\n\nĐể cải thiện tâm trạng, bạn có thể cho họ những bữa ăn ngon hơn, tăng thời gian giải trí hằng ngày, bố trí vật dụng giải trí tốt hơn, tạo không gian sống đẹp hơn hoặc cho họ uống rượu bia hay hút thuốc.</BreakRiskDescEnding>
 
   <!-- EN: Colonist needs rescue -->
   <ColonistNeedsRescue>Cư dân cần giải cứu</ColonistNeedsRescue>
@@ -78,17 +78,17 @@
   <!-- EN: Unhappy nudity -->
   <AlertUnhappyNudity>Khỏa thân ngoài ý muốn</AlertUnhappyNudity>
   <!-- EN: These colonists are nude and not happy about it:\n{0}\n\nGet them some clothes.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
-  <AlertUnhappyNudityDesc>Những cư dân này đang rơi vào cảnh trần như nhộng bất đắc dĩ và cảm thấy cực kỳ xấu hổ:\n{0}\n\nHãy mau kiếm cho họ chút quần áo che thân.\n\nBạn có thể may đồ tại điểm chế tạo hoặc bàn may, hoặc mua từ các thương nhân.</AlertUnhappyNudityDesc>
+  <AlertUnhappyNudityDesc>Những cư dân này không vui vì phải khỏa thân:\n{0}\n\nHãy kiếm quần áo cho họ.\n\nBạn có thể may đồ tại điểm chế tạo hoặc bàn may, hoặc mua từ thương nhân.</AlertUnhappyNudityDesc>
 
   <!-- EN: Starvation -->
   <Starvation>Sắp chết đói</Starvation>
   <!-- EN: These colonists are starving:\n{0}\n\nGet them some food. -->
-  <StarvationDesc>Những cư dân này đang đói lả người:\n{0}\n\nMau mau kiếm ngay cái gì đó cho họ ăn!</StarvationDesc>
+  <StarvationDesc>Những cư dân này đang sắp chết đói:\n{0}\n\nHãy tìm thức ăn cho họ.</StarvationDesc>
 
   <!-- EN: Animal starvation -->
   <StarvationAnimals>Vật nuôi sắp chết đói</StarvationAnimals>
   <!-- EN: These colony animals are starving:\n{0}\n\nGet them some food. -->
-  <StarvationAnimalsDesc>Các vật nuôi này đang đói lả:\n{0}\n\nMau mau tìm thức ăn cho chúng!</StarvationAnimalsDesc>
+  <StarvationAnimalsDesc>Những vật nuôi này đang sắp chết đói:\n{0}\n\nHãy tìm thức ăn cho chúng.</StarvationAnimalsDesc>
 
   <!-- EN: Exhaustion -->
   <Exhaustion>Kiệt sức</Exhaustion>
@@ -98,12 +98,12 @@
   <!-- EN: Need food hopper -->
   <NeedFoodHopper>Cần phễu nạp</NeedFoodHopper>
   <!-- EN: You have a nutrient dispenser with no hopper next to it.\n\nTo work, paste dispensers must draw from an adjacent hopper filled with raw food.\n\nBuild a hopper adjacent to the dispenser. -->
-  <NeedFoodHopperDesc>Bạn có cái máy đùn cám heo nhưng chưa chịu gắn phễu nạp bên cạnh.\n\nMuốn máy hoạt động, bạn phải nhét thực phẩm thô vào cái phễu đặt sát hông để nó nghiền ra cám.\n\nHãy xây ngay một cái phễu nạp nằm sát cạnh cỗ máy.</NeedFoodHopperDesc>
+  <NeedFoodHopperDesc>Máy chế biến thức ăn hỗn hợp của bạn chưa có phễu nạp đặt cạnh.\n\nMáy lấy thực phẩm thô từ phễu nạp liền kề để hoạt động.\n\nHãy xây một phễu nạp ngay bên cạnh máy.</NeedFoodHopperDesc>
 
   <!-- EN: Need meal source -->
   <NeedMealSource>Cần nguồn thức ăn</NeedMealSource>
   <!-- EN: You have no way of preparing proper meals from raw food.\n\nBuild a stove, campfire, or nutrient dispenser.\n\n(It cannot be in a prison cell, otherwise colonists cannot use it.) -->
-  <NeedMealSourceDesc>Bạn chưa có cách nào để chế biến một bữa ăn tử tế từ thực phẩm thô.\n\nHãy xây bếp, lửa trại, hoặc máy đùn cám heo.\n\n(Lưu ý: Không đặt trong phòng giam, nếu không cư dân sẽ không thể vào sử dụng.)</NeedMealSourceDesc>
+  <NeedMealSourceDesc>Bạn chưa có cách nào để chế biến bữa ăn từ thực phẩm thô.\n\nHãy xây bếp, lửa trại hoặc máy chế biến thức ăn hỗn hợp.\n\n(Lưu ý: Không đặt trong phòng giam vì cư dân sẽ không thể sử dụng.)</NeedMealSourceDesc>
 
   <!-- EN: Need recreation variety -->
   <NeedJoySource>Thiếu đa dạng giải trí</NeedJoySource>
@@ -140,7 +140,7 @@
   <!-- EN: Shield user has ranged weapon -->
   <ShieldUserHasRangedWeapon>Đeo khiên năng lượng lại cầm súng</ShieldUserHasRangedWeapon>
   <!-- EN: One of your colonists has a shield belt and is carrying a ranged weapon. They will not be able to fire their weapon through the shield (except at targets who are already touching them). -->
-  <ShieldUserHasRangedWeaponDesc>Một cư dân đang đeo thắt lưng khiên năng lượng nhưng lại mang vũ khí tầm xa. Lớp khiên này sẽ chặn toàn bộ đạn bắn ra, khiến họ không thể nổ súng (trừ khi kẻ địch đã áp sát ngay sát mặt).</ShieldUserHasRangedWeaponDesc>
+  <ShieldUserHasRangedWeaponDesc>Một cư dân đang đeo đai khiên năng lượng và mang vũ khí tầm xa. Họ không thể bắn xuyên qua lớp khiên, trừ khi mục tiêu ở ngay sát họ.</ShieldUserHasRangedWeaponDesc>
 
   <!-- EN: Need research project -->
   <NeedResearchProject>Chưa chọn đề tài nghiên cứu</NeedResearchProject>
@@ -152,19 +152,19 @@
   <!-- EN: {0} colonists idle -->
   <ColonistsIdle>{0} cư dân rảnh rỗi</ColonistsIdle>
   <!-- EN: These colonists are wandering idly:\n{0}\n\nYou should probably find them something productive to do. -->
-  <ColonistsIdleDesc>Những cư dân này đang đi lượn lờ dạo mát:\n{0}\n\nMau xua họ đi thăm ngàn ngay!</ColonistsIdleDesc>
+  <ColonistsIdleDesc>Những cư dân này đang đi lại mà không có việc:\n{0}\n\nBạn nên giao việc cho họ.</ColonistsIdleDesc>
   
   <!-- EN: Caravan idle -->
-  <CaravanIdle>Đoàn lữ hành dậm chân tại chỗ</CaravanIdle>
+  <CaravanIdle>Đoàn lữ hành đang chờ</CaravanIdle>
   <!-- EN: These caravans are waiting for you to set their next destination:\n{0} -->
-  <CaravanIdleDesc>Các đoàn lữ hành này đang đứng mọc rêu chờ bạn chỉ hướng đi tiếp theo:\n{0}</CaravanIdleDesc>
+  <CaravanIdleDesc>Các đoàn lữ hành sau đang chờ bạn chọn điểm đến tiếp theo:\n{0}</CaravanIdleDesc>
 
   <!-- EN: Medical treatment needed -->
   <ColonistNeedsTreatment>Cần cứu chữa y tế</ColonistNeedsTreatment>
   <!-- EN: These people need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n{0}\n\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded person and right-click on the medical bed to make them a patient.) -->
-  <ColonistNeedsTreatmentDesc>Những người này đang rất cần được cứu chữa. Nếu bỏ mặc, họ có thể bỏ mạng vì thương tích hoặc bị tật nốt phần đời còn lại:\n{0}\n\nHãy đưa họ lên giường y tế để điều trị.\n\n(Cách làm: Chọn một chiếc giường bất kỳ rồi bật chuyển trạng thái sang 'Giường y tế'. Sau đó, chọn cư dân bị thương và nhấp chuột phải vào chiếc giường đó để bắt họ nhập viện.)</ColonistNeedsTreatmentDesc>
+  <ColonistNeedsTreatmentDesc>Những người này cần được điều trị. Nếu không, họ có thể chết vì vết thương hoặc bị di chứng vĩnh viễn:\n{0}\n\nHãy đưa họ lên giường y tế để điều trị.\n\n(Trước tiên, chọn một chiếc giường và bật chế độ Giường y tế. Sau đó, chọn người bị thương và nhấp chuột phải vào giường để họ nằm điều trị.)</ColonistNeedsTreatmentDesc>
   <!-- EN: These people need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n{0}\n\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded person and press the left trigger button on the medical bed to make them a patient.) -->
-  <ColonistNeedsTreatmentDescController>Những người này đang rất cần được cứu chữa. Nếu bỏ mặc, họ có thể bỏ mạng vì thương tích hoặc bị tật nốt phần đời còn lại:\n{0}\n\nHãy đưa họ lên giường y tế để điều trị.\n\n(Cách làm: Chọn một chiếc giường bất kỳ rồi bật chuyển trạng thái sang 'Giường y tế'. Sau đó, chọn cư dân bị thương và nhấn nút Cò trái (Left Trigger) vào chiếc giường đó để bắt họ nhập viện.)</ColonistNeedsTreatmentDescController>
+  <ColonistNeedsTreatmentDescController>Những người này cần được điều trị. Nếu không, họ có thể chết vì vết thương hoặc bị di chứng vĩnh viễn:\n{0}\n\nHãy đưa họ lên giường y tế để điều trị.\n\n(Trước tiên, chọn một chiếc giường và bật chế độ Giường y tế. Sau đó, chọn người bị thương và nhắm vào giường rồi nhấn cò trái để họ nằm điều trị.)</ColonistNeedsTreatmentDescController>
 
   <!-- EN: Hypothermia -->
   <AlertHypothermia>Hạ thân nhiệt</AlertHypothermia>
@@ -206,7 +206,7 @@
   <!-- EN: Hunter has shield and ranged weapon -->
   <HunterHasShieldAndRangedWeapon>Thợ săn đeo khiên cầm súng</HunterHasShieldAndRangedWeapon>
   <!-- EN: One of your hunters is using a ranged weapon and wearing a shield belt which prevents shooting at range.\n\nThey won't be able to hunt unless the shield is removed. -->
-  <HunterHasShieldAndRangedWeaponDesc>Một thợ săn đang dùng vũ khí tầm xa nhưng lại đeo thắt lưng khiên năng lượng - món đồ chặn sạch toàn bộ đạn bắn ra.\n\nHọ sẽ chỉ biết đứng giương mắt nhìn con mồi chứ không thể nổ súng, trừ khi bạn tháo chiếc khiên đó ra.</HunterHasShieldAndRangedWeaponDesc>
+  <HunterHasShieldAndRangedWeaponDesc>Một thợ săn đang dùng vũ khí tầm xa và đeo đai khiên năng lượng. Lớp khiên ngăn họ bắn từ xa.\n\nCần tháo đai khiên để họ có thể săn bắn.</HunterHasShieldAndRangedWeaponDesc>
 
   <!-- EN: Need warm clothes -->
   <NeedWarmClothes>Cần đồ ấm chống rét</NeedWarmClothes>
@@ -220,7 +220,7 @@
   <!-- EN: Immobile caravan -->
   <ImmobileCaravan>Đoàn lữ hành bị quá tải</ImmobileCaravan>
   <!-- EN: One of your caravans is immobile because it carries too much.\n\nYou can make the caravan mobile again by abandoning some items in the ITEMS tab. -->
-  <ImmobileCaravanDesc>Một đoàn lữ hành đang bị chết dí vì chở quá tải.\n\nHãy vứt bỏ bớt đồ thừa trong thẻ Vật phẩm để đoàn đi tiếp.</ImmobileCaravanDesc>
+  <ImmobileCaravanDesc>Một đoàn lữ hành không thể di chuyển vì chở quá tải.\n\nBạn có thể bỏ bớt vật phẩm trong thẻ Vật phẩm để đoàn đi tiếp.</ImmobileCaravanDesc>
 
   <!-- EN: Building unusable due to roof -->
   <BuildingCantBeUsedRoofed>Công trình bị vướng mái che</BuildingCantBeUsedRoofed>
@@ -292,7 +292,7 @@
   <!-- EN: {ANIMAL_labelShort} in animal pen -->
   <AlertPredatorInAnimalPen>{ANIMAL_labelShort} mò vào chuồng</AlertPredatorInAnimalPen>
   <!-- EN: A predatory {ANIMAL_labelShort} has wandered into an animal pen.\n\nIt may decide to hunt your animals.\n\nYou can kill it, or wait and hope it leaves. -->
-  <AlertPredatorInAnimalPenDesc>Một con {ANIMAL_labelShort} ăn thịt đã lọt vào bên trong chuồng gia súc!\n\nNó có thể giở trò chén sạch vật nuôi của bạn bất cứ lúc nào.\n\nHãy tiễn nó lên đường ngay, hoặc nằm mơ chờ nó tự bỏ đi.</AlertPredatorInAnimalPenDesc>
+  <AlertPredatorInAnimalPenDesc>Một con {ANIMAL_labelShort} ăn thịt đã đi vào chuồng gia súc.\n\nNó có thể săn vật nuôi của bạn.\n\nBạn có thể giết nó hoặc chờ xem nó có tự rời đi không.</AlertPredatorInAnimalPenDesc>
 
   <!-- EN: Animal wandering away -->
   <AlertAnimalIsRoaming>Vật nuôi đang đi lạc</AlertAnimalIsRoaming>
@@ -324,7 +324,7 @@
   <!-- EN: {0} trees dying -->
   <AlertMinifiedTreeAboutToDie>{0} cây đã bứng sắp héo chết</AlertMinifiedTreeAboutToDie>
   <!-- EN: {0} extracted trees are going to die is less than a day. This will make some colonists unhappy because of their beliefs.\n\nYou can prevent this by replanting these trees. -->
-  <AlertMinifiedTreeAboutToDieDesc>{0} cây vừa bứng lên sẽ héo chết trong chưa đầy một ngày tới. Việc này sẽ khiến mấy tín đồ cuồng cây trong căn cứ khóc lóc om sòm vì đụng chạm đến niềm tin của họ.\n\nMau mau đem trồng lại số cây này xuống đất để cứu vãn tình hình.</AlertMinifiedTreeAboutToDieDesc>
+  <AlertMinifiedTreeAboutToDieDesc>{0} cây đã bứng sẽ chết trong chưa đầy một ngày. Điều này sẽ làm một số cư dân buồn vì tín ngưỡng của họ.\n\nBạn có thể trồng lại số cây này để chúng không chết.</AlertMinifiedTreeAboutToDieDesc>
 
   <!-- EN: Need research bench -->
   <NeedResearchBench>Thiếu bàn nghiên cứu</NeedResearchBench>

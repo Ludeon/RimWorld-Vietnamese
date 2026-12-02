@@ -9,10 +9,10 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
   - **Ví dụ:** `Giường y tế`, `Cấm chặt cây`, `San lấp`, `Độ lệch hồng tâm`, `Nhiệt thần kinh`, `Chọn tổ`.
 
 - **Lớp 2 - Cảnh báo, Hội thoại, Mô tả sự kiện & Thông báo (Alerts / Dialogs / Descriptions):**
-  - **Yêu cầu:** Bụi bặm, đời thường, mang chất sinh tồn khắc nghiệt pha chút hài hước đen (dark humor) đặc trưng của RimWorld. Cho phép dùng khẩu ngữ, từ lóng tự nhiên nhưng không lạm dụng gây phản cảm.
-  - **Ví dụ:** _"tuôn một tràng chửi thề vào bộ đàm rồi dập máy cái rụp"_, _"đứng mọc rêu chờ bạn chỉ hướng đi"_, _"quỵt luôn tiền thưởng"_, _"Cư dân rảnh háng"_, _"Thu hoạch toang"_.
+  - **Yêu cầu:** Dùng tiếng Việt tự nhiên và sát nghĩa. Giữ mức độ trang trọng, cảm xúc và hài hước có trong câu gốc. Tránh thêm lời tục, tiếng lóng, câu đùa hoặc lời chế giễu. Với cảnh báo và thông báo, nêu rõ tình huống và việc người chơi có thể làm.
+  - **Ví dụ:** _“buông lời xúc phạm qua bộ đàm rồi ngắt kết nối”_, _“đoàn lữ hành đang chờ”_, _“thu hoạch thất bại”_.
   - **Suy nghĩ:** Dùng nhãn ngắn trên thẻ Nhu cầu và Xã hội. Viết mô tả như lời nhân vật tự nhủ, thường xưng _mình_. Với các chuỗi cùng nhóm, giữ rõ lý do thay đổi tâm trạng hoặc thiện cảm và mức độ tăng dần theo nguồn. Ưu tiên câu tự nhiên và sát ý gốc. Giữ mức cảm xúc của nguồn, tránh thêm lời tục, câu đùa hoặc chi tiết ngoài bản gốc.
-  - **Tiểu sử:** Lấy giọng kể trong `Traits_Singular.xml` và `Traits_Spectrum.xml` làm mẫu. Kể lại bằng câu chữ người Việt dùng hằng ngày. Có thể đổi trật tự câu hoặc dùng cách ví von quen tai để làm nổi bật tính nết, cảnh ngộ và cái tréo ngoe trong bản gốc. Giữ đủ biến và các chi tiết làm nên câu chuyện. Ưu tiên động từ cụ thể, như _đi móc túi giữa hai suất diễn_ hoặc _mặc cả sao cho có lời_. Đọc lại với tên và đại từ giả để chỉnh nhịp câu. Đoạn kể việc mưu sinh, chuyện lính tráng hay chuyện trẻ con dùng lời hợp với cảnh của nhân vật.
+  - **Tiểu sử:** Kể bằng lời tự nhiên, phù hợp với hoàn cảnh của nhân vật. Có thể đổi trật tự câu để giữ rõ ý và nhịp kể của bản gốc. Giữ đủ biến và các chi tiết làm nên câu chuyện. Ưu tiên động từ cụ thể, như _đi móc túi giữa hai suất diễn_ hoặc _mặc cả sao cho có lời_. Đọc lại với tên và đại từ giả để chỉnh nhịp câu. Đoạn kể việc mưu sinh, chuyện lính tráng hay chuyện trẻ con dùng lời hợp với cảnh của nhân vật.
 
 - **Quy tắc xưng hô:**
   - Gọi người chơi là **bạn**.
@@ -186,13 +186,15 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | Tiếng Anh (EN)               | Tiếng Việt chuẩn (VI)          | Ghi chú ngữ cảnh                          |
 | ---------------------------- | ------------------------------ | ----------------------------------------- |
 | **Bill**                     | công việc / việc               | Danh sách lệnh làm việc trên bếp, bàn chế tạo, lò... |
-| **Nutrient paste dispenser** | máy đùn cám heo                | Giữ đúng chất hài hước đặc trưng của game |
-| **Nutrient paste meal** | thức ăn hỗn hợp | Tên món do máy đùn cám heo tạo ra, dùng trong chính sách ăn uống và nhãn suy nghĩ |
-| **Simple meal / Fine meal / Lavish meal / Kibble** | suất ăn đơn giản / suất ăn ngon / suất ăn xa hoa / thức ăn gia súc | Theo nhãn vật phẩm trong `ThingDef/Items_Food.xml`. Giữ tên suất ăn trong nhãn suy nghĩ sau khi ăn |
+| **Shield belt** | đai khiên năng lượng | Tên trang bị và cảnh báo khi dùng cùng vũ khí tầm xa |
+| **Nutrient paste dispenser** | máy chế biến thức ăn hỗn hợp | Tên công trình chế biến thực phẩm thô từ phễu nạp thành thức ăn hỗn hợp |
+| **Nutrient paste meal** | thức ăn hỗn hợp | Tên món trong kho, chính sách ăn uống, nghiên cứu và suy nghĩ sau bữa ăn |
+| **Simple meal / Fine meal / Lavish meal / Kibble** | suất ăn đơn giản / suất ăn ngon / suất ăn xa hoa / thức ăn gia súc | Giữ tên vật phẩm trong suy nghĩ, công thức và bộ lọc thức ăn |
+| **Hay / Haygrass / Straw matting** | cỏ khô / cỏ làm thức ăn gia súc / thảm rơm | Hay là vật phẩm thu hoạch từ haygrass. Straw matting là sàn lót chuồng ít bám bẩn |
 | **Cooked cannibalism / Raw cannibalism** | ăn thịt đồng loại đã nấu / ăn thịt đồng loại sống | Tên hai suy nghĩ khi ăn thịt đồng loại. Mô tả có thể gọi là _thịt người_. Tên tính cách là _sành thịt đồng loại_ |
 | **Insect meat / Raw food / Rotten food** | thịt côn trùng / thức ăn sống / thức ăn ôi thiu | Nhãn ký ức phân biệt thịt côn trùng sống và đã nấu. Lời tự nhủ có thể nói _đồ sống_ hoặc _đồ ăn thối hoắc_ |
 | **Ate without table** | ăn không có bàn | Nhãn suy nghĩ khi phải ăn dưới đất |
-| **Hopper**                   | phễu nạp                       |                                           |
+| **Hopper** | phễu nạp | Công trình chứa nguyên liệu đặt cạnh máy. Dùng _nạp thực phẩm vào phễu_ cho công việc tương ứng |
 | **Battery**                  | ắc quy                         | Thiết bị trữ điện căn cứ (không dịch _pin_) |
 | **Turret / Turret rearm cost** | trụ súng / chi phí bảo trì trụ súng | Dùng _trụ súng_ cho nhóm công trình. Khi nêu ví dụ cụ thể, dùng nhãn dựng công trình như _ụ súng nhỏ_, _ụ súng tự động_ và _ụ súng nhắm_. Chi phí bảo trì bao gồm tiếp đạn hoặc thay nòng |
 | **Ikwa / Rapier** | lao / kiếm rapier | Dùng _lao_ theo nhãn `MeleeWeapon_Ikwa.label` ở Core. Dùng _đấu kiếm rapier_ khi tiểu sử nhắc đến môn kiếm nhân vật từng học |
@@ -217,13 +219,14 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Drug tolerance**           | mức dung nạp                   | Chỉ số dung nạp hoạt chất, tăng sau mỗi liều và giảm dần theo thời gian |
 | **New addiction min tolerance** | ngưỡng dung nạp gây nghiện   | Mức dung nạp tối thiểu để một liều có thể gây nghiện |
 | **Safe dose interval for adults** | khoảng nghỉ an toàn giữa các liều (người lớn) | Mốc giãn cách các liều chất kích thích để tránh mắc nghiện ở người lớn trong game |
-| **High (drug effect)** | độ phê / mức phê | Dùng trong chỉ số mức phê tăng mỗi liều, tốc độ giảm độ phê và thời gian phê mỗi liều |
+| **High (drug effect)** | độ phê / mức phê | Dùng cho chỉ số. Các nhãn trên thẻ Sức khỏe có thể dùng _tác dụng của [tên chất]_. Lời tự nhủ có thể dùng _phê_ nếu hợp câu gốc |
 | **Withdrawal (drug) / Addiction need** | triệu chứng cai hoặc trạng thái cai nghiện / mức thỏa cơn nghiện | Dùng _mức thỏa cơn nghiện_ cho phần nhu cầu hoạt chất được đáp ứng. Trong lời kể hoặc chú giải, có thể dùng _lên cơn cai_ |
 | **Alcohol** | đồ uống có cồn | Nhãn nhu cầu theo tên hoạt chất trong Core. Có thể dùng _rượu bia_ trong chú giải về thói quen uống |
 | **Ambrosia / Ambrosia bush / Ambrosia sprout** | ambrosia / bụi ambrosia / ambrosia nảy mầm | Giữ nguyên tên _ambrosia_ cho quả, hoạt chất và trong tên các trạng thái liên quan. Dùng _quả ambrosia_ khi cần nói rõ đang kể về quả. Viết hoa đầu câu và đầu tiêu đề thư |
 | **Smokeleaf / Smokeleaf plant / Smokeleaf leaves / Smokeleaf joint** | smokeleaf / cây smokeleaf / lá smokeleaf / điếu smokeleaf | Giữ tên _smokeleaf_ cho hoạt chất, thanh Nhu cầu và các trạng thái. Dùng _thuốc lá_ khi nguồn nói đến thuốc lá thông thường, chẳng hạn _cigarettes_ trong tiểu sử |
-| **Go-juice / Wake-up / Luciferium** | go-juice / wake-up / luciferium | Giữ tên riêng trên thanh Nhu cầu và trong suy nghĩ. Go-juice là chất dạng tiêm. Wake-up giúp tỉnh táo. Nghiện luciferium kéo dài suốt đời |
-| **Psychite / Yayo / Flake / Psychite tea** | psychite / yayo / flake / trà psychite | Psychite là hoạt chất chung của yayo, flake và trà psychite. Thanh Nhu cầu và suy nghĩ khi lên cơn cai dùng _psychite_. Suy nghĩ sau khi dùng ghi đúng tên chế phẩm |
+| **Go-juice / Wake-up / Luciferium** | go-juice / wake-up / luciferium | Tên vật phẩm, hoạt chất và trạng thái. Go-juice là chất dạng tiêm. Wake-up giúp tỉnh táo. Nghiện luciferium kéo dài suốt đời |
+| **Psychite / Yayo / Flake / Psychite tea** | psychite / yayo / flake / trà psychite | Psychite là hoạt chất chung của yayo, flake và trà psychite. Dùng _psychite_ cho trạng thái nghiện, cai và dung nạp. Dùng tên từng chế phẩm ở nhãn vật phẩm và tác dụng |
+| **Psychoid plant / Psychoid leaves / Psychoid brewing** | cây psychoid / lá psychoid / pha trà psychite | Phân biệt cây và lá với hoạt chất psychite. Đề tài pha trà mở công thức trà psychite |
 | **Hangover / Inebriation** | dư âm cơn say / say rượu | Trong suy nghĩ, _ấm người vì rượu_, _ngà ngà say_, _say_ và _say bí tỉ_ là bốn mức khi rượu còn tác dụng. Dư âm cơn say nói về cơn nhức đầu sau đó |
 | **Tainted (apparel)**        | ô uế                           | Quần áo lột từ xác chết                   |
 | **Tattered apparel**         | trang phục rách rưới           |                                           |
@@ -332,6 +335,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Miss radius** | độ lệch hồng tâm | Bán kính các phát bắn có thể lệch ngẫu nhiên quanh điểm ngắm |
 | **Damage per second (DPS)** | sát thương mỗi giây | Chỉ số sát thương tính theo thời gian, dùng trong phân tích vũ khí |
 | **Meditation spot** | điểm thiền định | Tên công trình và vị trí thiền trong các lệnh chỉ định chủ |
+| **Morbid (meditation focus)** | cái chết | Kiểu định tâm liên quan đến cái chết, dùng khi thiền bên mộ hoặc quan tài đá |
 | **Ritual** | nghi lễ | Dùng cho sự kiện và các lệnh rời hoặc hủy |
 | **Participant / Participant count (ritual)** | người tham gia / số người tham gia | Dùng trong hộp thoại xếp vai, thông báo và chỉ số nghi lễ |
 | **Spectate / Spectator (ritual)** | dự khán / người dự khán | Dùng cùng nhãn _Người dự khán_ trong hộp thoại nghi lễ |
@@ -349,6 +353,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Berserk** | điên cuồng | Trạng thái mất kiểm soát và tấn công bất cứ ai nhìn thấy. Dùng _lên cơn điên cuồng_ trong thư báo |
 | **Manhunter / Manhunter pack / Animal revenge / Animal revenge chance** | thú săn người / đàn thú săn người / nổi điên / tỉ lệ thú nổi điên | Dùng _nổi điên săn người_ trong thông báo vào trạng thái này. Dùng _nổi điên_ trong thư báo thú cắn trả và nhãn độ khó. Chỉ số từng loài dùng _tỉ lệ cắn trả khi bị thương_ hoặc _tỉ lệ tấn công khi thuần hóa thất bại_. Thú săn mồi chủ động săn người là một cơ chế riêng |
 | **Toxic fallout / Volcanic winter / Flashstorm** | bụi độc hại / mùa đông núi lửa / bão sét | Dùng tên sự kiện và thư báo trong chú giải thiết lập thời tiết |
+| **Solar flare** | bùng phát mặt trời | Đợt nhiễu điện từ làm thiết bị điện ngừng hoạt động. Dùng _đợt bùng phát mặt trời_ trong mô tả |
 | **Hunting stealth** | độ kín đáo khi săn bắn | Chỉ số của thợ săn dùng khi tính tỉ lệ thú quay sang tấn công |
 | **Infestation / Deep drill infestation** | côn trùng trồi lên / côn trùng trồi lên khi khoan sâu | Sự kiện côn trùng đào lên tấn công và biến thể do khoan sâu gây ra |
 | **Scaria / Scaria infection / Scaria rot chance** | scaria / nhiễm scaria / tỉ lệ thối rữa do scaria | Giữ tên bệnh ở thẻ Sức khỏe, tên ca phẫu thuật và thư thú săn người. Dùng _vi khuẩn scaria_ khi mô tả tác nhân gây bệnh và _chữa scaria_ ở tên ca mổ |
@@ -357,7 +362,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Catatonic / Catatonic breakdown** | ức chế vận động / cơn ức chế vận động | Dùng _ức chế vận động_ cho nhãn cơn suy sụp, tình trạng trên thẻ Sức khỏe và giai đoạn của loạn thần sau hồi sinh. Có thể diễn giải nhân vật bất động trong nội dung thư |
 | **Run wild (mental break)** | bỏ đi sống với thú | Nhân vật rời phe để sống như dân hoang dã. Thư báo kể rằng nhân vật chọn rời phe để sống cùng muông thú |
 | **Tantrum** | nổi cơn đập phá | Dùng chung cho ba biến thể đập phá đồ trong phòng, đập phá bừa bãi và phá một mục tiêu chỉ định |
-| **Food binge / Pigging out** | ăn uống vô độ | Dùng cho nhãn và tiêu đề thư. Trong thư và tin báo hết cơn, có thể dùng _ăn lấy ăn để_, _nhồi đồ ăn_ hoặc _ăn như hạm_ |
+| **Food binge / Pigging out** | ăn uống vô độ | Dùng thống nhất ở nhãn, thư báo và thông báo hết cơn |
 | **Corpse obsession** | ám ảnh xác chết | Nhân vật đi tìm một cái xác để bày ra cho mọi người thấy |
 | **Fire starting spree** | châm lửa đốt phá | Trạng thái trong đó nhân vật đi loanh quanh và châm lửa. Tên tính cách là _cuồng phóng hỏa_ |
 | **Giving up and leaving / Gave up** | từ bỏ và rời đi / bỏ cuộc | Dùng dạng ngắn trong tiêu đề thư. Nhân vật rời thuộc địa để tìm cuộc sống khác |
@@ -380,6 +385,8 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 
 | Tiếng Anh (EN) | Tiếng Việt chuẩn (VI) | Ghi chú ngữ cảnh |
 | --- | --- | --- |
+| **Colonist idle / Caravan idle** | cư dân rảnh rỗi / đoàn lữ hành đang chờ | Dùng _đang rảnh rỗi_ ở biểu tượng hoạt động. Đoàn lữ hành đang chờ người chơi chọn điểm đến tiếp theo |
+| **Botched (floating text)** | thất bại | Dùng ở thông báo ngắn phía trên việc thu hoạch, sửa chữa hoặc xây dựng |
 | **Quadrum** | quý | Bốn quý trong năm dùng _Quý I_ tới _Quý IV_. Dạng ngắn dùng _Q1_ tới _Q4_. Quý dùng chung toàn hành tinh |
 | **Season / Permanent summer / Permanent winter** | mùa / mùa hè quanh năm / mùa đông quanh năm | Dùng _mùa xuân_, _mùa hè_, _mùa thu_, _mùa đông_ theo khí hậu từng nơi |
 | **Chronological age / Biological age / Chronological birthday** | tuổi theo lịch / tuổi sinh học / sinh nhật theo lịch | Tuổi theo lịch tính cả thời gian ngủ đông. Tuổi sinh học dừng tăng trong lúc ngủ đông |

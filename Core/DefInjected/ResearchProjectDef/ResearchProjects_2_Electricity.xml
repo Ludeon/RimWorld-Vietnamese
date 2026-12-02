@@ -376,7 +376,7 @@
   <!-- EN: nutrient paste -->
   <NutrientPaste.label>thức ăn hỗn hợp</NutrientPaste.label>
   <!-- EN: Build nutrient paste dispensers which efficiently produce edible meals from raw nutritive feedstocks, while requiring no labor at all. -->
-  <NutrientPaste.description>Xây dựng các bộ phân phối chất dinh dưỡng tạo ra các bữa ăn có thể ăn được từ các nguyên liệu dinh dưỡng thô, trong khi không cần lao động.</NutrientPaste.description>
+  <NutrientPaste.description>Xây máy chế biến thức ăn hỗn hợp để chế biến thực phẩm thô thành bữa ăn một cách hiệu quả. Máy hoạt động tự động, không cần người nấu.</NutrientPaste.description>
   <!-- EN:
     <li>subject->nutrient paste</li>
     <li>subject_story->worked in a factory canteen and devised nutrient paste as a way to avoid all labor</li>
@@ -385,11 +385,11 @@
     <li>subject_gerund->building nutrient paste dispensers</li>
   -->
   <NutrientPaste.generalRules.rulesStrings>
-    <li>subject->hỗn hợp dinh dưỡng</li>
-    <li>subject_story->làm việc trong căng tin nhà máy và nghĩ ra hỗn hợp dinh dưỡng để tránh mọi lao động nấu nướng</li>
-    <li>subject_story->mất khứu giác vì bệnh nên nghĩ ra hỗn hợp dinh dưỡng rẻ và không mùi vị</li>
-    <li>subject_story->ủng hộ tái chế mọi chất hữu cơ thành hỗn hợp dinh dưỡng, kể cả xác chết</li>
-    <li>subject_gerund->xây dựng máy phân phối hỗn hợp dinh dưỡng</li>
+    <li>subject->thức ăn hỗn hợp</li>
+    <li>subject_story->làm việc trong căng tin nhà máy và nghĩ ra thức ăn hỗn hợp để khỏi phải nấu nướng</li>
+    <li>subject_story->mất khứu giác [ANYPAWN_possessive] vì bệnh nên nghĩ ra thức ăn hỗn hợp rẻ và nhạt vị</li>
+    <li>subject_story->ủng hộ việc tái chế mọi chất hữu cơ, kể cả xác chết, thành thức ăn hỗn hợp</li>
+    <li>subject_gerund->xây máy chế biến thức ăn hỗn hợp</li>
   </NutrientPaste.generalRules.rulesStrings>
   
   <!-- EN: packaged survival meal -->

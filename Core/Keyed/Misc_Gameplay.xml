@@ -111,7 +111,7 @@
   <!-- EN: Execute guilty colonist\n\nIf you toggle this on, a warden will proceed to execute this person. -->
   <ExecuteColonist>Hành quyết cư dân phạm tội\n\nNếu bật tùy chọn này, quản ngục sẽ tiến hành hành quyết người này.</ExecuteColonist>
   <!-- EN: {0_labelShort} is now marked for execution. The next available warden will go execute {0_objective}. -->
-  <MessageColonistMarkedForExecution>{0_labelShort} đã có tên trong sổ tử. Quản ngục rảnh tay tiếp theo sẽ tới tiễn {0_objective} lên đường.</MessageColonistMarkedForExecution>
+  <MessageColonistMarkedForExecution>{0_labelShort} đã được đánh dấu để hành quyết. Quản ngục tiếp theo có thể nhận việc sẽ đến hành quyết {0_objective}.</MessageColonistMarkedForExecution>
   <!-- EN: {0} of {1} -->
   <TitleOfFaction>{0} của {1}</TitleOfFaction>
   <!-- EN: This action will make {PAWN_nameDef} lose {PAWN_possessive} {TITLE} title. You will receive no compensation for renouncing the title.\n\nThis will have the following effects:\n\n{EFFECTS} -->
@@ -386,7 +386,7 @@
   <!-- EN: This person provides a bonus to the caravan's speed. The speed increase is the average bonus of all of the caravan's members. -->
   <CaravanBonusTip>Người này mang lại bùa lợi tăng tốc độ di chuyển. Tốc độ tăng thêm bằng mức trung bình của tất cả thành viên trong đoàn lữ hành.</CaravanBonusTip>
   <!-- EN: This caravan can't move because it carries too much. -->
-  <EncumberedCaravanTilesPerDayTip>Đoàn lữ hành này đang bị chết dí tại chỗ vì thồ hàng quá nặng.</EncumberedCaravanTilesPerDayTip>
+  <EncumberedCaravanTilesPerDayTip>Đoàn lữ hành này không thể di chuyển vì chở quá tải.</EncumberedCaravanTilesPerDayTip>
   <!-- EN: Caravan members speed -->
   <FinalCaravanPawnsMovementSpeed>Tốc độ của thành viên đoàn lữ hành</FinalCaravanPawnsMovementSpeed>
   <!-- EN: Final speed -->
@@ -464,7 +464,7 @@
   <!-- EN: Required -->
   <Required>Yêu cầu</Required>
   <!-- EN: Warning: You cannot complete trade requests by using transport pods.\nIf you send the goods, the settlement will accept them as gifts but they will not reward you.\n\nFor trading, approach the settlement with a caravan!\n\nAre you sure you want to gift the loaded goods to the faction? -->
-  <GiveGiftViaTransportPodsTradeRequestWarning>Cảnh báo: Không thể trả đơn giao thương bằng khoang vận chuyển đâu!\nNếu cố tình phóng đi, khu định cư kia sẽ coi đó là quà biếu và quỵt luôn tiền thưởng của bạn.\n\nMuốn giao thương sòng phẳng, hãy dẫn đoàn lữ hành đến tận nơi!\n\nBạn có chắc muốn biếu không đống hàng trong khoang cho phe này không?</GiveGiftViaTransportPodsTradeRequestWarning>
+  <GiveGiftViaTransportPodsTradeRequestWarning>Cảnh báo: Không thể dùng khoang vận chuyển để trả đơn giao thương.\nNếu bạn gửi hàng, khu định cư sẽ nhận làm quà và không trả thưởng.\n\nĐể giao dịch, hãy dẫn đoàn lữ hành đến khu định cư.\n\nBạn có chắc muốn tặng số hàng đã chất cho phe này không?</GiveGiftViaTransportPodsTradeRequestWarning>
   <!-- EN: prisoner -->
   <PrisonerLower>tù nhân</PrisonerLower>
   <!-- EN: prisoners -->
@@ -681,7 +681,7 @@
   <!-- EN: Treatment failed\n{0} chance -->
   <TextMote_TreatFailed>Chữa thất bại!\nTỉ lệ: {0}</TextMote_TreatFailed>
   <!-- EN: Harvest\nbotched -->
-  <TextMote_HarvestFailed>Thu hoạch\ntoang</TextMote_HarvestFailed>
+  <TextMote_HarvestFailed>Thu hoạch\nthất bại</TextMote_HarvestFailed>
   <!-- EN: Yield\nwasted -->
   <TextMote_YieldWasted>Sản lượng\ntổn thất</TextMote_YieldWasted>
   <!-- EN: Product\nwasted -->
@@ -699,9 +699,9 @@
   <!-- EN: Trained: {0}\n{1} chance -->
   <TextMote_TrainSuccess>Huấn luyện thành công: {0}\nTỉ lệ: {1}</TextMote_TrainSuccess>
   <!-- EN: Repair\nbotched -->
-  <TextMote_FixBrokenDownBuildingFail>Sửa chữa\ntoang</TextMote_FixBrokenDownBuildingFail>
+  <TextMote_FixBrokenDownBuildingFail>Sửa chữa\nthất bại</TextMote_FixBrokenDownBuildingFail>
   <!-- EN: Construction\nbotched -->
-  <TextMote_ConstructionFail>Xây dựng\ntoang</TextMote_ConstructionFail>
+  <TextMote_ConstructionFail>Xây dựng\nthất bại</TextMote_ConstructionFail>
   <!-- EN: Dodge -->
   <TextMote_Dodge>Né</TextMote_Dodge>
   <!-- EN: Immune -->
@@ -1343,7 +1343,7 @@
   <!-- EN: Must place with head attached to ship structural beam. -->
   <MustPlaceHeadOnShipBeam>Phải đặt phần đầu nối liền với khung dầm phi thuyền.</MustPlaceHeadOnShipBeam>
   <!-- EN: Must be placed next to something that needs a hopper. -->
-  <MustPlaceNextToHopperAccepter>Phải đặt sát hông máy đùn cám heo hoặc thiết bị cần phễu nạp.</MustPlaceNextToHopperAccepter>
+  <MustPlaceNextToHopperAccepter>Phải đặt cạnh một thiết bị cần phễu nạp.</MustPlaceNextToHopperAccepter>
   <!-- EN: Must be placed directly on a steam geyser. -->
   <MustPlaceOnSteamGeyser>Phải đặt trực tiếp lên mạch phun hơi nước.</MustPlaceOnSteamGeyser>
   <!-- EN: Both the hot and cold sides of the cooler must be exposed. -->
@@ -1463,7 +1463,7 @@
   <!-- EN: Game Over -->
   <GameOver>Trò chơi kết thúc</GameOver>
   <!-- EN: Everyone is dead or gone. This story is over.\n\nPerhaps someone else will find a use for the ruins of this place. -->
-  <GameOverEveryoneDead>Tất cả cư dân đều đã bỏ mạng hoặc cao chạy xa bay. Câu chuyện khép lại tại đây.\n\nBiết đâu một ngày đẹp trời, kẻ khác sẽ mò tới và tận dụng đống phế tích này.</GameOverEveryoneDead>
+  <GameOverEveryoneDead>Mọi người đều đã chết hoặc rời đi. Câu chuyện kết thúc tại đây.\n\nCó lẽ sau này sẽ có người tận dụng những phế tích ở đây.</GameOverEveryoneDead>
   <!-- EN: At near-lightspeed, the planetkiller weapon slammed into the ground with the force of a trillion hydrogen bombs. Like a water balloon shot with a rifle, this world liquified under the impact and sprayed its molten guts across the cosmos.\n\nPart of {0} is now a small asteroid belt. The rest is a molten, radioactive hellscape, constantly rippling with kilometers-high planetquakes.\n\nYou did not survive. -->
   <GameOverPlanetkillerImpact>Lao xuống ở tốc độ cận ánh sáng, vũ khí hủy diệt hành tinh giáng thẳng vào mặt đất với sức công phá tương đương hàng nghìn tỷ quả bom khinh khí. Tựa như một quả bóng nước trúng đạn súng trường, thế giới này hóa lỏng ngay dưới cú va chạm và phun trào ruột gan nóng chảy khắp vũ trụ.\n\nMột phần của {0} giờ đây chỉ còn là một vành đai tiểu hành tinh nhỏ bé. Phần còn lại biến thành một địa ngục phóng xạ rực lửa, liên tục cuộn sóng bởi những cơn địa chấn hành tinh cao hàng ki-lô-mét.\n\nBạn đã không thể sống sót.</GameOverPlanetkillerImpact>
   <!-- EN: You've launched the ship! -->
@@ -1547,7 +1547,7 @@
   <!-- EN: Fighting -->
   <ActivityIconAttacking>Đang chiến đấu</ActivityIconAttacking>
   <!-- EN: Idle -->
-  <ActivityIconIdle>Đang rảnh háng</ActivityIconIdle>
+  <ActivityIconIdle>Đang rảnh rỗi</ActivityIconIdle>
   <!-- EN: Burning -->
   <ActivityIconBurning>Đang bốc cháy</ActivityIconBurning>
   <!-- EN: Forming a caravan -->

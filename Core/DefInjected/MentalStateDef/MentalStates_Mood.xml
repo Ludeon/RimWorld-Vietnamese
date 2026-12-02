@@ -6,29 +6,29 @@
   <!-- EN: Mental state: Tantrum -->
   <BedroomTantrum.baseInspectLine>Rối loạn tinh thần: Nổi cơn đập phá</BedroomTantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] is going to smash things in [PAWN_possessive] room. -->
-  <BedroomTantrum.beginLetter>{0} lên cơn đập phá rồi.\n\n[PAWN_pronoun] sắp đập đồ trong phòng [PAWN_possessive] cho hả giận.</BedroomTantrum.beginLetter>
+  <BedroomTantrum.beginLetter>{0} đang nổi cơn đập phá.\n\n[PAWN_pronoun] sẽ đập phá đồ đạc trong phòng [PAWN_possessive].</BedroomTantrum.beginLetter>
   <BedroomTantrum.beginLetterLabel />
   <!-- EN: {0} is no longer having a tantrum. -->
-  <BedroomTantrum.recoveryMessage>{0} đã nguôi. Món nào trong phòng còn nguyên thì thoát.</BedroomTantrum.recoveryMessage>
+  <BedroomTantrum.recoveryMessage>{0} đã hết cơn đập phá.</BedroomTantrum.recoveryMessage>
   
   <!-- EN: berserk -->
   <Berserk.label>điên cuồng</Berserk.label>
   <!-- EN: Mental state: Berserk -->
   <Berserk.baseInspectLine>Rối loạn tinh thần: Điên cuồng</Berserk.baseInspectLine>
   <!-- EN: {0} has gone berserk.\n\n[PAWN_pronoun] will attack anyone [PAWN_pronoun] sees. -->
-  <Berserk.beginLetter>{0} lên cơn điên cuồng rồi!\n\nHễ [PAWN_pronoun] nhìn thấy ai là [PAWN_pronoun] nhào vào đánh, quen lạ gì cũng mặc.</Berserk.beginLetter>
+  <Berserk.beginLetter>{0} đã lên cơn điên cuồng.\n\n[PAWN_pronoun] sẽ tấn công bất cứ ai [PAWN_pronoun] nhìn thấy.</Berserk.beginLetter>
   <Berserk.beginLetterLabel />
   <!-- EN: {0}'s berserk rage has come to an end. -->
-  <Berserk.recoveryMessage>{0} đã hết cơn điên cuồng. Giờ đi ngang qua cũng đỡ lo ăn đòn.</Berserk.recoveryMessage>
+  <Berserk.recoveryMessage>{0} đã hết cơn điên cuồng.</Berserk.recoveryMessage>
   
   <!-- EN: berserk -->
   <BerserkPermanent.label>điên cuồng</BerserkPermanent.label>
   <!-- EN: Mental state: Berserk -->
   <BerserkPermanent.baseInspectLine>Rối loạn tinh thần: Điên cuồng</BerserkPermanent.baseInspectLine>
   <!-- EN: {0} has gone berserk.\n\n[PAWN_pronoun] will attack anyone [PAWN_pronoun] sees. -->
-  <BerserkPermanent.beginLetter>{0} lên cơn điên cuồng rồi!\n\nHễ [PAWN_pronoun] nhìn thấy ai là [PAWN_pronoun] nhào vào đánh, quen lạ gì cũng mặc.</BerserkPermanent.beginLetter>
+  <BerserkPermanent.beginLetter>{0} đã lên cơn điên cuồng.\n\n[PAWN_pronoun] sẽ tấn công bất cứ ai [PAWN_pronoun] nhìn thấy.</BerserkPermanent.beginLetter>
   <!-- EN: {0}'s berserk rage has come to an end. -->
-  <BerserkPermanent.recoveryMessage>{0} đã hết cơn điên cuồng. Giờ đi ngang qua cũng đỡ lo ăn đòn.</BerserkPermanent.recoveryMessage>
+  <BerserkPermanent.recoveryMessage>{0} đã hết cơn điên cuồng.</BerserkPermanent.recoveryMessage>
   
   <!-- EN: binging on drug -->
   <Binging_DrugExtreme.label>dùng chất kích thích vô độ</Binging_DrugExtreme.label>
@@ -45,110 +45,110 @@
   <!-- EN: Mental state: Pigging out -->
   <Binging_Food.baseInspectLine>Rối loạn tinh thần: Ăn uống vô độ</Binging_Food.baseInspectLine>
   <!-- EN: {0} is pigging out on food. -->
-  <Binging_Food.beginLetter>{0} đang nhồi đồ ăn như thể sáng mai cả căn cứ chết đói tới nơi.</Binging_Food.beginLetter>
+  <Binging_Food.beginLetter>{0} đang ăn uống vô độ.</Binging_Food.beginLetter>
   <!-- EN: food binge -->
   <Binging_Food.beginLetterLabel>ăn uống vô độ</Binging_Food.beginLetterLabel>
   <!-- EN: {0} is no longer pigging out on food. -->
-  <Binging_Food.recoveryMessage>{0} đã thôi ăn như hạm. Chỗ lương thực còn lại coi như thoát.</Binging_Food.recoveryMessage>
+  <Binging_Food.recoveryMessage>{0} đã thôi ăn uống vô độ.</Binging_Food.recoveryMessage>
   
   <!-- EN: corpse obsession -->
   <CorpseObsession.label>ám ảnh xác chết</CorpseObsession.label>
   <!-- EN: Mental state: Corpse obsession -->
   <CorpseObsession.baseInspectLine>Rối loạn tinh thần: Ám ảnh xác chết</CorpseObsession.baseInspectLine>
   <!-- EN: {0} has broken inside and become obsessed with corpses.\n\n[PAWN_pronoun] is going to find a corpse and present it for all to see. -->
-  <CorpseObsession.beginLetter>{0} suy sụp rồi, trong đầu giờ toàn xác chết.\n\n[PAWN_pronoun] sẽ kiếm một cái xác về bày cho cả căn cứ ngắm. Đúng là của quý phải đem khoe.</CorpseObsession.beginLetter>
+  <CorpseObsession.beginLetter>{0} đã suy sụp tinh thần và trở nên ám ảnh với xác chết.\n\n[PAWN_pronoun] sẽ đi tìm một cái xác và bày ra cho mọi người thấy.</CorpseObsession.beginLetter>
   <CorpseObsession.beginLetterLabel />
   <!-- EN: {0} is no longer having a corpse obsession. -->
-  <CorpseObsession.recoveryMessage>{0} đã hết ám ảnh xác chết. Coi như đóng cửa triển lãm.</CorpseObsession.recoveryMessage>
+  <CorpseObsession.recoveryMessage>{0} đã hết ám ảnh xác chết.</CorpseObsession.recoveryMessage>
   
   <!-- EN: fire starting spree -->
   <FireStartingSpree.label>châm lửa đốt phá</FireStartingSpree.label>
   <!-- EN: Mental state: Fire starting spree -->
   <FireStartingSpree.baseInspectLine>Rối loạn tinh thần: Châm lửa đốt phá</FireStartingSpree.baseInspectLine>
   <!-- EN: {0} is on a fire starting spree.\n\n[PAWN_pronoun] will wander around for a while, randomly starting fires. -->
-  <FireStartingSpree.beginLetter>{0} lên cơn châm lửa đốt phá rồi.\n\n[PAWN_pronoun] sẽ đi loanh quanh một lúc, hứng lên chỗ nào thì đốt chỗ đó. Cái trò chết tiệt này chỉ vui cho một người.</FireStartingSpree.beginLetter>
+  <FireStartingSpree.beginLetter>{0} đang lên cơn châm lửa đốt phá.\n\n[PAWN_pronoun] sẽ đi loanh quanh một lúc và châm lửa ở những chỗ ngẫu nhiên.</FireStartingSpree.beginLetter>
   <FireStartingSpree.beginLetterLabel />
   <!-- EN: {0} is no longer on a fire starting spree. -->
-  <FireStartingSpree.recoveryMessage>{0} đã thôi châm lửa lung tung. Đội dập lửa thở được rồi.</FireStartingSpree.recoveryMessage>
+  <FireStartingSpree.recoveryMessage>{0} đã thôi châm lửa đốt phá.</FireStartingSpree.recoveryMessage>
   
   <!-- EN: giving up and leaving -->
   <GiveUpExit.label>từ bỏ và rời đi</GiveUpExit.label>
   <!-- EN: Mental state: Given up and leaving -->
   <GiveUpExit.baseInspectLine>Rối loạn tinh thần: Từ bỏ và rời đi</GiveUpExit.baseInspectLine>
   <!-- EN: {0} has given up on this community.\n\n[PAWN_pronoun] has decided to leave and pursue a better life elsewhere. You can try to arrest [PAWN_objective] as [PAWN_pronoun] leaves. Otherwise, you may still see [PAWN_objective] again some day. -->
-  <GiveUpExit.beginLetter>{0} chán bỏ mẹ cái xó này rồi.\n\n[PAWN_pronoun] quyết bỏ đi kiếm chỗ nào sống cho ra sống. Bạn có thể thử bắt giữ [PAWN_objective] trong lúc [PAWN_pronoun] đang bỏ đi. Còn nếu để [PAWN_objective] đi thì biết đâu sau này vẫn có ngày chạm mặt.</GiveUpExit.beginLetter>
+  <GiveUpExit.beginLetter>{0} đã từ bỏ cộng đồng này.\n\n[PAWN_pronoun] quyết định rời đi để tìm cuộc sống tốt hơn ở nơi khác. Bạn có thể thử bắt giữ [PAWN_objective] trong lúc [PAWN_pronoun] rời đi. Nếu để [PAWN_objective] đi, có thể một ngày nào đó bạn sẽ gặp lại.</GiveUpExit.beginLetter>
   <!-- EN: gave up -->
   <GiveUpExit.beginLetterLabel>bỏ cuộc</GiveUpExit.beginLetterLabel>
   <!-- EN: {0} has had a change of heart and is coming back to the colony. -->
-  <GiveUpExit.recoveryMessage>{0} nghĩ lại rồi, đang lủi thủi quay về căn cứ.</GiveUpExit.recoveryMessage>
+  <GiveUpExit.recoveryMessage>{0} đã đổi ý và đang trở về thuộc địa.</GiveUpExit.recoveryMessage>
   
   <!-- EN: insulting spree -->
   <InsultingSpree.label>chửi bới liên tục</InsultingSpree.label>
   <!-- EN: Mental state: Insulting spree -->
   <InsultingSpree.baseInspectLine>Rối loạn tinh thần: Chửi bới liên tục</InsultingSpree.baseInspectLine>
   <!-- EN: {0} is on an insulting spree.\n\n[PAWN_pronoun] will wander around, randomly insulting others. -->
-  <InsultingSpree.beginLetter>{0} đang ngứa mồm lắm rồi.\n\n[PAWN_pronoun] sẽ đi loanh quanh, tiện mồm chửi người này một câu, người kia một tràng.</InsultingSpree.beginLetter>
+  <InsultingSpree.beginLetter>{0} đang lên cơn chửi bới liên tục.\n\n[PAWN_pronoun] sẽ đi loanh quanh và buông lời xúc phạm những người gặp phải.</InsultingSpree.beginLetter>
   <InsultingSpree.beginLetterLabel />
   <!-- EN: {0} is no longer on an insulting spree. -->
-  <InsultingSpree.recoveryMessage>{0} đã thôi kiếm người để chửi. Cuối cùng cũng được yên cái tai.</InsultingSpree.recoveryMessage>
+  <InsultingSpree.recoveryMessage>{0} đã thôi chửi bới liên tục.</InsultingSpree.recoveryMessage>
   
   <!-- EN: inducing prisoner to escape -->
   <Jailbreaker.label>xúi tù nhân vượt ngục</Jailbreaker.label>
   <!-- EN: Mental state: Jailbreaker -->
   <Jailbreaker.baseInspectLine>Rối loạn tinh thần: Xúi tù nhân vượt ngục</Jailbreaker.baseInspectLine>
   <!-- EN: {0} has had a mental breakdown and is going to induce prisoners to escape. -->
-  <Jailbreaker.beginLetter>{0} suy sụp rồi, giờ lại tính xúi đám tù nhân vượt ngục. Cứ như trại giam đang yên quá.</Jailbreaker.beginLetter>
+  <Jailbreaker.beginLetter>{0} đã suy sụp tinh thần và sắp xúi tù nhân vượt ngục.</Jailbreaker.beginLetter>
   <!-- EN: jailbreaker -->
   <Jailbreaker.beginLetterLabel>xúi tù nhân vượt ngục</Jailbreaker.beginLetterLabel>
   <!-- EN: {0} is no longer inducing prisoners to escape. -->
-  <Jailbreaker.recoveryMessage>{0} đã thôi xúi đám tù nhân chuồn khỏi trại giam.</Jailbreaker.recoveryMessage>
+  <Jailbreaker.recoveryMessage>{0} đã thôi xúi tù nhân vượt ngục.</Jailbreaker.recoveryMessage>
   
   <!-- EN: murderous rage -->
   <MurderousRage.label>cuồng sát</MurderousRage.label>
   <!-- EN: Mental state: Murderous rage -->
   <MurderousRage.baseInspectLine>Rối loạn tinh thần: Cuồng sát</MurderousRage.baseInspectLine>
   <!-- EN: {0} has flown into a murderous rage.\n\n[PAWN_pronoun] has decided to kill {1}. -->
-  <MurderousRage.beginLetter>{0} đã nổi cơn cuồng sát.\n\n[PAWN_pronoun] đã quyết cho {1} đi gặp ông bà.</MurderousRage.beginLetter>
+  <MurderousRage.beginLetter>{0} đã nổi cơn cuồng sát.\n\n[PAWN_pronoun] đã quyết định giết {1}.</MurderousRage.beginLetter>
   <MurderousRage.beginLetterLabel />
   <!-- EN: {0} is no longer in a murderous rage. -->
-  <MurderousRage.recoveryMessage>{0} đã hết cơn cuồng sát. Bớt được một chuyện chết người.</MurderousRage.recoveryMessage>
+  <MurderousRage.recoveryMessage>{0} đã hết cơn cuồng sát.</MurderousRage.recoveryMessage>
   
   <!-- EN: sadistic rage -->
   <SadisticRage.label>cơn thịnh nộ tàn bạo</SadisticRage.label>
   <!-- EN: Mental state: Sadistic rage -->
   <SadisticRage.baseInspectLine>Rối loạn tinh thần: Cơn thịnh nộ tàn bạo</SadisticRage.baseInspectLine>
   <!-- EN: {0} has flown into a sadistic rage.\n\n[PAWN_pronoun] is going to vent [PAWN_possessive] anger on the prisoners. -->
-  <SadisticRage.beginLetter>{0} điên tiết rồi, mà cơn này ác ra trò.\n\n[PAWN_pronoun] sắp lấy đám tù nhân làm bao cát để trút cơn giận [PAWN_possessive].</SadisticRage.beginLetter>
+  <SadisticRage.beginLetter>{0} đã lên cơn thịnh nộ tàn bạo.\n\n[PAWN_pronoun] sẽ trút cơn giận [PAWN_possessive] lên các tù nhân.</SadisticRage.beginLetter>
   <SadisticRage.beginLetterLabel />
   <!-- EN: {0} is no longer in a sadistic rage. -->
-  <SadisticRage.recoveryMessage>{0} đã nguôi cơn thịnh nộ. Đám tù nhân được yên thân rồi.</SadisticRage.recoveryMessage>
+  <SadisticRage.recoveryMessage>{0} đã hết cơn thịnh nộ tàn bạo.</SadisticRage.recoveryMessage>
   
   <!-- EN: slaughterer -->
   <Slaughterer.label>cuồng giết mổ</Slaughterer.label>
   <!-- EN: Mental state: Slaughterer -->
   <Slaughterer.baseInspectLine>Rối loạn tinh thần: Cuồng giết mổ</Slaughterer.baseInspectLine>
   <!-- EN: {0} has had a mental breakdown and is going to vent [PAWN_possessive] anger on your animals. -->
-  <Slaughterer.beginLetter>{0} suy sụp rồi. Đàn vật nuôi của bạn sắp phải lãnh đủ cơn giận [PAWN_possessive].</Slaughterer.beginLetter>
+  <Slaughterer.beginLetter>{0} đã suy sụp tinh thần và sắp trút cơn giận [PAWN_possessive] lên vật nuôi của bạn.</Slaughterer.beginLetter>
   <Slaughterer.beginLetterLabel />
   <!-- EN: {0} is no longer slaughtering random animals. -->
-  <Slaughterer.recoveryMessage>{0} đã thôi giết mổ vật nuôi bừa bãi. Con nào còn sống thì thở phào được rồi.</Slaughterer.recoveryMessage>
+  <Slaughterer.recoveryMessage>{0} đã thôi giết mổ vật nuôi bừa bãi.</Slaughterer.recoveryMessage>
   
   <!-- EN: tantrum -->
   <Tantrum.label>nổi cơn đập phá</Tantrum.label>
   <!-- EN: Mental state: Tantrum -->
   <Tantrum.baseInspectLine>Rối loạn tinh thần: Nổi cơn đập phá</Tantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] will smash up random furniture, items and structures. -->
-  <Tantrum.beginLetter>{0} lên cơn đập phá rồi.\n\n[PAWN_pronoun] sắp đi đập lung tung. Bàn ghế, đồ đạc, công trình, tiện tay cái nào thì nát cái đó.</Tantrum.beginLetter>
+  <Tantrum.beginLetter>{0} đang nổi cơn đập phá.\n\n[PAWN_pronoun] sẽ đập phá đồ nội thất, vật phẩm và công trình bừa bãi.</Tantrum.beginLetter>
   <Tantrum.beginLetterLabel />
   <!-- EN: {0} is no longer having a tantrum. -->
-  <Tantrum.recoveryMessage>{0} đã hết cơn đập phá. Thứ gì chưa nát thì được tha.</Tantrum.recoveryMessage>
+  <Tantrum.recoveryMessage>{0} đã hết cơn đập phá.</Tantrum.recoveryMessage>
   
   <!-- EN: insulting spree -->
   <TargetedInsultingSpree.label>chửi bới liên tục</TargetedInsultingSpree.label>
   <!-- EN: Mental state: Insulting spree against {0} -->
   <TargetedInsultingSpree.baseInspectLine>Rối loạn tinh thần: Chửi bới {0} liên tục</TargetedInsultingSpree.baseInspectLine>
   <!-- EN: {0} has fixated [PAWN_possessive] rage on {1}.\n\n[PAWN_pronoun] will follow {1} around, hurling insults. -->
-  <TargetedInsultingSpree.beginLetter>{0} đã chọn {1} làm chỗ trút cơn giận [PAWN_possessive].\n\n[PAWN_pronoun] sẽ bám theo {1} như đỉa, chửi cho rát cả tai.</TargetedInsultingSpree.beginLetter>
+  <TargetedInsultingSpree.beginLetter>{0} dồn cơn giận [PAWN_possessive] vào {1}.\n\n[PAWN_pronoun] sẽ đi theo {1} và liên tục buông lời xúc phạm.</TargetedInsultingSpree.beginLetter>
   <TargetedInsultingSpree.beginLetterLabel />
   <TargetedInsultingSpree.recoveryMessage />
   
@@ -157,53 +157,53 @@
   <!-- EN: Mental state: Tantrum -->
   <TargetedTantrum.baseInspectLine>Rối loạn tinh thần: Nổi cơn đập phá</TargetedTantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] is going to destroy {1}. -->
-  <TargetedTantrum.beginLetter>{0} lên cơn đập phá rồi.\n\n[PAWN_pronoun] đã nhắm {1}. Kiểu này là đập cho nát bét mới thôi.</TargetedTantrum.beginLetter>
+  <TargetedTantrum.beginLetter>{0} đang nổi cơn đập phá.\n\n[PAWN_pronoun] sẽ phá hủy {1}.</TargetedTantrum.beginLetter>
   <TargetedTantrum.beginLetterLabel />
   <!-- EN: {0} is no longer having a tantrum. -->
-  <TargetedTantrum.recoveryMessage>{0} đã hạ hỏa, thôi đập phá rồi. Cái gì còn nguyên thì may.</TargetedTantrum.recoveryMessage>
+  <TargetedTantrum.recoveryMessage>{0} đã hết cơn đập phá.</TargetedTantrum.recoveryMessage>
   
   <!-- EN: sitting alone -->
   <Wander_OwnRoom.label>trốn trong phòng</Wander_OwnRoom.label>
   <!-- EN: Mental state: Hiding in room -->
   <Wander_OwnRoom.baseInspectLine>Rối loạn tinh thần: Trốn trong phòng</Wander_OwnRoom.baseInspectLine>
   <!-- EN: {0} is hiding in [PAWN_possessive] room. -->
-  <Wander_OwnRoom.beginLetter>{0} trốn tịt trong phòng [PAWN_possessive]. Cả thế giới cứ việc đứng ngoài.</Wander_OwnRoom.beginLetter>
+  <Wander_OwnRoom.beginLetter>{0} đang trốn trong phòng [PAWN_possessive].</Wander_OwnRoom.beginLetter>
   <!-- EN: hide in room -->
   <Wander_OwnRoom.beginLetterLabel>trốn trong phòng</Wander_OwnRoom.beginLetterLabel>
   <!-- EN: {0} is no longer hiding in [PAWN_possessive] room. -->
-  <Wander_OwnRoom.recoveryMessage>{0} thôi trốn tịt trong phòng [PAWN_possessive] rồi. Cuối cùng cũng chịu ló mặt.</Wander_OwnRoom.recoveryMessage>
+  <Wander_OwnRoom.recoveryMessage>{0} đã thôi trốn trong phòng [PAWN_possessive].</Wander_OwnRoom.recoveryMessage>
   
   <!-- EN: wandering in psychosis -->
   <Wander_Psychotic.label>lang thang trong cơn loạn thần</Wander_Psychotic.label>
   <!-- EN: Mental state: Psychotic wandering -->
   <Wander_Psychotic.baseInspectLine>Rối loạn tinh thần: Lang thang trong cơn loạn thần</Wander_Psychotic.baseInspectLine>
   <!-- EN: {0} is wandering around in a psychotic state. -->
-  <Wander_Psychotic.beginLetter>{0} lên cơn loạn thần, đang đi lông bông như người mất hồn.</Wander_Psychotic.beginLetter>
+  <Wander_Psychotic.beginLetter>{0} đang lang thang trong cơn loạn thần.</Wander_Psychotic.beginLetter>
   <!-- EN: daze -->
   <Wander_Psychotic.beginLetterLabel>thẫn thờ</Wander_Psychotic.beginLetterLabel>
   <!-- EN: {0} is no longer wandering in a psychotic state. -->
-  <Wander_Psychotic.recoveryMessage>{0} đã tỉnh táo lại, thôi đi lông bông như người mất hồn.</Wander_Psychotic.recoveryMessage>
+  <Wander_Psychotic.recoveryMessage>{0} đã thôi lang thang trong cơn loạn thần.</Wander_Psychotic.recoveryMessage>
   
   <!-- EN: wandering in psychosis -->
   <Wander_Psychotic_Short.label>lang thang trong cơn loạn thần</Wander_Psychotic_Short.label>
   <!-- EN: Mental state: Psychotic wandering -->
   <Wander_Psychotic_Short.baseInspectLine>Rối loạn tinh thần: Lang thang trong cơn loạn thần</Wander_Psychotic_Short.baseInspectLine>
   <!-- EN: {0} is wandering around in a psychotic state. -->
-  <Wander_Psychotic_Short.beginLetter>{0} lên cơn loạn thần, đang đi lông bông như người mất hồn.</Wander_Psychotic_Short.beginLetter>
+  <Wander_Psychotic_Short.beginLetter>{0} đang lang thang trong cơn loạn thần.</Wander_Psychotic_Short.beginLetter>
   <!-- EN: daze -->
   <Wander_Psychotic_Short.beginLetterLabel>thẫn thờ</Wander_Psychotic_Short.beginLetterLabel>
   <!-- EN: {0} is no longer wandering in a psychotic state. -->
-  <Wander_Psychotic_Short.recoveryMessage>{0} đã tỉnh táo lại, thôi đi lông bông như người mất hồn.</Wander_Psychotic_Short.recoveryMessage>
+  <Wander_Psychotic_Short.recoveryMessage>{0} đã thôi lang thang trong cơn loạn thần.</Wander_Psychotic_Short.recoveryMessage>
   
   <!-- EN: sad wandering -->
   <Wander_Sad.label>lang thang buồn bã</Wander_Sad.label>
   <!-- EN: Mental state: Sad wandering -->
   <Wander_Sad.baseInspectLine>Rối loạn tinh thần: Lang thang buồn bã</Wander_Sad.baseInspectLine>
   <!-- EN: {0} has broken down and is wandering around in sadness. -->
-  <Wander_Sad.beginLetter>{0} suy sụp rồi. Chán đời đến mức chỉ còn biết lê chân đi hết chỗ này tới chỗ khác.</Wander_Sad.beginLetter>
+  <Wander_Sad.beginLetter>{0} đã suy sụp tinh thần và đang lang thang buồn bã.</Wander_Sad.beginLetter>
   <!-- EN: sad wander -->
   <Wander_Sad.beginLetterLabel>lang thang buồn bã</Wander_Sad.beginLetterLabel>
   <!-- EN: {0} is no longer wandering in sadness. -->
-  <Wander_Sad.recoveryMessage>{0} đã thôi lê chân đi khắp nơi với cái mặt đưa đám.</Wander_Sad.recoveryMessage>
+  <Wander_Sad.recoveryMessage>{0} đã thôi lang thang buồn bã.</Wander_Sad.recoveryMessage>
   
 </LanguageData>

@@ -16,31 +16,31 @@
   <!-- EN: Maddened: Manhunter -->
   <Manhunter.baseInspectLine>Nổi điên: Săn người</Manhunter.baseInspectLine>
   <!-- EN: {0} has become a manhunter! -->
-  <Manhunter.beginLetter>{0} nổi điên săn người rồi! Giờ ai đi qua cũng có thể thành món chính.</Manhunter.beginLetter>
+  <Manhunter.beginLetter>{0} đã nổi điên săn người!</Manhunter.beginLetter>
   <Manhunter.beginLetterLabel />
   <!-- EN: {0}'s manhunting bloodlust has come to an end. -->
-  <Manhunter.recoveryMessage>{0} đã hết cơn cuồng săn người. Giờ đi ngang qua đỡ lo thành bữa tối.</Manhunter.recoveryMessage>
+  <Manhunter.recoveryMessage>{0} đã hết cơn cuồng săn người.</Manhunter.recoveryMessage>
   
   <!-- EN: manhunter -->
   <ManhunterPermanent.label>thú săn người</ManhunterPermanent.label>
   <!-- EN: Maddened: Manhunter -->
   <ManhunterPermanent.baseInspectLine>Nổi điên: Săn người</ManhunterPermanent.baseInspectLine>
   <!-- EN: {0} has become a manhunter! -->
-  <ManhunterPermanent.beginLetter>{0} nổi điên săn người rồi! Giờ ai đi qua cũng có thể thành món chính.</ManhunterPermanent.beginLetter>
+  <ManhunterPermanent.beginLetter>{0} đã nổi điên săn người!</ManhunterPermanent.beginLetter>
   <ManhunterPermanent.beginLetterLabel />
   <!-- EN: {0}'s manhunting bloodlust has come to an end. -->
-  <ManhunterPermanent.recoveryMessage>{0} đã hết cơn cuồng săn người. Giờ đi ngang qua đỡ lo thành bữa tối.</ManhunterPermanent.recoveryMessage>
+  <ManhunterPermanent.recoveryMessage>{0} đã hết cơn cuồng săn người.</ManhunterPermanent.recoveryMessage>
   
   <!-- EN: panic fleeing -->
   <PanicFlee.label>hoảng loạn bỏ chạy</PanicFlee.label>
   <!-- EN: Mental state: Fleeing in panic -->
   <PanicFlee.baseInspectLine>Rối loạn tinh thần: Hoảng loạn bỏ chạy</PanicFlee.baseInspectLine>
   <!-- EN: {0} is fleeing in panic. -->
-  <PanicFlee.beginLetter>{0} sợ muốn són đái, co giò chạy mất dép.</PanicFlee.beginLetter>
+  <PanicFlee.beginLetter>{0} đang hoảng loạn bỏ chạy.</PanicFlee.beginLetter>
   <!-- EN: flee -->
   <PanicFlee.beginLetterLabel>hoảng loạn bỏ chạy</PanicFlee.beginLetterLabel>
   <!-- EN: {0} is no longer fleeing in panic. -->
-  <PanicFlee.recoveryMessage>{0} đã hoàn hồn, thôi co giò chạy nữa rồi.</PanicFlee.recoveryMessage>
+  <PanicFlee.recoveryMessage>{0} đã thôi hoảng loạn bỏ chạy.</PanicFlee.recoveryMessage>
   
   <!-- EN: roaming -->
   <Roaming.label>đi lạc</Roaming.label>
@@ -57,10 +57,10 @@
   <!-- EN: Mental state: Confused and wandering -->
   <WanderConfused.baseInspectLine>Rối loạn tinh thần: Lang thang hoang mang</WanderConfused.baseInspectLine>
   <!-- EN: {0} has broken down and is wandering around confused. -->
-  <WanderConfused.beginLetter>{0} suy sụp rồi, đang đi lông bông, ngơ ngác chẳng biết trời trăng gì.</WanderConfused.beginLetter>
+  <WanderConfused.beginLetter>{0} đã suy sụp tinh thần và đang lang thang trong trạng thái hoang mang.</WanderConfused.beginLetter>
   <!-- EN: confusion -->
   <WanderConfused.beginLetterLabel>hoang mang</WanderConfused.beginLetterLabel>
   <!-- EN: {0} is no longer confused. -->
-  <WanderConfused.recoveryMessage>{0} đã hết ngơ ngác, tỉnh ra rồi.</WanderConfused.recoveryMessage>
+  <WanderConfused.recoveryMessage>{0} đã hết hoang mang.</WanderConfused.recoveryMessage>
   
 </LanguageData>

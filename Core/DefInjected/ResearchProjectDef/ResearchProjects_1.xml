@@ -145,9 +145,9 @@
   </DrugProduction.generalRules.rulesStrings>
   
   <!-- EN: go-juice production -->
-  <GoJuiceProduction.label>sản xuất nước ép</GoJuiceProduction.label>
+  <GoJuiceProduction.label>sản xuất go-juice</GoJuiceProduction.label>
   <!-- EN: Produce go-juice, a synthetic combat-performance-enhancing drug which improves shooting, melee, and movement ability, and dulls pain. -->
-  <GoJuiceProduction.description>Sản xuất nước ép, một loại thuốc tăng cường hiệu suất chiến đấu tổng hợp giúp cải thiện khả năng bắn súng, cận chiến và khả năng di chuyển và giảm đau.</GoJuiceProduction.description>
+  <GoJuiceProduction.description>Sản xuất go-juice, chất kích thích tổng hợp giúp bắn súng, cận chiến và di chuyển hiệu quả hơn, đồng thời làm dịu cơn đau.</GoJuiceProduction.description>
   <!-- EN:
     <li>subject->go-juice production</li>
     <li>subject_story->was expelled for taking go-juice during team sports matches</li>
@@ -280,9 +280,9 @@
   </PlateArmor.generalRules.rulesStrings>
   
   <!-- EN: psychite refining -->
-  <PsychiteRefining.label>tinh chế lá cần sa</PsychiteRefining.label>
+  <PsychiteRefining.label>tinh chế psychite</PsychiteRefining.label>
   <!-- EN: Refine psychoid leaves into flake and yayo, different forms of the euphoric psychite drug. -->
-  <PsychiteRefining.description>Tinh chế lá cần sa thành cô-ca-in và bạch phiến, các dạng khác nhau của thuốc an thần gây hưng phấn.</PsychiteRefining.description>
+  <PsychiteRefining.description>Tinh chế lá psychoid thành flake và yayo, hai chế phẩm psychite gây hưng phấn.</PsychiteRefining.description>
   <!-- EN:
     <li>subject->psychite production</li>
     <li>subject_story->used [ANYPAWN_possessive] university job as cover for [ANYPAWN_possessive] drug-dealing</li>
@@ -299,9 +299,9 @@
   </PsychiteRefining.generalRules.rulesStrings>
   
   <!-- EN: psychoid brewing -->
-  <PsychoidBrewing.label>ủ lá cần sa</PsychoidBrewing.label>
+  <PsychoidBrewing.label>pha trà psychite</PsychoidBrewing.label>
   <!-- EN: Prepare psychoid leaves into a mildly euphoria-inducing and addictive tea at the campfire or cooking stove. -->
-  <PsychoidBrewing.description>Chuyển lá cần sa thành một loại trà an thần gây hưng phấn và gây nghiện nhẹ ở lửa trại hoặc bếp nấu.</PsychoidBrewing.description>
+  <PsychoidBrewing.description>Dùng lá psychoid để pha trà psychite tại lửa trại hoặc bếp nấu. Trà gây hưng phấn nhẹ và có thể gây nghiện.</PsychoidBrewing.description>
   <!-- EN:
     <li>subject->psychoid</li>
     <li>subject_story->joined a short-lived psychoid commune on a cult world</li>
@@ -396,9 +396,9 @@
   </TreeSowing.generalRules.rulesStrings>
   
   <!-- EN: wake-up production -->
-  <WakeUpProduction.label>sản xuất nước tăng lực</WakeUpProduction.label>
+  <WakeUpProduction.label>sản xuất wake-up</WakeUpProduction.label>
   <!-- EN: Synthesize wake-up, a work performance-enhancing drug which replaces the need for sleep. -->
-  <WakeUpProduction.description>Nước tăng lực, một loại thuốc tăng cường hiệu suất làm việc thay thế cho nhu cầu ngủ.</WakeUpProduction.description>
+  <WakeUpProduction.description>Tổng hợp wake-up, chất kích thích giúp làm việc hiệu quả hơn bằng cách thay thế nhu cầu ngủ.</WakeUpProduction.description>
   <!-- EN:
     <li>subject->wake-up production</li>
     <li>subject_story->tried to overcome caffeine addiction by taking wake-up</li>

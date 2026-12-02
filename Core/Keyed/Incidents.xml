@@ -45,7 +45,7 @@
   <!-- EN: Wanderer joins: {PAWN_nameDef} -->
   <LetterLabelWandererJoins>Lữ khách gia nhập: {PAWN_nameDef}</LetterLabelWandererJoins>
   <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
-  <LetterWandererJoins>Một {PAWN_title} tên {PAWN_nameDef} vừa mò tới và xin gia nhập thuộc địa.\n\n[PAWN_pronoun] sẵn sàng chung tay góp sức và sẽ không tự ý bỏ đi, vì bảo rằng mình chẳng còn chốn nào khác để nương thân. Bạn có thể từ chối {PAWN_objective} và đuổi {PAWN_objective} đi. Các cư dân của bạn sẽ thấy cắn rứt khi xua đuổi một người đang gặp bước đường cùng.</LetterWandererJoins>
+  <LetterWandererJoins>Một {PAWN_title} tên {PAWN_nameDef} vừa đến và xin gia nhập thuộc địa.\n\n[PAWN_pronoun] sẵn sàng góp sức và sẽ không tự rời đi vì không còn nơi nào khác để đến. Bạn có thể từ chối {PAWN_objective} và yêu cầu {PAWN_objective} rời đi. Các cư dân sẽ thấy áy náy khi phải xua đuổi một người đang cần giúp đỡ.</LetterWandererJoins>
 
   <!-- EN: Cargo pods -->
   <LetterLabelCargoPodCrash>Khoang hàng rơi</LetterLabelCargoPodCrash>
@@ -209,9 +209,9 @@
 
   <!-- Caravan demand -->
   <!-- EN: Caravan demand by {0} -->
-  <CaravanDemandTitle>Chặn đường xin đểu ({0})</CaravanDemandTitle>
+  <CaravanDemandTitle>{0} chặn đường đòi nộp hàng</CaravanDemandTitle>
   <!-- EN: {0} has been ambushed by a group of {2} {4} from {1}. They will attack unless you give them:\n\n{3} -->
-  <CaravanDemand>{0} đã bị phục kích bởi một đám {2} {4} đến từ {1}. Chúng sẽ lao vào tấn công trừ khi bạn nộp cho chúng:\n\n{3}</CaravanDemand>
+  <CaravanDemand>{0} bị một nhóm gồm {2} {4} từ {1} phục kích. Nhóm này sẽ tấn công nếu bạn không giao nộp những thứ sau:\n\n{3}</CaravanDemand>
   <!-- EN: Give and pass -->
   <CaravanDemand_Give>Nộp đồ và đi tiếp</CaravanDemand_Give>
   <!-- EN: Refuse and fight -->
