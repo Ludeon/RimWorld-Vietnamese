@@ -4,7 +4,7 @@
   <!-- EN: animal gather speed -->
   <AnimalGatherSpeed.label>tốc độ thu hoạch từ động vật</AnimalGatherSpeed.label>
   <!-- EN: The speed at which this person milks, shears, and otherwise gathers resources from animals. -->
-  <AnimalGatherSpeed.description>Tốc độ người này vắt sữa, xén lông và thu thập các loại tài nguyên khác từ động vật.</AnimalGatherSpeed.description>
+  <AnimalGatherSpeed.description>Tốc độ nhân vật này vắt sữa, xén lông và thu thập các loại tài nguyên khác từ động vật.</AnimalGatherSpeed.description>
   
   <!-- EN: animal gather yield -->
   <AnimalGatherYield.label>năng suất thu hoạch từ động vật</AnimalGatherYield.label>
@@ -14,42 +14,42 @@
   <!-- EN: cleaning speed multiplier -->
   <CleaningSpeed.label>tốc độ dọn dẹp</CleaningSpeed.label>
   <!-- EN: A multiplier on how fast this cleans up filth from the ground. -->
-  <CleaningSpeed.description>Tốc độ người này dọn dẹp rác bẩn trên mặt đất.</CleaningSpeed.description>
+  <CleaningSpeed.description>Tốc độ nhân vật này dọn dẹp rác bẩn trên mặt đất.</CleaningSpeed.description>
   
   <!-- EN: construction speed -->
   <ConstructionSpeed.label>tốc độ xây dựng</ConstructionSpeed.label>
   <!-- EN: The speed at which this person constructs and repairs buildings. -->
-  <ConstructionSpeed.description>Tốc độ mà người này xây dựng và sửa chữa các công trình.</ConstructionSpeed.description>
+  <ConstructionSpeed.description>Tốc độ mà nhân vật này xây dựng và sửa chữa các công trình.</ConstructionSpeed.description>
   
   <!-- EN: construct success chance -->
   <ConstructSuccessChance.label>tỷ lệ xây dựng thành công</ConstructSuccessChance.label>
   <!-- EN: The chance that this person will succeed in constructing something.\nFailing means wasting time and resources. -->
-  <ConstructSuccessChance.description>Khả năng người này xây dựng thành công một thứ gì đó.\nThất bại đồng nghĩa với việc lãng phí thời gian và tài nguyên.</ConstructSuccessChance.description>
+  <ConstructSuccessChance.description>Khả năng nhân vật này xây dựng thành công một thứ gì đó.\nThất bại đồng nghĩa với việc lãng phí thời gian và tài nguyên.</ConstructSuccessChance.description>
   
   <!-- EN: deep drilling speed -->
   <DeepDrillingSpeed.label>tốc độ khoan sâu</DeepDrillingSpeed.label>
   <!-- EN: A speed at which this person uses a deep drill to extract underground resources. -->
-  <DeepDrillingSpeed.description>Tốc độ người này dùng máy khoan sâu để khai thác tài nguyên dưới lòng đất.</DeepDrillingSpeed.description>
+  <DeepDrillingSpeed.description>Tốc độ nhân vật này dùng máy khoan sâu để khai thác tài nguyên dưới lòng đất.</DeepDrillingSpeed.description>
   
   <!-- EN: drug crop harvest yield -->
   <DrugHarvestYield.label>năng suất thu hoạch cây thuốc</DrugHarvestYield.label>
   <!-- EN: The yield this person gets when harvesting drug crops.\n\nLow yields give a chance that this person will accidentally waste the harvest. High yields increase the yield from each plant. -->
-  <DrugHarvestYield.description>Sản lượng người này nhận được khi thu hoạch cây dùng để chế biến chất kích thích.\n\nNăng suất thấp làm tăng khả năng người này vô tình làm hỏng vụ thu hoạch. Năng suất cao làm tăng lượng thu được từ mỗi cây.</DrugHarvestYield.description>
+  <DrugHarvestYield.description>Sản lượng nhân vật này nhận được khi thu hoạch cây dùng để chế biến chất kích thích.\n\nNăng suất thấp làm tăng khả năng nhân vật này vô tình làm hỏng vụ thu hoạch. Năng suất cao làm tăng lượng thu được từ mỗi cây.</DrugHarvestYield.description>
   
   <!-- EN: repair success chance -->
   <FixBrokenDownBuildingSuccessChance.label>tỷ lệ sửa chữa thành công</FixBrokenDownBuildingSuccessChance.label>
   <!-- EN: The chance that this person will successfully repair a broken down building using a component.\n\nFailing means wasting time and resources.\nNote that this only applies to repairing breakdowns, which is different from repairing damage. -->
-  <FixBrokenDownBuildingSuccessChance.description>Khả năng người này sửa thành công một công trình bị hỏng bằng linh kiện.\n\nThất bại đồng nghĩa với việc lãng phí thời gian và tài nguyên.\nLưu ý rằng chỉ số này chỉ áp dụng cho việc sửa sự cố hỏng hóc, không phải sửa hư hại thông thường.</FixBrokenDownBuildingSuccessChance.description>
+  <FixBrokenDownBuildingSuccessChance.description>Khả năng nhân vật này sửa thành công một công trình bị hỏng bằng linh kiện.\n\nThất bại đồng nghĩa với việc lãng phí thời gian và tài nguyên.\nLưu ý rằng chỉ số này chỉ áp dụng cho việc sửa sự cố hỏng hóc, không phải sửa hư hại thông thường.</FixBrokenDownBuildingSuccessChance.description>
   
   <!-- EN: hacking speed -->
   <HackingSpeed.label>tốc độ hack</HackingSpeed.label>
   <!-- EN: How fast this person can hack into computer terminals. -->
-  <HackingSpeed.description>Tốc độ người này hack vào các thiết bị máy tính.</HackingSpeed.description>
+  <HackingSpeed.description>Tốc độ nhân vật này hack vào các thiết bị máy tính.</HackingSpeed.description>
   
   <!-- EN: hacking stealth -->
   <HackingStealth.label>độ kín đáo khi hack</HackingStealth.label>
   <!-- EN: How much hacking progress can be made on average before this person is temporarily locked out of a computer system. Only certain systems are capable of detecting hacking. -->
-  <HackingStealth.description>Lượng tiến trình hack trung bình có thể đạt được trước khi người này tạm thời bị khóa khỏi hệ thống máy tính. Chỉ một số hệ thống có khả năng phát hiện hack.</HackingStealth.description>
+  <HackingStealth.description>Lượng tiến trình hack trung bình có thể đạt được trước khi nhân vật này tạm thời bị khóa khỏi hệ thống máy tính. Chỉ một số hệ thống có khả năng phát hiện hack.</HackingStealth.description>
   
   <!-- EN: hunting stealth -->
   <HuntingStealth.label>độ kín đáo khi săn bắn</HuntingStealth.label>
@@ -59,7 +59,7 @@
   <!-- EN: mining speed -->
   <MiningSpeed.label>tốc độ đào mỏ</MiningSpeed.label>
   <!-- EN: A speed at which this person mines away walls. -->
-  <MiningSpeed.description>Tốc độ người này đào phá tường đá và khai thác bằng máy khoan sâu.</MiningSpeed.description>
+  <MiningSpeed.description>Tốc độ nhân vật này đào phá tường đá và khai thác bằng máy khoan sâu.</MiningSpeed.description>
   
   <!-- EN: mining yield -->
   <MiningYield.label>năng suất đào mỏ</MiningYield.label>
@@ -69,32 +69,32 @@
   <!-- EN: plant harvest yield -->
   <PlantHarvestYield.label>năng suất thu hoạch cây</PlantHarvestYield.label>
   <!-- EN: The yield this person gets when harvesting plants.\n\nLow yields give a chance that this person will accidentally waste the harvest. -->
-  <PlantHarvestYield.description>Sản lượng người này thu được khi thu hoạch cây trồng.\n\nNăng suất thấp làm tăng khả năng người này vô tình làm hỏng vụ thu hoạch.</PlantHarvestYield.description>
+  <PlantHarvestYield.description>Sản lượng nhân vật này thu được khi thu hoạch cây trồng.\n\nNăng suất thấp làm tăng khả năng nhân vật này vô tình làm hỏng vụ thu hoạch.</PlantHarvestYield.description>
   
   <!-- EN: plant work speed -->
   <PlantWorkSpeed.label>tốc độ gieo trồng cây</PlantWorkSpeed.label>
   <!-- EN: The speed at which this person sows and harvests plants. -->
-  <PlantWorkSpeed.description>Tốc độ mà người này gieo và thu hoạch cây.</PlantWorkSpeed.description>
+  <PlantWorkSpeed.description>Tốc độ mà nhân vật này gieo và thu hoạch cây.</PlantWorkSpeed.description>
   
   <!-- EN: reading speed -->
   <ReadingSpeed.label>tốc độ đọc</ReadingSpeed.label>
   <!-- EN: A multiplier on how fast this person can read. -->
-  <ReadingSpeed.description>Hệ số áp dụng lên tốc độ đọc của người này.</ReadingSpeed.description>
+  <ReadingSpeed.description>Hệ số áp dụng lên tốc độ đọc của nhân vật này.</ReadingSpeed.description>
   
   <!-- EN: research speed -->
   <ResearchSpeed.label>tốc độ nghiên cứu</ResearchSpeed.label>
   <!-- EN: How fast this person performs research and how quickly they can find things using scanning equipment. -->
-  <ResearchSpeed.description>Tốc độ người này tiến hành nghiên cứu và tìm kiếm bằng thiết bị quét.</ResearchSpeed.description>
+  <ResearchSpeed.description>Tốc độ nhân vật này tiến hành nghiên cứu và tìm kiếm bằng thiết bị quét.</ResearchSpeed.description>
   
   <!-- EN: smoothing speed -->
   <SmoothingSpeed.label>tốc độ mài đá</SmoothingSpeed.label>
   <!-- EN: A multiplier on the speed at which this person smooths rough stone floors and walls. -->
-  <SmoothingSpeed.description>Hệ số áp dụng lên tốc độ người này làm nhẵn sàn và tường đá thô.</SmoothingSpeed.description>
+  <SmoothingSpeed.description>Hệ số áp dụng lên tốc độ nhân vật này làm nhẵn sàn và tường đá thô.</SmoothingSpeed.description>
   
   <!-- EN: global work speed -->
   <WorkSpeedGlobal.label>tốc độ mọi công việc</WorkSpeedGlobal.label>
   <!-- EN: A multiplier on a character's speed at doing any kind of work. -->
-  <WorkSpeedGlobal.description>Hệ số áp dụng lên tốc độ người này thực hiện mọi loại công việc.</WorkSpeedGlobal.description>
+  <WorkSpeedGlobal.description>Hệ số áp dụng lên tốc độ nhân vật này thực hiện mọi loại công việc.</WorkSpeedGlobal.description>
   <!-- EN: Offset from mechanitor -->
   <WorkSpeedGlobal.parts.2.label>mức cộng thêm từ mechanitor</WorkSpeedGlobal.parts.2.label>
   

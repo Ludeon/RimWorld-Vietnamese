@@ -135,7 +135,7 @@
   <!-- EN: Not fresh -->
   <StatsReport_NotFresh>Không còn tươi</StatsReport_NotFresh>
   <!-- EN: Wild man -->
-  <StatsReport_WildMan>Người hoang dã</StatsReport_WildMan>
+  <StatsReport_WildMan>Dân hoang dã</StatsReport_WildMan>
   <!-- EN: Attack -->
   <StatsReport_NonToolAttack>Đòn tấn công</StatsReport_NonToolAttack>
   <!-- EN: Ideoligion -->
@@ -156,7 +156,7 @@
   <!-- EN: Contains a human corpse -->
   <StatsReport_GraveFullAbstract>Chứa xác người</StatsReport_GraveFullAbstract>
   <!-- EN: Meditator is related to the corpse inside -->
-  <StatsReport_GraveCorpseRelatedAbstract>Người thiền có quan hệ thân thuộc với người được chôn trong mộ</StatsReport_GraveCorpseRelatedAbstract>
+  <StatsReport_GraveCorpseRelatedAbstract>Có quan hệ thân thuộc với thi hài trong mộ</StatsReport_GraveCorpseRelatedAbstract>
   <!-- EN: From quality -->
   <StatsReport_FromQuality>Từ chất lượng</StatsReport_FromQuality>
   <!-- EN: Nearby artificial structures -->
@@ -281,7 +281,7 @@
   <!-- EN: The chance that a shot will directly hit its target if not intercepted, dodged or stopped. -->
   <Stat_Thing_Weapon_DirectHitChance_Desc>Tỉ lệ phát bắn trúng thẳng mục tiêu nếu mục tiêu không né và phát bắn không bị chặn hoặc cản lại.</Stat_Thing_Weapon_DirectHitChance_Desc>
   <!-- EN: This body part's effect on the mood of the owner. -->
-  <Stat_Thing_MoodChange_Desc>Ảnh hưởng của bộ phận cơ thể này lên tâm trạng của người mang.</Stat_Thing_MoodChange_Desc>
+  <Stat_Thing_MoodChange_Desc>Ảnh hưởng của bộ phận cơ thể này lên tâm trạng khi mang.</Stat_Thing_MoodChange_Desc>
   <!-- EN: The main skill used while performing this recipe.\n\nIt determines the quality of the result, and is learned while performing this recipe. -->
   <Stat_Recipe_Skill_Desc>Kỹ năng chính dùng để thực hiện công thức này.\n\nKỹ năng này quyết định chất lượng thành phẩm. Người thực hiện cũng nhận kinh nghiệm cho kỹ năng này.</Stat_Recipe_Skill_Desc>
   <!-- EN: The ingredients required to perform this recipe. -->
@@ -425,7 +425,7 @@
   <!-- EN: How much this drug's high will decay each day. -->
   <Stat_Thing_Drug_HighFallPerDay_Desc>Độ phê do chất này gây ra giảm bao nhiêu mỗi ngày.</Stat_Thing_Drug_HighFallPerDay_Desc>
   <!-- EN: How long this drug's high will last per dose.\n\nThis is calculated from the high gained per dose and the high fall rate. -->
-  <Stat_Thing_Drug_HighDurationPerDose_Desc>Một liều khiến người dùng phê trong bao lâu.\n\nThời gian này được tính từ mức phê tăng mỗi liều và tốc độ giảm độ phê.</Stat_Thing_Drug_HighDurationPerDose_Desc>
+  <Stat_Thing_Drug_HighDurationPerDose_Desc>Mỗi liều gây phê trong bao lâu.\n\nThời gian này được tính từ mức phê tăng mỗi liều và tốc độ giảm độ phê.</Stat_Thing_Drug_HighDurationPerDose_Desc>
   <!-- EN: How much a user's tolerance to the chemical will increase for each dose of this drug.\n\nThis can be different for different forms of the same chemical. -->
   <Stat_Thing_Drug_ToleranceGainPerDose_Desc>Mức dung nạp hoạt chất tăng thêm sau mỗi liều.\n\nCác loại chất kích thích chứa cùng một hoạt chất có thể làm mức dung nạp tăng khác nhau.</Stat_Thing_Drug_ToleranceGainPerDose_Desc>
   <!-- EN: How much a user's tolerance to the chemical will fall per day. -->
@@ -433,13 +433,13 @@
   <!-- EN: The minimum tolerance required to become newly addicted to this drug.\n\nIf a user is below this tolerance level, they can't become newly addicted from taking a dose. -->
   <Stat_Thing_Drug_MinToleranceForAddiction_Desc>Mức dung nạp tối thiểu để chất này có thể gây nghiện.\n\nDưới ngưỡng này, dùng một liều sẽ không gây nghiện.</Stat_Thing_Drug_MinToleranceForAddiction_Desc>
   <!-- EN: An adult will only become addicted if they take the drug more often than this.\n\nThis is calculated from the drug's minimum tolerance to addict, the tolerance gain per dose, and the rate of tolerance decay. Some drugs don't have a safe interval. Such drugs can addict on any dose, even the first one.\n\nNote that the safe dose interval depends on a person's body size. -->
-  <Stat_Thing_Drug_SafeDoseInterval_Desc>Người lớn chỉ có thể mắc nghiện nếu dùng các liều sát nhau hơn khoảng nghỉ này.\n\nKhoảng nghỉ an toàn được tính từ ngưỡng dung nạp gây nghiện, mức dung nạp tăng mỗi liều và tốc độ giảm mức dung nạp. Một số chất không có khoảng nghỉ an toàn và có thể gây nghiện ngay từ liều đầu.\n\nKhoảng nghỉ an toàn còn phụ thuộc vào kích thước cơ thể của người dùng.</Stat_Thing_Drug_SafeDoseInterval_Desc>
+  <Stat_Thing_Drug_SafeDoseInterval_Desc>Người lớn chỉ có thể mắc nghiện nếu dùng các liều sát nhau hơn khoảng nghỉ này.\n\nKhoảng nghỉ an toàn được tính từ ngưỡng dung nạp gây nghiện, mức dung nạp tăng mỗi liều và tốc độ giảm mức dung nạp. Một số chất không có khoảng nghỉ an toàn và có thể gây nghiện ngay từ liều đầu.\n\nKhoảng nghỉ an toàn còn phụ thuộc vào kích thước cơ thể.</Stat_Thing_Drug_SafeDoseInterval_Desc>
   <!-- EN: The chance of a random overdose when taking this drug. Random overdoses can happen on any dose, whether it's a new user's first try or an experienced addict's hundredth hit. -->
-  <Stat_Thing_Drug_RandomODChance_Desc>Tỉ lệ quá liều ngẫu nhiên khi dùng chất này. Liều nào cũng có thể gây quá liều, dù người dùng mới thử lần đầu hay đã nghiện và dùng đến lần thứ 100.</Stat_Thing_Drug_RandomODChance_Desc>
+  <Stat_Thing_Drug_RandomODChance_Desc>Tỉ lệ quá liều ngẫu nhiên khi dùng chất này. Liều nào cũng có thể gây quá liều, dù mới thử lần đầu hay đã nghiện và dùng đến lần thứ 100.</Stat_Thing_Drug_RandomODChance_Desc>
   <!-- EN: The chance of addiction per dose of this drug.\n\nIf the drug has a minimum tolerance to addict, the tolerance must be above that level for this to apply. If there is no minimum tolerance, any dose can cause an addiction. -->
   <Stat_Thing_Drug_Addictiveness_Desc>Tỉ lệ mắc nghiện sau mỗi liều.\n\nNếu chất này có ngưỡng dung nạp gây nghiện, tỉ lệ chỉ áp dụng khi mức dung nạp vượt ngưỡng. Nếu không có ngưỡng, bất kỳ liều nào cũng có thể gây nghiện.</Stat_Thing_Drug_Addictiveness_Desc>
   <!-- EN: New addictions caused by this drug begin at this severity level.\n\nTaking more of the drug will increase addiction severity, while time will reduce it. -->
-  <Stat_Thing_Drug_AddictionSeverityInitial_Desc>Mức độ nghiện khi người dùng vừa mắc nghiện chất này.\n\nDùng thêm sẽ làm nghiện nặng hơn. Mức độ nghiện giảm dần theo thời gian.</Stat_Thing_Drug_AddictionSeverityInitial_Desc>
+  <Stat_Thing_Drug_AddictionSeverityInitial_Desc>Mức độ nghiện ngay khi mới nghiện chất này.\n\nDùng thêm sẽ làm nghiện nặng hơn. Mức độ nghiện giảm dần theo thời gian.</Stat_Thing_Drug_AddictionSeverityInitial_Desc>
   <!-- EN: How long it takes to recover from an initial addiction to this drug.\n\nThis is be calculated from the new addiction severity divided by the rate of addiction recovery. An addiction which has been fed will take longer. -->
   <Stat_Thing_Drug_AddictionRecoveryTime_Desc>Thời gian cần để cai khi vừa mắc nghiện chất này.\n\nChỉ số này được tính bằng mức độ nghiện ban đầu chia cho tốc độ cai. Nếu tiếp tục dùng để thỏa cơn nghiện, thời gian cai sẽ lâu hơn.</Stat_Thing_Drug_AddictionRecoveryTime_Desc>
   <!-- EN: How much severity is added to an existing addiction for each dose of this drug.\n\nAddiction severity cannot go above 100%. -->

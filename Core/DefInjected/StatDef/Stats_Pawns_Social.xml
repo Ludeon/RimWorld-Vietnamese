@@ -4,7 +4,7 @@
   <!-- EN: Arrest success chance -->
   <ArrestSuccessChance.label>tỷ lệ bắt giữ thành công</ArrestSuccessChance.label>
   <!-- EN: How effective this person is in arresting people. This affects chance that this person will be able to arrest someone without resistance. -->
-  <ArrestSuccessChance.description>Mức hiệu quả của người này khi bắt giữ người khác. Chỉ số này ảnh hưởng đến khả năng họ bắt giữ mục tiêu mà không gặp kháng cự.</ArrestSuccessChance.description>
+  <ArrestSuccessChance.description>Mức hiệu quả của nhân vật này khi bắt giữ người khác. Chỉ số này ảnh hưởng đến khả năng họ bắt giữ mục tiêu mà không gặp kháng cự.</ArrestSuccessChance.description>
   
   <!-- EN: bond chance factor -->
   <BondAnimalChanceFactor.label>hệ số gắn bó với thú</BondAnimalChanceFactor.label>
@@ -14,36 +14,36 @@
   <!-- EN: drug sell price improvement -->
   <DrugSellPriceImprovement.label>cải thiện giá bán chất kích thích</DrugSellPriceImprovement.label>
   <!-- EN: When this person sells non-medical drugs, prices are improved by this percentage. -->
-  <DrugSellPriceImprovement.description>Khi người này bán các chất kích thích không dùng trong y tế, giá bán được cải thiện theo tỷ lệ này.</DrugSellPriceImprovement.description>
+  <DrugSellPriceImprovement.description>Khi nhân vật này bán các chất kích thích không dùng trong y tế, giá bán được cải thiện theo tỷ lệ này.</DrugSellPriceImprovement.description>
   
   <!-- EN: negotiation ability -->
   <NegotiationAbility.label>khả năng đàm phán</NegotiationAbility.label>
   <!-- EN: How effective this person is as a negotiator.\n\nThis affects the speed of prisoner recruitment, impact on faction relations when giving gifts, and the outcome of peace talks. -->
-  <NegotiationAbility.description>Mức hiệu quả của người này trong vai trò đàm phán.\n\nChỉ số này ảnh hưởng đến tốc độ chiêu mộ tù nhân, tác động đến quan hệ phe phái khi tặng quà, và kết quả đàm phán hòa bình.</NegotiationAbility.description>
+  <NegotiationAbility.description>Mức hiệu quả của nhân vật này trong vai trò đàm phán.\n\nChỉ số này ảnh hưởng đến tốc độ chiêu mộ tù nhân, tác động đến quan hệ phe phái khi tặng quà, và kết quả đàm phán hòa bình.</NegotiationAbility.description>
   
   <!-- EN: beauty -->
   <PawnBeauty.label>sức hút ngoại hình</PawnBeauty.label>
   <!-- EN: How physically attractive this person is. This affects social interactions. -->
-  <PawnBeauty.description>Mức độ hấp dẫn về ngoại hình của người này. Chỉ số này ảnh hưởng đến các tương tác xã hội.</PawnBeauty.description>
+  <PawnBeauty.description>Mức độ hấp dẫn về ngoại hình của nhân vật này. Chỉ số này ảnh hưởng đến các tương tác xã hội.</PawnBeauty.description>
   
   <!-- EN: social impact -->
   <SocialImpact.label>ảnh hưởng xã hội</SocialImpact.label>
   <!-- EN: A multiplier on how much other people are affected by this person's social interactions. -->
-  <SocialImpact.description>Hệ số tác động lên mức độ người khác bị ảnh hưởng bởi các tương tác xã hội của người này.</SocialImpact.description>
+  <SocialImpact.description>Hệ số tác động lên mức độ người khác bị ảnh hưởng bởi các tương tác xã hội của nhân vật này.</SocialImpact.description>
   
   <!-- EN: tame animal chance -->
   <TameAnimalChance.label>tỷ lệ thuần hóa thú</TameAnimalChance.label>
   <!-- EN: The base chance this person will successfully tame an animal on any given attempt.\n\nThe actual chance is also affected by the animal's wildness.\nFailed tame attempt can induce animal attacks, especially for more vicious animals. -->
-  <TameAnimalChance.description>Tỷ lệ cơ bản để người này thuần hóa thành công một con vật trong mỗi lần thử.\n\nTỷ lệ thực tế còn bị ảnh hưởng bởi độ hoang dã của con vật.\nThất bại khi thuần hóa có thể khiến nó tấn công, đặc biệt là những loài hung dữ hơn.</TameAnimalChance.description>
+  <TameAnimalChance.description>Tỷ lệ cơ bản để nhân vật này thuần hóa thành công một con vật trong mỗi lần thử.\n\nTỷ lệ thực tế còn bị ảnh hưởng bởi độ hoang dã của con vật.\nThất bại khi thuần hóa có thể khiến nó tấn công, đặc biệt là những loài hung dữ hơn.</TameAnimalChance.description>
   
   <!-- EN: trade price improvement -->
   <TradePriceImprovement.label>cải thiện giá giao dịch</TradePriceImprovement.label>
   <!-- EN: When this person acts as a trade negotiator, buy and sell prices are improved by this percentage. -->
-  <TradePriceImprovement.description>Khi người này làm người đàm phán thương mại, giá mua và bán được cải thiện theo tỷ lệ này.</TradePriceImprovement.description>
+  <TradePriceImprovement.description>Khi nhân vật này đứng ra giao dịch, giá mua và giá bán có lợi hơn theo tỷ lệ này.</TradePriceImprovement.description>
   
   <!-- EN: train animal chance -->
   <TrainAnimalChance.label>tỷ lệ luyện thú</TrainAnimalChance.label>
   <!-- EN: The base chance this person will make progress training an animal on a given attempt.\n\nThe actual chance for a given attempt will also depend on the animal's wildness, whether it is bonded with the trainer, and so on. -->
-  <TrainAnimalChance.description>Tỷ lệ cơ bản để người này đạt tiến bộ khi luyện thú trong mỗi lần thử.\n\nTỷ lệ thực tế còn phụ thuộc vào độ hoang dã của con vật, việc nó có gắn bó với người huấn luyện hay không, v.v.</TrainAnimalChance.description>
+  <TrainAnimalChance.description>Tỷ lệ cơ bản để nhân vật này đạt tiến bộ khi luyện thú trong mỗi lần thử.\n\nTỷ lệ thực tế còn phụ thuộc vào độ hoang dã của con vật, việc nó có gắn bó với người huấn luyện hay không, v.v.</TrainAnimalChance.description>
   
 </LanguageData>

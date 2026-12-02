@@ -631,7 +631,7 @@
   <!-- EN: For this item, this price is {0}. -->
   <PriceTypeDesc>Vật này có giá là {0}.</PriceTypeDesc>
   <!-- EN: How many of this item the colony has ready to trade.\n\nYou can only sell items to orbital traders if they are near an orbital trade beacon. -->
-  <ColonyCount>Số vật phẩm loại này mà thuộc địa có thể đem bán.\n\nMuốn bán hàng cho tàu buôn vũ trụ, bạn phải đặt hàng gần đèn hiệu giao thương quỹ đạo.</ColonyCount>
+  <ColonyCount>Số vật phẩm loại này mà thuộc địa có thể đem bán.\n\nMuốn bán hàng cho tàu buôn quỹ đạo, bạn phải đặt hàng gần đèn hiệu giao thương quỹ đạo.</ColonyCount>
   <!-- EN: How many of this item the trader has to trade. -->
   <TraderCount>Số vật phẩm loại này mà thương nhân có sẵn để bán.</TraderCount>
   <!-- EN: Accept -->
@@ -655,15 +655,15 @@
   <!-- EN: Trader is not willing to buy this. -->
   <TraderWillNotTrade>Thương nhân không mua mặt hàng này.</TraderWillNotTrade>
   <!-- EN: Negotiator -->
-  <Negotiator>Người đàm phán</Negotiator>
+  <Negotiator>Đàm phán gia</Negotiator>
   <!-- EN: Negotiator: {0} (+{1}) -->
-  <NegotiatorTradeDialogInfo>Người đàm phán: {0} (+{1})</NegotiatorTradeDialogInfo>
+  <NegotiatorTradeDialogInfo>Đàm phán gia: {0} (+{1})</NegotiatorTradeDialogInfo>
   <!-- EN: Your negotiator {1_labelShort} cannot talk properly because of poor health. -->
-  <NegotiatorTalkingImpaired>Người đàm phán {1_labelShort} của bạn gặp khó khăn khi nói do vấn đề sức khỏe.</NegotiatorTalkingImpaired>
+  <NegotiatorTalkingImpaired>Đàm phán gia {1_labelShort} của bạn gặp khó khăn khi nói do vấn đề sức khỏe.</NegotiatorTalkingImpaired>
   <!-- EN: Your negotiator {1_labelShort} cannot hear properly because of poor health. -->
-  <NegotiatorHearingImpaired>Người đàm phán {1_labelShort} của bạn gặp khó khăn khi nghe do vấn đề sức khỏe.</NegotiatorHearingImpaired>
+  <NegotiatorHearingImpaired>Đàm phán gia {1_labelShort} của bạn gặp khó khăn khi nghe do vấn đề sức khỏe.</NegotiatorHearingImpaired>
   <!-- EN: This will affect trade prices.\n\nConsider using a healthier negotiator. -->
-  <NegotiatorCapacityImpaired>Điều này sẽ ảnh hưởng đến giá giao dịch.\n\nBạn có thể chọn một người đàm phán khỏe hơn.</NegotiatorCapacityImpaired>
+  <NegotiatorCapacityImpaired>Điều này sẽ ảnh hưởng đến giá giao dịch.\n\nBạn có thể cử ai khỏe hơn đi đàm phán.</NegotiatorCapacityImpaired>
   <!-- EN: Trader has insufficient silver to fully cover this transaction.  Proceed anyways? -->
   <ConfirmTraderShortFunds>Thương nhân không đủ bạc để trả hết. Bạn vẫn muốn chốt giao dịch chứ?</ConfirmTraderShortFunds>
   <!-- EN: Sort by -->
@@ -681,7 +681,7 @@
   <!-- EN: global post-process curve -->
   <PostCurve>đường cong điều chỉnh giá chung</PostCurve>
   <!-- EN: Your negotiator bonus -->
-  <YourNegotiatorBonus>Thưởng nhờ người đàm phán</YourNegotiatorBonus>
+  <YourNegotiatorBonus>Thưởng nhờ đàm phán gia</YourNegotiatorBonus>
   <!-- EN: Trading with faction base bonus -->
   <TradeWithFactionBaseBonus>Thưởng khi giao dịch tại khu định cư của phe khác</TradeWithFactionBaseBonus>
   <!-- EN: Joins as slave -->
@@ -705,7 +705,7 @@
   <!-- EN: {FACTION_name} is not willing to send a caravan because {NEGOTIATOR_nameDef} lacks the required title of {TITLE}. -->
   <TradeCaravanRequestDeniedDueTitle>{FACTION_name} không chịu cử đoàn lữ hành vì {NEGOTIATOR_nameDef} chưa có tước hiệu {TITLE}.</TradeCaravanRequestDeniedDueTitle>
   <!-- EN: {FACTION_name} is not willing to send an orbital trader because {NEGOTIATOR_nameDef} lacks the required title of {TITLE}. -->
-  <OrbitalTradeRequestDeniedDueTitle>{FACTION_name} không chịu cử tàu buôn vũ trụ vì {NEGOTIATOR_nameDef} chưa có tước hiệu {TITLE}.</OrbitalTradeRequestDeniedDueTitle>
+  <OrbitalTradeRequestDeniedDueTitle>{FACTION_name} không chịu cử tàu buôn quỹ đạo vì {NEGOTIATOR_nameDef} chưa có tước hiệu {TITLE}.</OrbitalTradeRequestDeniedDueTitle>
 
   <!-- Sellable items -->
   <!-- EN: Things this trader will buy -->

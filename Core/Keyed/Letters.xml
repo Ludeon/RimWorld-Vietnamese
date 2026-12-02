@@ -181,7 +181,7 @@
   <!-- EN: There are people who have relationships with your {0} or prisoners in the arriving group: -->
   <LetterRelatedPawnsNeutralGroup>Trong nhóm đang tới có người có quan hệ với {0} hoặc với tù nhân bên bạn:</LetterRelatedPawnsNeutralGroup>
   <!-- EN: The orbital trader is selling people who have relationships with your {0} or prisoners: -->
-  <LetterRelatedPawnsTradeShip>Tàu buôn vũ trụ đang rao bán những người có quan hệ với {0} hoặc với tù nhân bên bạn:</LetterRelatedPawnsTradeShip>
+  <LetterRelatedPawnsTradeShip>Tàu buôn quỹ đạo đang rao bán những người có quan hệ với {0} hoặc với tù nhân bên bạn:</LetterRelatedPawnsTradeShip>
   <!-- EN: The settlement is selling people who have relationships with your {0} or prisoners: -->
   <LetterRelatedPawnsTradingWithSettlement>Khu định cư này đang rao bán những người có quan hệ với {0} hoặc với tù nhân bên bạn:</LetterRelatedPawnsTradingWithSettlement>
   <!-- EN: The caravan is selling people who have relationships with your {0} or prisoners: -->
@@ -348,7 +348,7 @@
   <!-- EN: The talks were a great triumph! Delegates connected quickly on a personal level and came to truly see each others' perspective on the most difficult issues of the day.\n\nRelations with {0} have improved by {1}.\n\nAs your caravan departed, {0} offered you a gift:\n\n{2} -->
   <LetterPeaceTalks_Triumph>Cuộc đối thoại hòa bình thành công ngoài mong đợi! Các đại biểu nhanh chóng tìm được tiếng nói chung và thực sự hiểu được góc nhìn của nhau về những vấn đề khó nhất trong buổi họp.\n\nThiện chí với {0} đã tăng thêm {1}.\n\nKhi đoàn lữ hành của bạn lên đường, {0} tặng bạn một món quà:\n\n{2}</LetterPeaceTalks_Triumph>
   <!-- EN: {PAWN_labelShort}, your negotiator, has gained {1} social experience. -->
-  <PeaceTalksSocialXPGain>{PAWN_labelShort}, người đàm phán của bạn, đã nhận được {1} điểm kinh nghiệm cho kỹ năng Giao tiếp.</PeaceTalksSocialXPGain>
+  <PeaceTalksSocialXPGain>{PAWN_labelShort}, đàm phán gia của bạn, đã nhận được {1} điểm kinh nghiệm cho kỹ năng Giao tiếp.</PeaceTalksSocialXPGain>
 
   <!-- Run wild mental break -->
   <!-- EN: {0} is fed up with civilization.\n\n{PAWN_pronoun} realized that wild creatures are always free. So, {PAWN_pronoun} has decided to leave your faction and live with the animals.\n\nYou can attempt to tame or arrest {PAWN_objective} to get {PAWN_objective} back. -->
@@ -416,7 +416,7 @@
 
   <!-- Rescue quest -->
   <!-- EN: Rescuee joins -->
-  <LetterLabelRescueQuestFinished>Người được giải cứu gia nhập</LetterLabelRescueQuestFinished>
+  <LetterLabelRescueQuestFinished>Đã giải cứu và gia nhập</LetterLabelRescueQuestFinished>
   <!-- EN: You have rescued {PAWN_nameDef} and {PAWN_pronoun} has joined your group. -->
   <LetterRescueQuestFinished>Bạn đã giải cứu {PAWN_nameDef} và {PAWN_pronoun} đã gia nhập nhóm của bạn.</LetterRescueQuestFinished>
   <!-- EN: \n\nYou can now take {PAWN_objective} with you. To do so, open the World screen, select this site and choose the "Reform caravan" command. -->

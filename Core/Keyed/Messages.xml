@@ -54,7 +54,7 @@
   <MessageShipHasLeftCommsRange>{0} đã rời khỏi tầm liên lạc.</MessageShipHasLeftCommsRange>
 
   <!-- EN: You need a powered orbital trade beacon to trade with a ship. -->
-  <MessageNeedBeaconToTradeWithShip>Bạn cần đèn hiệu giao thương quỹ đạo có điện để giao dịch với tàu buôn vũ trụ.</MessageNeedBeaconToTradeWithShip>
+  <MessageNeedBeaconToTradeWithShip>Bạn cần đèn hiệu giao thương quỹ đạo có điện để giao dịch với tàu buôn quỹ đạo.</MessageNeedBeaconToTradeWithShip>
   <!-- EN: Caller must have the title of {0_label} or higher. -->
   <MessageNeedRoyalTitleToCallWithShip>Người gọi phải có tước hiệu {0_label} trở lên.</MessageNeedRoyalTitleToCallWithShip>
 
@@ -717,7 +717,7 @@
   <!-- EN: Role of {0} is locked. -->
   <RoleIsLocked>Vai trò của {0} đã bị khóa.</RoleIsLocked>
   <!-- EN: You need at least one participant. -->
-  <MessageRitualNeedsAtLeastOnePerson>Bạn cần ít nhất một người tham gia.</MessageRitualNeedsAtLeastOnePerson>
+  <MessageRitualNeedsAtLeastOnePerson>Cần có ít nhất một người tham gia.</MessageRitualNeedsAtLeastOnePerson>
   <!-- EN: You need at least one spectator. -->
   <MessageRitualNeedsAtLeastOneSpectator>Bạn cần ít nhất một người dự khán.</MessageRitualNeedsAtLeastOneSpectator>
   <!-- EN: {0_labelShort} is downed. -->
@@ -789,7 +789,7 @@
   <!-- EN: {0_labelShort} cannot take any other role than spectator. -->
   <MessageRitualCannotAssignAnyRoleFromSpectating>{0_labelShort} chỉ có thể tham gia với vai trò người dự khán.</MessageRitualCannotAssignAnyRoleFromSpectating>
   <!-- EN: {0} cannot be an imprisoned wild man/woman. -->
-  <MessageRitualRoleMustNotBeImprisonedWildMan>{0} không được là người hoang dã đang bị giam.</MessageRitualRoleMustNotBeImprisonedWildMan>
+  <MessageRitualRoleMustNotBeImprisonedWildMan>{0} không được là dân hoang dã đang bị giam.</MessageRitualRoleMustNotBeImprisonedWildMan>
   <!-- EN: {0} must be free. -->
   <MessageRitualRoleMustNotBeImprisoned>{0} phải là người tự do.</MessageRitualRoleMustNotBeImprisoned>
   <!-- EN: {0} cannot be a child. -->

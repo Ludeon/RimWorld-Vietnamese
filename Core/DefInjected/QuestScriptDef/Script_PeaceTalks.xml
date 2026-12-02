@@ -12,10 +12,10 @@
     <li>leaderPawnInfo-></li>
   -->
   <OpportunitySite_PeaceTalks.questDescriptionRules.rulesStrings>
-    <li>questDescription->[faction_leader_nameFull], [faction_leaderTitle] của [faction_name], đã gửi cho chúng tôi một tin nhắn. [faction_leader_pronoun] muốn nói chuyện với chúng tôi ở một địa điểm gần đó.\n\nNó có thể là một cơ hội tuyệt vời để cải thiện mối quan hệ với phe của họ và nhận quà tặng, nhưng hãy cẩn thận - một nhà đàm phán kém có thể gây hại nhiều hơn lợi và thậm chí có thể khiến họ tức giận.[favorRewardDetails]</li>
-    <li>favorRewardDetails(faction_leader_royalInCurrentFaction==True,priority=1)->\n\nCác cuộc đàm phán hòa bình thành công có thể kiếm được cho người đàm phán của bạn một lượng nhỏ [faction_royalFavorLabel] với [faction_name].</li>
+    <li>questDescription->[faction_leader_nameFull], [faction_leaderTitle] của [faction_name], đã gửi cho chúng tôi một tin nhắn. [faction_leader_pronoun] muốn nói chuyện với chúng tôi ở một địa điểm gần đó.\n\nNó có thể là một cơ hội tuyệt vời để cải thiện mối quan hệ với phe của họ và nhận quà tặng, nhưng hãy cẩn thận - một đàm phán gia non tay có thể gây hại nhiều hơn lợi và thậm chí có thể khiến họ tức giận.[favorRewardDetails]</li>
+    <li>favorRewardDetails(faction_leader_royalInCurrentFaction==True,priority=1)->\n\nCác cuộc đàm phán hòa bình thành công có thể giúp đàm phán gia của bạn nhận được một ít [faction_royalFavorLabel] với [faction_name].</li>
     <li>favorRewardDetails-></li>
-    <li>leaderRoleEffect->Các phe phái khác sẽ tôn trọng bạn hơn nếu bạn cử người lãnh đạo của mình xử lý các cuộc đàm phán</li>
+    <li>leaderRoleEffect->Các phe phái khác sẽ tôn trọng bạn hơn nếu bạn cử lãnh đạo bên mình đi đàm phán</li>
     <li>leaderPawnInfo(playerFaction_hasLeader==True,priority=1)->[playerFaction_leaderTitle] [playerFaction_leader_nameFull] sẽ nhận được tiền thưởng nếu có kết quả thành công.</li>
     <li>leaderPawnInfo-></li>
   </OpportunitySite_PeaceTalks.questDescriptionRules.rulesStrings>

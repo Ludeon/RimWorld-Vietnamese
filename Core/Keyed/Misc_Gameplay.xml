@@ -614,9 +614,9 @@
   <!-- EN: Use -->
   <UseGizmo>Sử dụng</UseGizmo>
   <!-- EN: Order someone to use the {0}. -->
-  <UseGizmoTooltip>Ra lệnh cho một người sử dụng {0}.</UseGizmoTooltip>
+  <UseGizmoTooltip>Cử một nhân vật dùng {0}.</UseGizmoTooltip>
   <!-- EN: Choose who should use this -->
-  <UseGizmoMouse>Chọn người sử dụng</UseGizmoMouse>
+  <UseGizmoMouse>Chọn ai sẽ dùng</UseGizmoMouse>
   <!-- EN: Select target -->
   <TargetGizmoMouse>Chọn mục tiêu</TargetGizmoMouse>
   <!-- EN: Cannot use this -->
@@ -995,9 +995,9 @@
   <!-- EN: Administering {0}. -->
   <RecipeAdministerJobString>Đang cho dùng {0}.</RecipeAdministerJobString>
   <!-- EN: teetotaler will be unhappy -->
-  <TeetotalerUnhappy>người bài chất kích thích sẽ bất mãn</TeetotalerUnhappy>
+  <TeetotalerUnhappy>ai bài chất kích thích sẽ bất mãn</TeetotalerUnhappy>
   <!-- EN: body purist will be unhappy -->
-  <ProsthophobeUnhappy>người tôn thờ nguyên bản sẽ bất mãn</ProsthophobeUnhappy>
+  <ProsthophobeUnhappy>ai tôn thờ nguyên bản sẽ bất mãn</ProsthophobeUnhappy>
 
   <!-- Thoughts -->
   <!-- EN: Expires in: {0} -->
@@ -1637,7 +1637,7 @@
   <!-- EN: Nudist -->
   <OutfitNudist>Trần trụi</OutfitNudist>
   <!-- EN: Spacefarer -->
-  <OutfitSpacefarer>Du hành vũ trụ</OutfitSpacefarer>
+  <OutfitSpacefarer>Du hành không gian</OutfitSpacefarer>
 
   <!-- Hibernatable -->
   <!-- EN: Hibernating -->
@@ -1803,7 +1803,7 @@
   <!-- EN: {0} has been canceled. -->
   <RitualCalledOff>{0} đã bị hủy bỏ.</RitualCalledOff>
   <!-- EN: {0} was not completed because of lack of attendance. -->
-  <RitualNobodyAttended>{0} bất thành vì thiếu người tham dự.</RitualNobodyAttended>
+  <RitualNobodyAttended>{0} bất thành vì chẳng có ai tham dự.</RitualNobodyAttended>
   <!-- EN: {0} has been completed. -->
   <RitualFinished>{0} đã hoàn tất.</RitualFinished>
   <!-- EN: ends in {0} -->
@@ -1817,7 +1817,7 @@
   <!-- EN: Participating roles -->
   <RitualParticipatingRoles>Vai trò tham dự</RitualParticipatingRoles>
   <!-- EN: Organizers -->
-  <Organizers>Người chủ trì</Organizers>
+  <Organizers>Chủ trì</Organizers>
   <!-- EN: Quality factors -->
   <QualityFactors>Yếu tố ảnh hưởng chất lượng</QualityFactors>
   <!-- EN: This condition may be fulfilled, depending on how things play out.\n\nIf it is fulfilled, the quality bonus will apply. -->
@@ -1825,19 +1825,19 @@
   <!-- EN: This condition is not fulfilled.\n\nThe quality bonus will not apply. -->
   <QualityFactorTooltipNotFulfilled>Điều kiện này chưa được đáp ứng.\n\nĐiểm thưởng chất lượng sẽ không được áp dụng.</QualityFactorTooltipNotFulfilled>
   <!-- EN: Spectators -->
-  <Spectators>Người dự khán</Spectators>
+  <Spectators>Dự khán</Spectators>
   <!-- EN: Not participating -->
   <NotParticipating>Không tham dự</NotParticipating>
   <!-- EN: Drag and drop or left/right click to move people. -->
-  <DragPawnsToRolesInfo>Kéo thả hoặc nhấp chuột trái/phải để sắp xếp người tham dự.</DragPawnsToRolesInfo>
+  <DragPawnsToRolesInfo>Kéo thả hoặc nhấp chuột trái/phải để xếp vai cho người tham gia.</DragPawnsToRolesInfo>
   <!-- EN: Drag and drop or click to move people. -->
-  <DragPawnsToRolesInfoController>Kéo thả hoặc nhấn nút để sắp xếp người tham dự.</DragPawnsToRolesInfoController>
+  <DragPawnsToRolesInfoController>Kéo thả hoặc nhấn nút để xếp vai cho người tham gia.</DragPawnsToRolesInfoController>
   <!-- EN: A slave. The human property of others. -->
   <RitualBeginSlaveDesc>Một nô lệ. Tài sản sống thuộc quyền sở hữu của kẻ khác.</RitualBeginSlaveDesc>
   <!-- EN: {0_labelShort} is sleeping. If included in the event, {0_pronoun} will wake up to participate. -->
   <RitualBeginSleepingDesc>{0_labelShort} đang ngủ. Nếu được xếp vào nghi lễ, {0_pronoun} sẽ thức dậy để tham dự.</RitualBeginSleepingDesc>
   <!-- EN: Some of the selected participants are sleeping. They will wake up once you start the event. -->
-  <RitualBeginSleepingWarning>Một số người được chọn đang ngủ. Họ sẽ thức dậy ngay khi bạn bắt đầu nghi lễ.</RitualBeginSleepingWarning>
+  <RitualBeginSleepingWarning>Một số người tham gia đang ngủ. Họ sẽ thức dậy ngay khi bạn bắt đầu nghi lễ.</RitualBeginSleepingWarning>
   <!-- EN: This position is best done by a colonist holding the social role of {0}.\n\nIf someone without this role fills this position, you won't get the following bonus(es) -->
   <RitualRoleRequiresSocialRole>Vị trí này phù hợp nhất với cư dân đang giữ chức vụ {0}.\n\nNếu giao cho người không giữ chức vụ này, bạn sẽ mất các điểm thưởng sau:</RitualRoleRequiresSocialRole>
   <!-- EN: No substitute available for the role of {0}. -->
@@ -1861,7 +1861,7 @@
   <!-- EN: {0_labelShort} is incapable of {1}. -->
   <AbilityDisabledNoCapacity>{0_labelShort} mất khả năng {1}.</AbilityDisabledNoCapacity>
   <!-- EN: Everyone participating in the ritual gains {0} mood for {1} days. -->
-  <RitualOutcomeExtraDesc_Mood>Mọi người tham dự nghi lễ sẽ nhận {0} tâm trạng trong {1} ngày.</RitualOutcomeExtraDesc_Mood>
+  <RitualOutcomeExtraDesc_Mood>Ai dự nghi lễ cũng nhận {0} tâm trạng trong {1} ngày.</RitualOutcomeExtraDesc_Mood>
   <!-- EN: This ritual has no quality offsets, so the best outcome is always expected -->
   <RitualOutcomeNoQuality>Nghi lễ này không chịu ảnh hưởng bởi mức chất lượng, nên kết quả tốt nhất luôn được đảm bảo</RitualOutcomeNoQuality>
 

@@ -11,20 +11,24 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 - **Lớp 2 - Cảnh báo, Hội thoại, Mô tả sự kiện & Thông báo (Alerts / Dialogs / Descriptions):**
   - **Yêu cầu:** Bụi bặm, đời thường, mang chất sinh tồn khắc nghiệt pha chút hài hước đen (dark humor) đặc trưng của RimWorld. Cho phép dùng khẩu ngữ, từ lóng tự nhiên nhưng không lạm dụng gây phản cảm.
   - **Ví dụ:** _"tuôn một tràng chửi thề vào bộ đàm rồi dập máy cái rụp"_, _"đứng mọc rêu chờ bạn chỉ hướng đi"_, _"quỵt luôn tiền thưởng"_, _"Cư dân rảnh háng"_, _"Thu hoạch toang"_.
+  - **Tiểu sử:** Lấy giọng kể trong `Traits_Singular.xml` và `Traits_Spectrum.xml` làm mẫu. Kể lại bằng câu chữ người Việt dùng hằng ngày. Có thể đổi trật tự câu hoặc dùng cách ví von quen tai để làm nổi bật tính nết, cảnh ngộ và cái tréo ngoe trong bản gốc. Giữ đủ biến và các chi tiết làm nên câu chuyện. Ưu tiên động từ cụ thể, như _đi móc túi giữa hai suất diễn_ hoặc _mặc cả sao cho có lời_. Đọc lại với tên và đại từ giả để chỉnh nhịp câu. Đoạn kể việc mưu sinh, chuyện lính tráng hay chuyện trẻ con dùng lời hợp với cảnh của nhân vật.
 
 - **Quy tắc xưng hô:**
   - Gọi người chơi là **bạn**.
-  - Gọi cư dân hoặc đồng minh là **họ / người này**.
+  - Gọi cư dân hoặc đồng minh là **họ** hoặc dùng tên, vai trò của nhân vật khi câu cần chỉ rõ.
+  - Trong tên nghề và biệt danh, ưu tiên từ chỉ vai trò gọn như _hộ vệ_, _thợ_, _tay_, _dân_ hoặc _nhà_. Trong đoạn kể, lược chữ _người_ khi câu đã rõ ai đang làm gì. Dùng _người_ khi cần chỉ đúng đối tượng, như _người chơi_, _người tham gia_, _người thân_, _loài người_ hay một số lượng cụ thể.
   - Gọi kẻ địch hoặc phe thù địch là **chúng / bọn chúng / đám...** (áp dụng cả trong mô tả quan hệ ngoại giao của phe thù địch).
   - Gọi động vật là **nó / chúng** (không gọi là _họ_).
 
 - **Quy tắc giữ nguyên tên riêng & vật phẩm đặc thù:**
+  - Giữ nguyên tên riêng của nhân vật, địa danh và tên riêng trong tiểu sử. Có thể dịch tước hiệu đi cùng tên, như _Vua Sand_ trong `DromedaryKnight37`. Giữ _Sandy Boomrat_ và _Ceti V_ theo nguồn.
   - Giữ nguyên tên riêng của các bệnh, thuốc lắc, thực phẩm đặc trưng, sinh vật hư cấu (`scaria`, `yayo`, `flake`, `luciferium`, `psychoid`, `thrumbo`...) và các thuật ngữ công nghệ/khoa học viễn tưởng đã Việt hóa thông dụng (`hack`, `EMP`, `laser`, `plasma`...). Không giữ hậu tố số nhiều `-s` của tiếng Anh.
 
 ## 2. Quy tắc kỹ thuật XML & Ngữ pháp tiếng Việt
 
 1. **Bảo toàn thẻ và biến hệ thống:**
    - Tuyệt đối không dịch, không xóa hoặc đổi tên các biến trong ngoặc nhọn (`{0}`, `{PAWN_labelShort}`, `{FACTION_name}`, `{GERUND}`, `{LAYER}`...), biến ngoặc vuông (`[PAWN_pronoun]`), các thẻ định dạng (`(*SectionTitle)...(/SectionTitle)`, `(*Name)...(/Name)`) và ký tự xuống dòng (`\n`, `\n\n`). Tuyệt đối không tự ý thêm biến lạ không có trong câu gốc tiếng Anh.
+   - Với biểu thức chọn theo giới tính trong tiểu sử, giữ tên biến và dấu phân nhánh. Game chọn văn bản giữa hai nhánh, nên `{PAWN_gender ? Boy : Girl}` có thể viết thành `{PAWN_gender ? Cậu bé : Cô bé}`. Trong `[PAWN_objective]self`, phần `self` là chữ thường đi sau biến. Có thể diễn đạt thành _chính `[PAWN_objective]`_ hoặc _riêng `[PAWN_objective]`_ tùy câu.
 
 2. **Xử lý biến sở hữu (`{0_possessive}`, `{PAWN_possessive}`):**
    - Đặt biến sở hữu **ngay sau danh từ**, **KHÔNG** thêm chữ _"của"_ phía trước vì bộ ngữ pháp của game sẽ tự động chèn _"của \[Tên\]"_.
@@ -50,7 +54,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Colonist**         | cư dân                    | Thành viên thuộc địa của người chơi (không dịch _thực dân_) |
 | **Prisoner**         | tù nhân                   |                                                 |
 | **Slave**            | nô lệ                     |                                                 |
-| **Refugee**          | dân tị nạn                |                                                 |
+| **Refugee / War refugee** | dân tị nạn / dân tị nạn chiến tranh | Dùng _Dân tị nạn chiến tranh_ cho nhãn dài của tiểu sử và _Dân tị nạn_ cho nhãn ngắn cũng như vai trò trong giao diện |
 | **Wanderer / Traveler** | lữ khách               | Người qua đường / người xin gia nhập            |
 | **Visitor**          | khách ghé thăm            |                                                 |
 | **Warden**           | quản ngục                 | Công việc cai quản / chiêu mộ tù nhân           |
@@ -83,9 +87,47 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Enslave / Release a prisoner** | bắt làm nô lệ / phóng thích | Dùng cho lệnh hoặc thông báo liên quan đến tù nhân |
 | **Ideoligion / Conversion** | tín ngưỡng / cải đạo | Dùng cho tín ngưỡng của nhân vật hoặc thuộc địa và cơ chế đổi tín ngưỡng trong Ideology |
 | **Bond (human and animal) / Bonded animal** | gắn bó / vật nuôi gắn bó | Quan hệ giữa người và vật nuôi, dùng trong thông báo làm thân, giết mổ, thả về tự nhiên và thư báo tử |
-| **Peace talks / Negotiator** | đối thoại hòa bình / người đàm phán | Dùng tên địa điểm trên bản đồ thế giới. Có thể rút thành _đối thoại_ trong tiêu đề thư kết quả |
+| **Peace talks / Negotiator / Combat negotiator** | đối thoại hòa bình / đàm phán gia / đàm phán gia thời chiến | Dùng _Đối thoại hòa bình_ cho tên địa điểm và _Đàm phán gia_ cho vai trò trong giao dịch hoặc đối thoại. `CombatNegotiator31` dùng _Đàm phán gia_ làm nhãn ngắn |
 | **Social (skill) / Skill level** | giao tiếp / cấp độ kỹ năng | Dùng đúng tên kỹ năng khi thông báo nhận kinh nghiệm và tên chỉ số khi ghi cấp |
 | **Backstory / Childhood / Adulthood** | tiểu sử / thời thơ ấu / thời trưởng thành | Hai giai đoạn tiểu sử trên thẻ nhân vật |
+| **Chef / Star chef (backstory)** | đầu bếp / đầu bếp có tiếng | Dùng _bếp trưởng có tiếng_ trong tiểu sử `Chef52` theo nhãn _Bếp trưởng_ của nhân vật |
+| **Low-wage worker / Grunt / Farmhand** | làm thuê lương bèo / chân làm thuê / chân làm thuê ở nông trại | Dùng _Làm thuê lương bèo_ cho nhãn dài của `LowWageWorker7`. Nhãn ngắn là _Chân làm thuê_. Dùng _chân phụ hồ_ khi `grunt` chỉ người làm thuê ở công trường |
+| **Manual labor / Dumb labor / Grunt work** | việc tay chân / việc tay chân / việc lặt vặt | _Việc tay chân_ theo nhãn hạn chế công việc trong `WorkTags.xml`. Có thể dùng _việc nặng_ hoặc _việc lặt vặt_ trong tiểu sử tùy nhân vật phải làm gì |
+| **Tribal / Tribe member / Tribe child** | dân bộ tộc / dân bộ tộc / trẻ trong bộ tộc | Dùng _bộ tộc_ cho cộng đồng trong tiểu sử và nhãn phe. Dùng tên nghề khi nhân vật có nghề riêng |
+| **Lordling / Lady (childhood) / Squire** | cậu ấm / tiểu thư / tiểu đồng hoặc hiệp sĩ tập sự | _Cậu ấm_ và _tiểu thư_ cho con nhà quý tộc. `Squire` dùng _tiểu đồng_ khi đi theo hầu hiệp sĩ và _hiệp sĩ tập sự_ khi nói tới người đang học để trở thành hiệp sĩ |
+| **Cult / Cult child / Cult kid (backstory)** | giáo phái / trẻ dị giáo / trẻ dị giáo | Dùng _Trẻ dị giáo_ cho cả hai nhãn của `CultChild3`. Trong mô tả, gọi nhóm đó là _giáo phái_ |
+| **Shop kid / Shopkid (backstory)** | nhóc trông tiệm / nhóc bán hàng | Nhãn dài và ngắn của `ShopKid36`, đứa trẻ đứng tiệm thay mẹ và học được cách mặc cả |
+| **Frightened child / Scared (backstory)** | đứa trẻ nhát cáy / nhát cáy | Dùng cho nhãn dài và ngắn của `FrightenedChild43`. Tên tính cách _Wimp_ là _mỏng manh dễ vỡ_ |
+| **Street urchin / Street kid / Scavenger (backstory)** | trẻ bụi đời / trẻ đường phố / dân nhặt đồ | Dùng _trẻ lang thang_ khi vai trò ngắn gọn hơn. Có thể gọi _tay bới phế tích_ khi mô tả người kiếm sống bằng việc lục tìm trong phế tích |
+| **Space pirate / Space marine / Space navy** | hải tặc không gian / lính đổ bộ không gian / hạm đội không gian | Với `marine` chỉ quân chủng thông thường, dùng _lính thủy đánh bộ_. Nhãn ngắn của các tiểu sử Space Marine là _Lính đổ bộ_. Hải tặc hoạt động trên biển có thể gọi là _cướp biển_ |
+| **Combat engineer / AWOL soldier / Defector / Prisoner of war** | công binh / lính đào ngũ / kẻ đào tẩu / tù binh chiến tranh | Dùng _đào ngũ_ khi tự ý bỏ quân ngũ và _đào tẩu_ khi bỏ trốn khỏi phe hoặc chính quyền. Nhãn ngắn của `PrisonerOfWar2` là _Tù binh_ |
+| **Human trafficker / Trafficker (backstory)** | kẻ buôn người / tay buôn [mặt hàng] | Xem nhân vật buôn thứ gì trong mô tả. `SpaceTrafficker68` dùng _tay buôn vũ khí_ |
+| **Drug mule / Mule (backstory)** | chân chạy hàng cấm / chân chạy hàng | Dùng cho người bị sai mang hàng cấm cho một băng nhóm. Trong mô tả, gọi đúng tên thứ họ phải mang, như _chất F_ ở `DrugMule80` |
+| **Cave builder / Factory drone** | thợ khoét hang / công nhân dây chuyền | Nhãn nghề trong tiểu sử. _Thợ khoét hang_ làm cả hệ thống hang cho bộ tộc. _Công nhân dây chuyền_ làm trong xưởng ở thành phố công nghiệp |
+| **Game developer / Game tester / Tinkerer** | dân làm game / kiểm thử viên game / tay mê mày mò | Dùng _Kiểm thử game_ cho nhãn ngắn của `GameTester77`. Có thể gọi theo nghề cụ thể khi nhân vật mày mò sửa máy hay chế tạo đồ |
+| **Clone / Clone-farmed / Clone farmer / Cloner** | bản sao hoặc người nhân bản / nuôi ở trại nhân bản / bản sao đào thoát / bản sao | `CloneFarmer58` chính là một bản sao từng bị giao việc trong trại rồi trốn đi. Nhãn ngắn là _Bản sao_ |
+| **Plague doctor** | bác sĩ chống dịch | Dùng khi tiểu sử nói tới người chữa bệnh trong một đợt dịch chưa rõ tên |
+| **Xenohuman** | người biến đổi gen | Dùng khi tiểu sử nói tới một người hoặc một nhóm người mang biến đổi gen, như nhóm đột kích |
+| **Castaway** | kẻ sống sót sau vụ rơi tàu / kẻ sống sót sau thảm họa phi thuyền | `Castaway57` sống sót sau vụ rơi tàu. Tàu của `Castaway81` bị phá hủy và nhân vật phải sống một mình trên hành tinh hoang. Nhãn ngắn là _Kẻ sống sót_ |
+| **Deep space miner / Miner** | thợ khai khoáng không gian / thợ mỏ | Nhãn dài và ngắn cho nhân vật làm trên giàn khai khoáng tiểu hành tinh |
+| **Human computer / Computer (backstory)** | bậc thầy tính nhẩm / tay tính nhẩm | Dùng hai nhãn này cho `HumanComputer83`, người tính nhẩm giỏi được giao trông sổ thu chi. `Computer80` dùng _Nhóc giỏi thuật toán_ và _Nhóc tính toán_ |
+| **Space tactician / Tactician** | chiến thuật gia không gian / chiến thuật gia | Dùng cho vai trò cầm quân trong hạm đội không gian |
+| **Taxonomist** | chuyên gia phân loại sinh vật | Dùng cho người nhận diện và phân loại sinh vật. Nhãn ngắn trong tiểu sử là _Nhà sinh học_ |
+| **Aromatherapist / Therapist (backstory)** | thầy thuốc hương liệu / thầy thuốc | Dùng cho tiểu sử trị liệu bằng tinh chất thực vật và mùi hương |
+| **Coliseum fighter / Guardian** | đấu sĩ / hộ vệ | Dùng _hộ vệ_ cho vai trò che chở, bảo vệ ai đó. _Vệ binh_ dùng khi nhân vật thuộc một đội lính bảo vệ |
+| **Deep space surveyor / Surveyor** | chuyên gia khảo sát không gian / chuyên gia khảo sát | Dùng cho vai trò khảo sát hành tinh ở vùng xa ngoài không gian |
+| **Discharged soldier / Orbital reservist** | lính xuất ngũ / lính dự bị quỹ đạo | Nhãn ngắn của `OrbitalReservist22` là _Lính dự bị_. Nhân vật đóng tại một căn cứ trên quỹ đạo |
+| **Exotic chef / Fearful chef** | đầu bếp lập dị / đầu bếp sợ lửa | Trong `FearfulChef49`, vụ cháy khiến nhân vật thề tránh xa bếp. Cả hai dùng nhãn ngắn _Đầu bếp_ |
+| **Explorer-writer / Flaneur / Lone traveler** | nhà văn kiêm nhà thám hiểm / dân rong phố / lữ khách độc hành | _Dân rong phố_ gợi kiểu đi dạo, la cà qua phố xá và quán cà phê |
+| **Forest prowler / Fugitive** | tay rình rập trong rừng / kẻ bị truy lùng | Nhãn ngắn lần lượt dùng _Tay rình mồi_ và _Kẻ chạy trốn_. Dùng _bị truy nã_ khi nguồn nêu lệnh hoặc tình trạng truy nã |
+| **Graphic designer / Software developer / Streamer** | dân thiết kế đồ họa / lập trình viên phần mềm / streamer | Nhãn ngắn dùng _Dân thiết kế_, _Lập trình viên_ hoặc _Streamer_ |
+| **Hired assassin / Deathjack / Serial murderer** | sát thủ hợp đồng / Tử thần / sát nhân hàng loạt | _Tử thần_ là cấp bậc của hội sát thủ trên Ceti V trong `PoliticalAssassin46` |
+| **Language analyst / Linguist / Planetary diplomat** | nhà ngôn ngữ học / nhà ngôn ngữ học / nhà ngoại giao liên hành tinh | `LanguageAnalyst27` giải mã liên lạc của địch. `PlanetaryDiplomat7` làm ngoại giao giữa các hành tinh |
+| **Marble doctor** | bác sĩ thời loạn | Nhãn theo chuyện cứu chữa trên một hành tinh bị bom tàn phá trong `MarbleDoctor99` |
+| **Mindwipe / Brainwash** | xóa ký ức / tẩy não | Dùng _xóa ký ức_ khi thao tác nhắm vào trí nhớ. _Nhồi sọ_ gợi việc ép học một hệ tư tưởng |
+| **Pirate sympathizer / Raider king** | tay theo chân hải tặc / trùm ăn cướp | _Raider_ trong `RaiderKing38` chỉ đám cướp nói chung. Nhãn ngắn của tiểu sử đó là _Tay cướp_ |
+| **Rimworld exile / Humanitarian** | dân lưu đày ra rimworld / nhà hảo tâm | Nhãn ngắn của `RimworldExile32` là _Dân lưu đày_ |
+| **Spy / Espionage / Agent** | gián điệp / hoạt động gián điệp / đặc vụ | Dùng _gián điệp_ cho vai trà trộn, moi tin, và _đặc vụ_ cho nhân vật thi hành nhiệm vụ của tổ chức. Dùng _nội gián_ khi đã cài vào phe bên mình, như sự kiện lộ diện. `Agent` chỉ chất hay nguyên liệu dùng _chất_ hoặc _tác nhân_ theo ngữ cảnh |
 | **Marriage ceremony** | hôn lễ | Dùng trong thư, thông báo và trạng thái tham dự |
 
 ### B. Phương tiện, Lữ hành & Bản đồ thế giới
@@ -94,11 +136,13 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | ---------------------------- | --------------------- | ----------------------------------------------------------- |
 | **Transport pod / Drop pod** | khoang vận chuyển     | Thống nhất dùng chung cho cả bệ phóng và rơi tự do          |
 | **Cargo pod**                | khoang hàng           | Không dịch là _thùng hàng_                                  |
+| **Escape pod** | khoang thoát hiểm | Khoang dùng để thoát khỏi phi thuyền, theo phần mở đầu kịch bản Core |
 | **Shuttle**                  | tàu con thoi          |                                                             |
 | **Cryptosleep casket**       | kén ngủ đông          | Chỉ dùng chữ _kén_ cho loại này                             |
-| **Orbital trader / Trade ship** | tàu buôn vũ trụ    | Không dịch là _thương nhân quỹ đạo_                         |
+| **Orbital trader / Trade ship** | tàu buôn quỹ đạo / tàu buôn | Dùng _tàu buôn quỹ đạo_ trong giao dịch qua đèn hiệu và thông báo tàu bay qua. Dùng _tàu buôn_ khi câu kể chỉ một tàu buôn nói chung |
 | **Caravan / Trade caravan**  | đoàn lữ hành          | Dùng thống nhất cho cả đoàn của người chơi và đoàn buôn NPC |
 | **Caravan rideable age** | tuổi có thể chở người trong đoàn lữ hành | Tuổi con vật bắt đầu có thể cho người cưỡi khi đi theo đoàn |
+| **Space / Deep space / Orbital** | không gian hoặc ngoài không gian / vùng xa ngoài không gian / quỹ đạo | Ưu tiên _không gian_ trong tên nghề, căn cứ, phương tiện và hoạt động ngoài khí quyển. Dùng _quỹ đạo_ khi có chuyển động quanh hành tinh. Dùng _vũ trụ_ cho `universe` hoặc `cosmos` và trong thuật ngữ _hàng không vũ trụ_ |
 | **Planet layer / Planet layer tag** | lớp hành tinh / mã nhận diện lớp hành tinh | Dùng cho lớp quỹ đạo hoặc bề mặt. Trong trình sửa kịch bản, ô _Mã nhận diện_ phải có giá trị riêng cho từng lớp |
 | **World seed / Seed**        | mã kiến tạo           | Mã tạo thế giới, dùng cả khi tạo thế giới và trong thẻ Hành tinh |
 | **Biome**                    | quần xã sinh vật      |                                                             |
@@ -113,12 +157,17 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Caravan visibility** | độ gây chú ý | Tên chỉ số cho biết đoàn lữ hành dễ bị phát hiện đến mức nào |
 | **Forage for food** | kiếm thức ăn | Hoạt động tìm nguồn thức ăn trên đường hoặc khi nghỉ của đoàn lữ hành |
 | **Settle / Camp** | định cư / cắm trại | Lệnh lập thuộc địa mới hoặc dựng trại tạm trên bản đồ thế giới |
-| **Ship / Launch ship** | phi thuyền / phóng phi thuyền | Dùng cho phi thuyền rời hành tinh của Core |
+| **Ship / Spacecraft / Launch ship** | phi thuyền / phi thuyền / phóng phi thuyền | Dùng _phi thuyền_ cho tàu bay ngoài không gian. Trong đoạn kể đã rõ loại tàu, có thể rút thành _tàu_ |
 | **Forageability** | khả năng kiếm ăn | Chỉ số quần xã sinh vật trên bản đồ thế giới, dùng cùng cách gọi trong chú giải đoàn lữ hành |
 | **Tile (world map)** | ô | Đơn vị trên bản đồ thế giới, dùng trong chọn địa điểm và lập lộ trình |
 | **Globe coverage** | độ bao phủ hành tinh | Phần trăm bề mặt được tạo khi tạo thế giới |
 | **Caravan items tab / Inventory** | Vật phẩm / Hành trang | `TabCaravanItems` là nhãn thẻ. `CaravanItems` là tiêu đề danh sách bên trong thẻ, theo `WITabs.xml` |
 | **Road / River** | đường sá / sông ngòi | Tên nhãn trên bản đồ thế giới và màn hình chọn địa điểm |
+| **Rimworld / Coreworld** | rimworld / coreworld | Giữ nguyên tên loại hành tinh. Dùng _các rimworld_ hoặc _các coreworld_ ở số nhiều. Tên trò chơi viết _RimWorld_ |
+| **Glitterworld** | glitterworld | Giữ nguyên tên loại hành tinh có nền văn minh công nghệ rất cao. Dùng _glitterworld_ ở giữa câu và _các glitterworld_ khi cần chỉ số nhiều |
+| **Urbworld / Urbworlder / Urbkid** | urbworld / dân urbworld / nhóc urbworld | Giữ nguyên tên loại hành tinh có các đô thị công nghiệp dày đặc. Viết _urbworld_ thường giữa câu và dùng _các urbworld_ khi cần chỉ số nhiều |
+| **Midworld / Trashworld** | midworld / hành tinh rác | Giữ _midworld_ cho nhóm có mức phát triển kỹ thuật trung bình. _Hành tinh rác_ gắn với chất thải |
+| **Steamworld / Iceworld / Deadworld** | hành tinh hơi nước / hành tinh băng / hành tinh chết | Dùng khi tiểu sử nhấn vào công nghệ hơi nước, môi trường băng giá hoặc một hành tinh được gọi là đã chết |
 
 ### C. Công trình, Chăn nuôi & Vật phẩm
 
@@ -130,9 +179,12 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Hopper**                   | phễu nạp                       |                                           |
 | **Battery**                  | ắc quy                         | Thiết bị trữ điện căn cứ (không dịch _pin_) |
 | **Turret / Turret rearm cost** | trụ súng / chi phí bảo trì trụ súng | Dùng _trụ súng_ cho nhóm công trình. Khi nêu ví dụ cụ thể, dùng nhãn dựng công trình như _ụ súng nhỏ_, _ụ súng tự động_ và _ụ súng nhắm_. Chi phí bảo trì bao gồm tiếp đạn hoặc thay nòng |
+| **Ikwa / Rapier** | lao / kiếm rapier | Dùng _lao_ theo nhãn `MeleeWeapon_Ikwa.label` ở Core. Dùng _đấu kiếm rapier_ khi tiểu sử nhắc đến môn kiếm nhân vật từng học |
 | **Throneroom**               | phòng ngai vàng                |                                           |
 | **Hive**                     | tổ                             | Tổ bọ (không kéo dài thành _tổ côn trùng_) |
 | **Animal pen**               | chuồng / chuồng gia súc        |                                           |
+| **Muffalo / Boomrat** | muffalo / thú nổ | Tên loài theo nhãn Core, dùng cả trong tiểu sử và khi nhắc tới sản phẩm từ con vật |
+| **Warg** | sói ma | Theo nhãn loài trong Core. Dùng viết thường giữa câu |
 | **Pen marker**               | cọc đánh dấu chuồng            |                                           |
 | **Hitching spot**            | cọc buộc gia súc / cọc gia súc |                                           |
 | **Zone** | vùng | Dùng cho vùng kho chứa, vùng bãi thải, vùng trồng trọt và các vùng quy hoạch trên bản đồ |
@@ -153,6 +205,9 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Withdrawal (drug) / Addiction need** | triệu chứng cai hoặc trạng thái cai nghiện / mức thỏa cơn nghiện | Dùng _mức thỏa cơn nghiện_ cho phần nhu cầu hoạt chất được đáp ứng. Khi thiếu hoạt chất, nhân vật có thể xuất hiện triệu chứng cai |
 | **Tainted (apparel)**        | ô uế                           | Quần áo lột từ xác chết                   |
 | **Tattered apparel**         | trang phục rách rưới           |                                           |
+| **Apparel layer** | lớp trang phục | Tên chỉ số cho biết những món nào có thể mặc cùng nhau trên một bộ phận cơ thể |
+| **Skin / Middle / Outer (apparel layers)** | lớp sát da / lớp giữa / lớp ngoài | Ba lớp mặc chồng lên nhau trên thân và các chi |
+| **Utility / Eyes / Headgear (apparel layers)** | phụ kiện / che mắt / đồ đội đầu | Các lớp riêng theo định nghĩa `Belt`, `EyeCover` và `Overhead`. Phụ kiện gồm cả đai và ba lô |
 | **Blight**                   | bệnh cháy lá                   |                                           |
 | **Wort**                     | hèm bia                        | Nguyên liệu ủ bia                         |
 | **Food** | lương thực / thức ăn | Dùng _lương thực_ cho dự trữ của thuộc địa, đoàn lữ hành và thu hoạch nói chung. Dùng _thức ăn_ cho bữa ăn cá nhân, khẩu phần vật nuôi, nguyên liệu nấu nướng và lượng thức ăn đoàn lữ hành kiếm được trên đường |
@@ -226,9 +281,14 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Persona weapon**          | vũ khí tri giác                           |                                               |
 | **Bladelink (Bonded)**      | liên kết                                  |                                               |
 | **Biocoded / Biocoding** | khóa sinh trắc | Trạng thái và tên chỉ số của vật phẩm chỉ người khớp dấu hiệu sinh trắc mới sử dụng được |
+| **Joywire** | joywire | Giữ tên vật phẩm cấy ghép kích thích khoái cảm trong tiểu sử, như nhãn vật phẩm Core |
+| **Head-jack / Spinal plug** | đầu nối thần kinh / đầu nối trên cột sống | Dùng khi tiểu sử nói tới nhân vật cắm trực tiếp vào máy tính hay thế giới thực tế ảo |
+| **Growth vat / Vatgrown** | bồn ươm người / được nuôi trong bồn ươm | Bồn ươm có thể nuôi phôi thành em bé hoặc thúc cho trẻ lớn nhanh. Dùng _bồn ươm_ khi ngữ cảnh đã rõ. Trong nhãn tiểu sử ngắn, có thể dùng _nuôi trong bồn_ nếu nguồn nêu cách nhân vật lớn lên |
+| **Archotech / Archotechnology** | archotech / công nghệ archotech | Dùng _archotech_ cho cấp công nghệ và các thực thể trí tuệ nhân tạo tạo ra công nghệ ấy |
+| **Mechanite** | vi máy | Dùng cho các thiết bị siêu nhỏ, theo mô tả ống cấy kỹ năng trong Core |
 | **Skill neurotrainer**      | ống cấy kỹ năng                           |                                               |
 | **Learning speed**          | tốc độ học                                | Tốc độ nhận kinh nghiệm kỹ năng, dùng cả trong thông tin sách |
-| **Mechanoid**               | robot sát thủ Mechanoid / robot Mechanoid | Giữ lại tên riêng _Mechanoid_ để dễ nhận diện |
+| **Mechanoid**               | robot sát thủ Mechanoid / robot Mechanoid | Giữ tên riêng _Mechanoid_. Dùng _rết máy_ cho `mechanoid centipede` theo nhãn của Core |
 | **Techprint**               | bản thiết kế công nghệ                    |                                               |
 | **Research project**        | đề tài nghiên cứu                         | Dùng _đề tài_ thay cho _dự án_               |
 | **Study**                   | khảo sát                                  | Nghiên cứu thực thể/cổ vật (không dịch _học tập_) |
@@ -242,6 +302,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Damage per second (DPS)** | sát thương mỗi giây | Chỉ số sát thương tính theo thời gian, dùng trong phân tích vũ khí |
 | **Meditation spot** | điểm thiền định | Tên công trình và vị trí thiền trong các lệnh chỉ định chủ |
 | **Ritual** | nghi lễ | Dùng cho sự kiện và các lệnh rời hoặc hủy |
+| **Participant / Participant count (ritual)** | người tham gia / số người tham gia | Dùng trong hộp thoại xếp vai, thông báo và chỉ số nghi lễ |
 | **Spectate / Spectator (ritual)** | dự khán / người dự khán | Dùng cùng nhãn _Người dự khán_ trong hộp thoại nghi lễ |
 | **Health condition / Pain** | vấn đề sức khỏe / cơn đau | Dùng _vấn đề sức khỏe_ trên thẻ Sức khỏe và khi giải thích ảnh hưởng lên công việc hay giao dịch. _Cơn đau_ là nhãn hiển thị mức đau |
 | **Hunger rate / Sleep fall rate** | tốc độ đói / tốc độ tụt thanh Nghỉ ngơi | Cùng cách gọi _tốc độ đói_ trong thẻ Sức khỏe. Khi cần, dùng _tốc độ giảm mức no_ trong chú giải |
@@ -280,6 +341,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Permanent game condition / Disable incident** | điều kiện vĩnh viễn / tắt sự kiện | Dùng ở tóm tắt kịch bản cho hiệu ứng duy trì lâu dài và sự kiện được chặn. Nhãn trạng thái dùng _Sự kiện bị tắt_ |
 | **Stat multiplier / Stat offset** | hệ số / mức cộng trừ | Hệ số dùng để nhân chỉ số. Mức cộng trừ là lượng điều chỉnh trực tiếp vào chỉ số |
 | **Recreation type / Recreation tolerance** | loại hình giải trí / độ lờn | Dùng trong bảng chỉ số và cảnh báo giải trí. Độ lờn giảm khi cư dân dành thời gian thức mà không lặp lại cùng loại hình |
+| **Expectations / Sky-high expectations** | mức kỳ vọng / kỳ vọng rất cao | Trong cảnh báo giải trí và chú giải nghi lễ, game chèn nhãn từng bậc như _vừa phải_, _rất cao_, _quý tộc_ hoặc _hoàng gia_ vào chuỗi có sẵn chữ _kỳ vọng_ |
 | **Commitment mode / Reload anytime mode** | Chế độ cam kết / Chế độ tải lại tự do | Tên hai chế độ lưu được chọn khi bắt đầu |
 | **Wealth-independent progress mode / Adaptation score** | Tiến trình theo thời gian / điểm thích ứng | Hai thiết lập của người kể chuyện. Tiến trình theo thời gian dùng tuổi thuộc địa thay cho tài sản khi tính mối đe dọa. Điểm thích ứng tăng theo thời gian và giảm khi chịu tổn thất |
 | **Load game / Load save** | tải bản lưu | Dùng cho lệnh mở danh sách bản lưu. Nút xác nhận trong danh sách là _Tải_ |
