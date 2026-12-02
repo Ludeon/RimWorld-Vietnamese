@@ -264,7 +264,7 @@
   </LandedInPod.rulePack.rulesStrings>
   
   <!-- EN: berserk rage -->
-  <MentalStateBerserk.label>cơn thịnh nộ điên cuồng</MentalStateBerserk.label>
+  <MentalStateBerserk.label>cơn điên cuồng</MentalStateBerserk.label>
   <!-- EN:
     <li>tale_noun->[PAWN_nameDef] going berserk</li>
     <li>image->[PAWN_nameFull] flying into a berserk rage [circumstance_group]</li>
@@ -291,33 +291,33 @@
     <li>desc_sentence->A single tear rolls down [PAWN_possessive] face.</li>
   -->
   <MentalStateBerserk.rulePack.rulesStrings>
-    <li>tale_noun->[PAWN_nameDef] sẽ nổi cáu</li>
-    <li>image->[PAWN_nameFull] đang bay trong cơn thịnh nộ điên cuồng [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] trở nên điên cuồng, mất trí dữ dội [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] loạng choạng về phía trước với vẻ mặt bị loạn thần [circumstance_group]</li>
-    <li>circumstance_phrase->trong khi cố gắng tắt</li>
-    <li>circumstance_phrase->dường như không có lý do</li>
-    <li>circumstance_phrase->khi những người khác co rúm trong sợ hãi</li>
-    <li>circumstance_phrase->như một người bạn bỏ trốn</li>
-    <li>circumstance_phrase->bởi vì căng thẳng</li>
-    <li>circumstance_phrase->như một bước cuối cùng</li>
-    <li>desc_sentence->[PAWN_pronoun] đang rung lên với cơn thịnh nộ không thể khắc phục.</li>
-    <li>desc_sentence->Răng [PAWN_possessive] nhe ra trong một tiếng gầm gừ chết người.</li>
-    <li>desc_sentence->Đôi mắt [PAWN_possessive] là một vũng chết của sự điên cuồng.</li>
-    <li>desc_sentence->Nước bọt đang bay ra khỏi miệng khi [PAWN_pronoun] hét lên với cơn thịnh nộ điên cuồng.</li>
-    <li>desc_sentence->[PAWN_pronoun] đã bị mất một phần quần áo [PAWN_possessive].</li>
-    <li>desc_sentence->[PAWN_pronoun] is grimacing in misery.</li>
-    <li>desc_sentence->[PAWN_pronoun] có vẻ đang cười một cách điên cuồng.</li>
-    <li>desc_sentence->[PAWN_pronoun] được mô tả với khuôn mặt gầm gừ của [Animal].</li>
-    <li>desc_sentence->[Animal] bao quanh đầu [PAWN_possessive] một cách tượng trưng.</li>
-    <li>desc_sentence->[PAWN_pronoun] có một tia nhìn giết người trong mắt [PAWN_possessive].</li>
-    <li>desc_sentence->Toàn bộ cơ thể [PAWN_possessive] dường như đang run lên vì hận thù.</li>
-    <li>desc_sentence->Khuôn mặt [PAWN_possessive] trông rất thanh thản.</li>
-    <li>desc_sentence->Một giọt nước mắt lăn dài trên khuôn mặt [PAWN_possessive].</li>
+    <li>tale_noun->[PAWN_nameDef] lên cơn điên cuồng</li>
+    <li>image->[PAWN_nameFull] nổi cơn điên cuồng [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] phát điên và nổi máu bạo lực [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] lảo đảo tiến tới, vẻ điên dại hiện rõ trên mặt [PAWN_possessive] [circumstance_group]</li>
+    <li>circumstance_phrase->trong lúc cố cởi đồ</li>
+    <li>circumstance_phrase->chẳng rõ vì đâu</li>
+    <li>circumstance_phrase->giữa lúc mọi người co rúm vì sợ</li>
+    <li>circumstance_phrase->trong lúc một người bạn bỏ chạy</li>
+    <li>circumstance_phrase->vì căng thẳng quá sức chịu đựng</li>
+    <li>circumstance_phrase->như thể đã hết đường xoay xở</li>
+    <li>desc_sentence->[PAWN_pronoun] run bần bật vì giận đến mất cả kiểm soát.</li>
+    <li>desc_sentence->Răng [PAWN_possessive] nhe cả ra khi gầm gừ như muốn ăn tươi nuốt sống ai đó.</li>
+    <li>desc_sentence->Mắt [PAWN_possessive] đờ đẫn, ánh lên vẻ điên dại.</li>
+    <li>desc_sentence->Miệng [PAWN_possessive] văng nước bọt, tiếng gào điên cuồng [PAWN_possessive] nghe rợn cả người.</li>
+    <li>desc_sentence->[PAWN_pronoun] đã mất một phần quần áo [PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_pronoun] nhăn nhó vì khổ sở.</li>
+    <li>desc_sentence->Trông [PAWN_pronoun] như đang cười điên dại.</li>
+    <li>desc_sentence->[PAWN_pronoun] được khắc họa với bộ mặt gầm gừ của một con [Animal].</li>
+    <li>desc_sentence->Đàn [Animal] vây quanh đầu [PAWN_possessive] như một hình ảnh tượng trưng.</li>
+    <li>desc_sentence->[PAWN_pronoun] có vẻ muốn giết người, nhìn mắt [PAWN_possessive] là biết.</li>
+    <li>desc_sentence->Cả người [PAWN_possessive] như đang run lên vì căm hận.</li>
+    <li>desc_sentence->Mặt [PAWN_possessive] bình thản đến rợn người.</li>
+    <li>desc_sentence->Một giọt nước mắt lăn dài trên mặt [PAWN_possessive].</li>
   </MentalStateBerserk.rulePack.rulesStrings>
   
   <!-- EN: gave up -->
-  <MentalStateGaveUp.label>từ bỏ</MentalStateGaveUp.label>
+  <MentalStateGaveUp.label>bỏ cuộc</MentalStateGaveUp.label>
   <!-- EN:
     <li>tale_noun->[PAWN_nameDef] giving up in despair</li>
     <li>image->[PAWN_nameFull] finally giving up under stress [circumstance_group]</li>

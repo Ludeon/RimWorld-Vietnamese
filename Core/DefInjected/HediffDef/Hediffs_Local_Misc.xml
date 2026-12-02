@@ -19,11 +19,11 @@
   <!-- EN: resurrection psychosis -->
   <ResurrectionPsychosis.label>loạn thần sau hồi sinh</ResurrectionPsychosis.label>
   <!-- EN: Chaotic thought patterns caused by the decoherence of resurrection mechanites. Resurrection psychosis progresses and eventually causes total psychosis and death.\n\nResurrected people require mechanites to rebuild their bodily functions at the cellular level. Mechanites always have a chance to lose coherence, and if they do, they wreak havoc in the central nervous system. The older the corpse, the more mechanite action is required to resurrect it, and the greater the chance of eventual decoherence. -->
-  <ResurrectionPsychosis.description>Các kiểu suy nghĩ hỗn loạn gây ra bởi sự rời rạc của các cơ chế hồi sinh. Chứng rối loạn tâm thần khi hồi sinh tiến triển và cuối cùng gây ra chứng rối loạn tâm thần hoàn toàn và tử vong.\n\nNhững người được hồi sinh đòi hỏi các thợ máy để xây dựng lại các chức năng cơ thể của họ ở cấp độ tế bào. Các cơ chế luôn có cơ hội mất đi sự gắn kết, và nếu có, chúng sẽ tàn phá hệ thống thần kinh trung ương. Xác chết càng cũ, hành động cơ học càng được yêu cầu để hồi sinh nó, và cơ hội trang trí cuối cùng càng lớn.</ResurrectionPsychosis.description>
+  <ResurrectionPsychosis.description>Khi các vi máy hồi sinh mất liên kết, suy nghĩ của người được hồi sinh trở nên hỗn loạn. Chứng loạn thần sau hồi sinh ngày càng nặng, cuối cùng khiến họ mất hẳn khả năng suy nghĩ tỉnh táo rồi tử vong.\n\nNgười được hồi sinh cần vi máy khôi phục hoạt động của cơ thể tới tận cấp tế bào. Vi máy có thể mất liên kết và tàn phá hệ thần kinh trung ương. Xác càng để lâu, vi máy càng phải làm nhiều việc để hồi sinh cơ thể, và nguy cơ chúng mất liên kết sau đó càng cao.</ResurrectionPsychosis.description>
   <!-- EN: {PAWN_nameDef} is suffering from a terminal case of resurrection psychosis, a condition caused by the decoherence of resurrection mechanites. The condition will slowly worsen, eventually resulting in death. -->
-  <ResurrectionPsychosis.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} đang mắc một ca loạn thần hồi sinh giai đoạn cuối, tình trạng gây ra bởi sự mất kết hợp của mechanite hồi sinh. Tình trạng này sẽ từ từ xấu đi và cuối cùng dẫn đến tử vong.</ResurrectionPsychosis.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <ResurrectionPsychosis.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} bị loạn thần sau hồi sinh giai đoạn cuối do các vi máy hồi sinh mất liên kết. Tình trạng này sẽ nặng dần và cuối cùng dẫn đến tử vong.</ResurrectionPsychosis.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
   <!-- EN: Chaotic thought patterns caused by after-effects of resurrection. Resurrection psychosis is progressive and eventually causes psychosis and death. -->
-  <ResurrectionPsychosis.descriptionShort>Các kiểu suy nghĩ hỗn loạn do hậu quả của việc hồi sinh gây ra. Rối loạn tâm thần hồi sinh tiến triển dần dần và cuối cùng gây ra rối loạn tâm thần và tử vong.</ResurrectionPsychosis.descriptionShort>
+  <ResurrectionPsychosis.descriptionShort>Di chứng hồi sinh khiến suy nghĩ trở nên hỗn loạn. Chứng loạn thần sau hồi sinh ngày càng nặng, cuối cùng khiến người bệnh mất hẳn khả năng suy nghĩ tỉnh táo rồi tử vong.</ResurrectionPsychosis.descriptionShort>
   <!-- EN: early -->
   <ResurrectionPsychosis.stages.early-0.label>sớm</ResurrectionPsychosis.stages.early-0.label>
   <!-- EN: early -->
@@ -37,20 +37,20 @@
   <!-- EN: total -->
   <ResurrectionPsychosis.stages.total.label>toàn bộ</ResurrectionPsychosis.stages.total.label>
   <!-- EN: catatonic -->
-  <ResurrectionPsychosis.stages.catatonic.label>tâm thần phân liệt</ResurrectionPsychosis.stages.catatonic.label>
+  <ResurrectionPsychosis.stages.catatonic.label>ức chế vận động</ResurrectionPsychosis.stages.catatonic.label>
   
   <!-- EN: scaria -->
-  <Scaria.label>khuẩn cuồng loạn</Scaria.label>
+  <Scaria.label>scaria</Scaria.label>
   <!-- EN: An infectious disease which can drive humans and animals into a berserk rage. Scaria can be cured through a special medical operation, but the creature must first be downed in order to make it possible to operate. The disease poisons the flesh, so creatures killed with scaria often appear rotten after death and cannot be butchered for meat or leather. After scaria rage has begun, the creature will last several days before dying from exhaustion. Scaria-infected animals can't be tamed. -->
-  <Scaria.description>Một bệnh truyền nhiễm có thể khiến con người và động vật rơi vào trạng thái cuồng nộ. Khuẩn cuồng loạn có thể được chữa khỏi bằng một ca phẫu thuật y tế đặc biệt, nhưng sinh vật trước tiên phải bị hạ gục thì mới có thể tiến hành phẫu thuật. Căn bệnh đầu độc thịt, vì vậy những sinh vật chết do khuẩn cuồng loạn thường trông như đã bị thối rữa sau khi chết và không thể xẻ thịt để lấy thịt hoặc da. Sau khi cơn cuồng loạn bắt đầu, sinh vật sẽ cầm cự được vài ngày trước khi chết vì kiệt sức. Động vật nhiễm khuẩn cuồng loạn không thể được thuần hóa.</Scaria.description>
+  <Scaria.description>Bệnh truyền nhiễm có thể khiến người lẫn thú lên cơn điên cuồng. Có ca phẫu thuật đặc biệt chữa được scaria, nhưng bệnh nhân phải gục ngã thì mới mổ được. Bệnh đầu độc mô thịt, nên xác sinh vật chết vì scaria thường đã thối rữa, chẳng còn thịt hay da để lấy. Từ lúc cơn điên bùng lên, con bệnh chỉ cầm cự được vài ngày rồi chết kiệt sức. Thú nhiễm scaria thì khỏi mong thuần hóa.</Scaria.description>
   <!-- EN: An infectious disease which can drive humans and animals into a berserk rage. Scaria-infected animals can't be tamed. -->
-  <Scaria.descriptionShort>Một bệnh truyền nhiễm có thể khiến con người và động vật rơi vào trạng thái cuồng nộ. Động vật nhiễm khuẩn cuồng loạn không thể được thuần hóa.</Scaria.descriptionShort>
+  <Scaria.descriptionShort>Bệnh truyền nhiễm có thể khiến người lẫn thú lên cơn điên cuồng. Thú nhiễm scaria không thể thuần hóa.</Scaria.descriptionShort>
   <!-- EN: Scaria infected. -->
-  <Scaria.inspectString>Đã nhiễm khuẩn cuồng loạn.</Scaria.inspectString>
+  <Scaria.inspectString>Nhiễm scaria.</Scaria.inspectString>
   <!-- EN: Scaria sores -->
-  <Scaria.renderNodeProperties.0.debugLabel>Vết loét do khuẩn cuồng loạn</Scaria.renderNodeProperties.0.debugLabel>
+  <Scaria.renderNodeProperties.0.debugLabel>Vết loét do scaria</Scaria.renderNodeProperties.0.debugLabel>
   <!-- EN: Scaria sores -->
-  <Scaria.renderNodeProperties.1.debugLabel>Vết loét do khuẩn cuồng loạn</Scaria.renderNodeProperties.1.debugLabel>
+  <Scaria.renderNodeProperties.1.debugLabel>Vết loét do scaria</Scaria.renderNodeProperties.1.debugLabel>
   
   <!-- EN: sterilized -->
   <Sterilized.label>triệt sản</Sterilized.label>

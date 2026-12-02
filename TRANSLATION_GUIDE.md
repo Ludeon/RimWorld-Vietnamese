@@ -56,6 +56,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Slave**            | nô lệ                     |                                                 |
 | **Refugee / War refugee** | dân tị nạn / dân tị nạn chiến tranh | Dùng _Dân tị nạn chiến tranh_ cho nhãn dài của tiểu sử và _Dân tị nạn_ cho nhãn ngắn cũng như vai trò trong giao diện |
 | **Wanderer / Traveler** | lữ khách               | Người qua đường / người xin gia nhập            |
+| **Wild man / Wild woman** | dân hoang dã | Tên người sống giữa thú hoang. Dùng cùng nhãn ở bảng chỉ số và các dạng giới tính, số ít, số nhiều trong định nghĩa nhân vật |
 | **Visitor**          | khách ghé thăm            |                                                 |
 | **Warden**           | quản ngục                 | Công việc cai quản / chiêu mộ tù nhân           |
 | **Handler**          | dân chăn nuôi             | Công việc thuần hóa / lùa gia súc               |
@@ -138,9 +139,10 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Cargo pod**                | khoang hàng           | Không dịch là _thùng hàng_                                  |
 | **Escape pod** | khoang thoát hiểm | Khoang dùng để thoát khỏi phi thuyền, theo phần mở đầu kịch bản Core |
 | **Shuttle**                  | tàu con thoi          |                                                             |
-| **Cryptosleep casket**       | kén ngủ đông          | Chỉ dùng chữ _kén_ cho loại này                             |
+| **Cryptosleep casket**       | kén ngủ đông          | Dùng _kén_ cho thiết bị này trong nhóm phương tiện và thiết bị ngủ đông                             |
 | **Orbital trader / Trade ship** | tàu buôn quỹ đạo / tàu buôn | Dùng _tàu buôn quỹ đạo_ trong giao dịch qua đèn hiệu và thông báo tàu bay qua. Dùng _tàu buôn_ khi câu kể chỉ một tàu buôn nói chung |
 | **Caravan / Trade caravan**  | đoàn lữ hành          | Dùng thống nhất cho cả đoàn của người chơi và đoàn buôn NPC |
+| **Ambush / Manhunter ambush** | phục kích / thú săn người phục kích | Thư gọi đoàn lữ hành là bên _bị phục kích_. Dùng _Đoàn lữ hành bị thú săn người phục kích_ khi thủ phạm là thú săn người |
 | **Caravan rideable age** | tuổi có thể chở người trong đoàn lữ hành | Tuổi con vật bắt đầu có thể cho người cưỡi khi đi theo đoàn |
 | **Space / Deep space / Orbital** | không gian hoặc ngoài không gian / vùng xa ngoài không gian / quỹ đạo | Ưu tiên _không gian_ trong tên nghề, căn cứ, phương tiện và hoạt động ngoài khí quyển. Dùng _quỹ đạo_ khi có chuyển động quanh hành tinh. Dùng _vũ trụ_ cho `universe` hoặc `cosmos` và trong thuật ngữ _hàng không vũ trụ_ |
 | **Planet layer / Planet layer tag** | lớp hành tinh / mã nhận diện lớp hành tinh | Dùng cho lớp quỹ đạo hoặc bề mặt. Trong trình sửa kịch bản, ô _Mã nhận diện_ phải có giá trị riêng cho từng lớp |
@@ -246,6 +248,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Trainability / Available training** | khả năng huấn luyện / nhiệm vụ có thể huấn luyện | Chỉ số khả năng tiếp thu và danh sách các nhiệm vụ con vật có thể học. Dùng cùng nhãn ở thẻ Huấn luyện và bảng chỉ số |
 | **Wildness / Tameness** | mức hoang dã / độ thuần hóa | Mức hoang dã cho biết loài khó thuần hóa đến đâu. Độ thuần hóa của từng con có thể giảm theo thời gian |
 | **Roam interval / Roaming (tame animal)** | khoảng thời gian giữa các lần đi lạc / đi lạc | Dùng _đi lạc_ cho trạng thái vật nuôi lang thang về mép bản đồ. Dùng _bỏ đi_ khi con vật rời hẳn khu vực |
+| **Rope / Roping (animal)** | dắt / dùng dây dắt | Dùng _dùng dây dắt vật nuôi đi lạc_ cho nhãn công việc. Dòng hành động có thể rút thành _đang dắt_. Khi cố định vật nuôi ở cọc gia súc, dùng _buộc_ |
 | **Gestation time / Litter size** | thời gian mang thai / số con mỗi lứa | Thời gian mang thai áp dụng cả cho loài mang trứng. Số con có thể là một khoảng ngẫu nhiên |
 | **Milking interval / Wool shearing interval** | khoảng cách giữa các lần vắt sữa / khoảng cách giữa các lần xén lông | Khoảng thời gian phải chờ để thu sản phẩm lần tiếp theo |
 | **Room impressiveness** | ấn tượng phòng | Dùng trong bảng phân tích chỉ số và mục yêu cầu phòng |
@@ -268,7 +271,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Blunt (armor / damage)**  | va đập / chống va đập                     | Chùy, búa, nắm đấm, chấn động (không dịch _cùn_) |
 | **Heat (armor / damage)**   | nhiệt / chống nhiệt                       | Lửa, laser, plasma                            |
 | **Draft / Drafted** | triệu tập / được triệu tập | Trạng thái điều khiển trực tiếp để chiến đấu. Lệnh _Undraft_ là _Hủy triệu tập_ |
-| **Mental break**            | suy sụp tinh thần                         |                                               |
+| **Mental break / Mental breakdown** | suy sụp tinh thần | Sự kiện nhân vật mất kiểm soát. Dùng _cơn suy sụp_ trong câu kể và _nguy cơ suy sụp_ trong cảnh báo ngắn |
 | **Incapacitated**           | mất khả năng hành động                    |                                               |
 | **Downed**                  | gục ngã                                   |                                               |
 | **Pain shock**              | sốc vì đau                                |                                               |
@@ -309,20 +312,38 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Food poisoning chance factor** | hệ số tỉ lệ ngộ độc thực phẩm | Hệ số tỉ lệ người ăn bị ngộ độc. Chỉ số khả năng người nấu gây ngộ độc là một cơ chế riêng |
 | **Bleeding rate / Natural healing factor** | tốc độ mất máu / hệ số tự lành vết thương | Dùng cho chú giải trên thẻ Sức khỏe và hệ số áp dụng lên tốc độ tự lành |
 | **Shambler** | xác sống | Theo nhãn trạng thái và tên sự kiện của Anomaly. Core dùng ở dòng phân tích chỉ số khi xác sống đang bò |
-| **Mental state** | rối loạn tinh thần | Dùng ở nhãn tâm trạng, thông tin đoàn lữ hành, điều kiện dùng năng lực và tham dự nghi lễ. Sự kiện dẫn đến trạng thái này là _suy sụp tinh thần_ |
+| **Mental state** | rối loạn tinh thần | Dùng ở nhãn tâm trạng, dòng kiểm tra nhân vật, thông tin đoàn lữ hành và điều kiện dùng năng lực hoặc tham dự nghi lễ. _Suy sụp tinh thần_ có thể gây ra một trạng thái cụ thể như _điên cuồng_ |
 | **Drug binge / Overdose / Addiction** | dùng vô độ / quá liều / nghiện | Dùng _cơn dùng [tên chất] vô độ_ trong tiêu đề, _dùng [tên chất] quá liều_ khi quá liều và _nghiện [tên chất]_ khi hình thành lệ thuộc |
 | **Mech cluster / Mech drop beacon** | cụm robot Mechanoid / đèn hiệu thả robot Mechanoid | Nhóm robot cùng công trình hỗ trợ và thiết bị gọi quân tiếp viện bằng khoang vận chuyển |
 | **Proximity activator** | bộ kích hoạt tầm gần | Thiết bị trong cụm robot Mechanoid phản ứng khi có đối tượng tới gần |
 | **Neuroquake / Neuroquake echo** | chấn động thần kinh / dư chấn thần kinh | Tên năng lực của Royalty và hậu quả làm thay đổi thiện chí |
-| **Berserk** | điên cuồng | Trạng thái mất kiểm soát và tấn công, dùng theo nhãn trạng thái trong Core |
-| **Manhunter pack / Animal revenge / Animal revenge chance** | đàn thú săn người / nổi điên / tỉ lệ thú nổi điên | Dùng _nổi điên_ trong thư và nhãn độ khó. Chỉ số từng loài dùng _tỉ lệ cắn trả khi bị thương_ hoặc _tỉ lệ tấn công khi thuần hóa thất bại_. Thú săn mồi chủ động săn người là một cơ chế riêng |
+| **Berserk** | điên cuồng | Trạng thái mất kiểm soát và tấn công bất cứ ai nhìn thấy. Dùng _lên cơn điên cuồng_ trong thư báo |
+| **Manhunter / Manhunter pack / Animal revenge / Animal revenge chance** | thú săn người / đàn thú săn người / nổi điên / tỉ lệ thú nổi điên | Dùng _nổi điên săn người_ trong thông báo vào trạng thái này. Dùng _nổi điên_ trong thư báo thú cắn trả và nhãn độ khó. Chỉ số từng loài dùng _tỉ lệ cắn trả khi bị thương_ hoặc _tỉ lệ tấn công khi thuần hóa thất bại_. Thú săn mồi chủ động săn người là một cơ chế riêng |
 | **Toxic fallout / Volcanic winter / Flashstorm** | bụi độc hại / mùa đông núi lửa / bão sét | Dùng tên sự kiện và thư báo trong chú giải thiết lập thời tiết |
 | **Hunting stealth** | độ kín đáo khi săn bắn | Chỉ số của thợ săn dùng khi tính tỉ lệ thú quay sang tấn công |
 | **Infestation / Deep drill infestation** | côn trùng trồi lên / côn trùng trồi lên khi khoan sâu | Sự kiện côn trùng đào lên tấn công và biến thể do khoan sâu gây ra |
-| **Scaria / Scaria rot chance** | scaria / tỉ lệ thối rữa do scaria | Giữ tên bệnh. Dùng tên chỉ số cho xác của sinh vật nhiễm bệnh |
+| **Scaria / Scaria infection / Scaria rot chance** | scaria / nhiễm scaria / tỉ lệ thối rữa do scaria | Giữ tên bệnh ở thẻ Sức khỏe, tên ca phẫu thuật và thư thú săn người. Dùng _vi khuẩn scaria_ khi mô tả tác nhân gây bệnh và _chữa scaria_ ở tên ca mổ |
 | **Lung rot / Rot stink gas** | thối phổi / khí thối rữa | Tên bệnh và khí phát ra từ xác đang phân hủy |
 | **Scarification / Blinding (ritual)** | lễ rạch da / lễ móc mắt | Điều kiện vai trò trong các nghi lễ của Ideology. Dùng _sẹo nghi lễ_ khi nói tới số sẹo đã có |
-| **Catatonic (mental break)** | ức chế vận động | Tên cơn suy sụp trong định nghĩa trạng thái tinh thần. Có thể diễn giải nhân vật bất động trong nội dung thư |
+| **Catatonic / Catatonic breakdown** | ức chế vận động / cơn ức chế vận động | Dùng _ức chế vận động_ cho nhãn cơn suy sụp, tình trạng trên thẻ Sức khỏe và giai đoạn của loạn thần sau hồi sinh. Có thể diễn giải nhân vật bất động trong nội dung thư |
+| **Run wild (mental break)** | bỏ đi sống với thú | Nhân vật rời phe để sống như dân hoang dã. Thư báo kể rằng nhân vật chọn rời phe để sống cùng muông thú |
+| **Tantrum** | nổi cơn đập phá | Dùng chung cho ba biến thể đập phá đồ trong phòng, đập phá bừa bãi và phá một mục tiêu chỉ định |
+| **Food binge / Pigging out** | ăn uống vô độ | Dùng cho nhãn và tiêu đề thư. Trong thư và tin báo hết cơn, có thể dùng _ăn lấy ăn để_, _nhồi đồ ăn_ hoặc _ăn như hạm_ |
+| **Corpse obsession** | ám ảnh xác chết | Nhân vật đi tìm một cái xác để bày ra cho mọi người thấy |
+| **Fire starting spree** | châm lửa đốt phá | Trạng thái trong đó nhân vật đi loanh quanh và châm lửa. Tên tính cách là _cuồng phóng hỏa_ |
+| **Giving up and leaving / Gave up** | từ bỏ và rời đi / bỏ cuộc | Dùng dạng ngắn trong tiêu đề thư. Nhân vật rời thuộc địa để tìm cuộc sống khác |
+| **Insulting spree** | chửi bới liên tục | Dùng cả khi chửi bới lung tung và khi bám theo một người để buông lời xúc phạm |
+| **Jailbreaker / Spark jailbreak / Prison break** | xúi tù nhân vượt ngục / xúi tù nhân vượt ngục / vượt ngục | Dùng _xúi tù nhân vượt ngục_ cho cơn suy sụp, tiêu đề thư và nhãn tương tác. Sự kiện tù nhân tự tổ chức dùng _Tù nhân vượt ngục_ |
+| **Murderous rage / Sadistic rage** | cuồng sát / cơn thịnh nộ tàn bạo | _Cuồng sát_ nhắm vào một người. _Cơn thịnh nộ tàn bạo_ nhắm vào tù nhân |
+| **Slaughterer (mental state)** | cuồng giết mổ | Cơn suy sụp khiến nhân vật giết mổ vật nuôi bừa bãi |
+| **Hiding in room / Sitting alone (mental state)** | trốn trong phòng | Dùng cùng nhãn cho trạng thái và tiêu đề thư |
+| **Psychosis / Resurrection psychosis** | loạn thần / loạn thần sau hồi sinh | Dùng _loạn thần sau hồi sinh_ trong tên tình trạng, mô tả và thông báo phát hiện khi phẫu thuật |
+| **Psychotic wandering / Daze** | lang thang trong cơn loạn thần / thẫn thờ | Dùng _thẫn thờ_ làm tiêu đề thư ở cả hai biến thể dài và ngắn |
+| **Sad wandering / Confused wandering** | lang thang buồn bã / lang thang hoang mang | Cơn buồn bã và cơn hoang mang có nhãn riêng. Thư của cơn hoang mang dùng tiêu đề _Hoang mang_ |
+| **Panic fleeing** | hoảng loạn bỏ chạy | Trạng thái chạy trốn vì hoảng loạn |
+| **Social fight / Social fighting** | đánh nhau | Dùng ở dòng kiểm tra, tên ghi chép và thông báo hai nhân vật lao vào đánh nhau hoặc đã thôi đánh nhau |
+| **Aggression judgment scrambled** | lỗi nhận diện địch ta | Dùng riêng cho trạng thái điên cuồng của robot Mechanoid |
+| **Cocoon disturbed** | kén bị động tới | Kén côn trùng bị quấy nhiễu hoặc phá hủy, khiến côn trùng bên trong tỉnh dậy và tấn công |
 | **Farskip** | farskip / dịch chuyển | Giữ _farskip_ khi gọi tên năng lực Royalty. Dùng _dịch chuyển_ cho thao tác hoặc thông báo ngắn |
 | **Friendly fire** | bắn nhầm đồng đội | Tên thiết lập và chú giải về phát bắn trúng người cùng phe |
 

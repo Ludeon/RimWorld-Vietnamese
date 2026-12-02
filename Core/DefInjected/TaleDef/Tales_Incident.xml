@@ -90,7 +90,7 @@
   </CaravanAmbushedByHumanlike.rulePack.rulesStrings>
   
   <!-- EN: caravan ambushed by manhunter -->
-  <CaravanAmbushedByManhunter.label>đoàn lữ hành bị phục kích bởi bầy thú dữ</CaravanAmbushedByManhunter.label>
+  <CaravanAmbushedByManhunter.label>đoàn lữ hành bị thú săn người phục kích</CaravanAmbushedByManhunter.label>
   <!-- EN:
     <li>tale_noun->[PAWN_nameDef]'s caravan being ambushed</li>
     <li>image->[PAWN_nameFull] cowering [circumstance_group]</li>
@@ -427,7 +427,7 @@
   </Infestation.rulePack.rulesStrings>
   
   <!-- EN: manhunter pack -->
-  <ManhunterPack.label>bầy thú săn người</ManhunterPack.label>
+  <ManhunterPack.label>đàn thú săn người</ManhunterPack.label>
   <!-- EN:
     <li>tale_noun->manhunting beasts menacing [PAWN_nameDef]'s [Community]</li>
     <li>tale_noun->[PAWN_nameDef]'s [Community] being attacked by mad animals</li>
@@ -456,31 +456,31 @@
     <li>desc_sentence->[Quantity_adjphrase] [Animal]s flee the area.</li>
   -->
   <ManhunterPack.rulePack.rulesStrings>
-    <li>tale_noun->những con thú lưu manh đang đe dọa [Community] của [PAWN_nameDef]</li>
-    <li>tale_noun->[Community] [PAWN_nameDef] bị động vật điên tấn công</li>
+    <li>tale_noun->đàn thú săn người uy hiếp [Community] của [PAWN_nameDef]</li>
+    <li>tale_noun->[Community] của [PAWN_nameDef] bị đàn thú nổi điên tấn công</li>
     <li>image->một đàn [Animal] [circumstance_phrase]</li>
-    <li>image->[Quantity_adjphrase] [Animal] [circumstance_phrase]</li>
-    <li>image->một [Animal] [huge] [circumstance_phrase]</li>
-    <li>image->[Quantity_adjphrase] hình dáng mờ ảo [circumstance_phrase]</li>
-    <li>image->[Quantity_adjphrase] động vật bốn chân mở ào [circumstance_phrase]</li>
-    <li>circumstance_phrase->tiến qua [TerrainFeature]</li>
-    <li>circumstance_phrase->hoàn toàn bao vây [Community]</li>
-    <li>circumstance_phrase->tấn công [Quantity_adjphrase] [PersonJob]</li>
-    <li>circumstance_phrase->giết mổ [Quantity_adjphrase] [Animal]</li>
-    <li>circumstance_phrase->bị sở hữu bởi [hate_emotion]</li>
-    <li>circumstance_phrase->bao phủ trong [Gore]</li>
-    <li>hate_emotion->sự thù ghét</li>
-    <li>hate_emotion->sự phẫn nộ</li>
+    <li>image->[Quantity_adjphrase] con [Animal] [circumstance_phrase]</li>
+    <li>image->một con [Animal] [AdjectiveLarge] [circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase] bóng đen lờ mờ [circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase] bóng thú bốn chân lờ mờ [circumstance_phrase]</li>
+    <li>circumstance_phrase->đang tràn qua [TerrainFeature]</li>
+    <li>circumstance_phrase->vây kín một [Community]</li>
+    <li>circumstance_phrase->lao vào tấn công [Quantity_adjphrase] [PersonJob]</li>
+    <li>circumstance_phrase->xé xác [Quantity_adjphrase] con [Animal]</li>
+    <li>circumstance_phrase->bị [hate_emotion] chi phối</li>
+    <li>circumstance_phrase->dính đầy [Gore]</li>
+    <li>hate_emotion->lòng căm hận</li>
     <li>hate_emotion->cơn giận</li>
-    <li>desc_sentence->[PAWN_nameDef] tổ chức kháng chiến.</li>
-    <li>desc_sentence->[PAWN_nameDef] sử dụng [Weapon] để phòng thủ.</li>
-    <li>desc_sentence->[PAWN_nameDef] nằm trên mặt đất, bị thương.</li>
-    <li>desc_sentence->[PAWN_nameDef] trả đũa bằng [Weapon] của mình.</li>
-    <li>desc_sentence->[PAWN_nameDef] mang một biểu cảm [AdjectiveBadass].</li>
-    <li>desc_sentence->[PAWN_nameDef] mang một biểu cảm [AdjectiveAngsty].</li>
-    <li>desc_sentence->Mặt đất được bao phủ trong [Gore].</li>
-    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang chạy trốn khỏi khu vực.</li>
-    <li>desc_sentence->[Quantity_adjphrase] [Animal] chạy trốn khỏi khu vực.</li>
+    <li>hate_emotion->cơn thịnh nộ</li>
+    <li>desc_sentence->[PAWN_nameDef] tập hợp mọi người chống trả.</li>
+    <li>desc_sentence->[PAWN_nameDef] thủ thế với một [Weapon] trong tay.</li>
+    <li>desc_sentence->[PAWN_nameDef] bị thương, nằm sóng soài trên đất.</li>
+    <li>desc_sentence->[PAWN_nameDef] đánh trả bằng [Weapon] [PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] có vẻ mặt [AdjectiveBadass].</li>
+    <li>desc_sentence->[PAWN_nameDef] có vẻ mặt [AdjectiveAngsty].</li>
+    <li>desc_sentence->Mặt đất bê bết [Gore].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang co giò chạy khỏi khu vực.</li>
+    <li>desc_sentence->[Quantity_adjphrase] con [Animal] đang chạy khỏi khu vực.</li>
   </ManhunterPack.rulePack.rulesStrings>
   
   <!-- EN: meteorite impact -->

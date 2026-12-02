@@ -12,11 +12,11 @@
       <li>root(priority=1,sitePart==SunBlocker)->có một cái (*Threat)máy chắn nắng(/Threat) ở đó che bóng cả vùng</li>
       <li>root(priority=1,sitePart==EMIDynamo)->có một (*Threat)máy nổ EMI(/Threat) ở đó có thể vô hiệu hóa các thiết bị điện trên toàn khu vực</li>
       <li>root(priority=1,sitePart==ToxicSpewer)->có một (*Threat)cỗ máy phun nước độc hại(/Threat) ở đó khiến cả vùng ngập trong chất độc</li>
-      <li>root(priority=1,sitePart==RaidSource)->có một khu vực quân sự được bảo vệ bởi (*Threat)[enemiesCount] tên [enemies Label](/Threat) sẽ tiến hành các cuộc đột kích vào bạn mỗi [mtbDays]</li>
+      <li>root(priority=1,sitePart==RaidSource)->có một khu vực quân sự được bảo vệ bởi (*Threat)[enemiesCount] tên [enemiesLabel](/Threat) sẽ tiến hành các cuộc đột kích vào bạn mỗi [mtbDays]</li>
       <li>root(priority=1,sitePart==Outpost)->có một tiền đồn của kẻ thù tại địa điểm được bảo vệ bởi (*Threat)[enemiesCount] tên [enemiesLabel](/Threat)</li>
       <li>root(priority=1,sitePart==BanditCamp)->có một trại cướp tại địa điểm được bảo vệ bởi (*Threat)[enemiesCount] tên [enemiesLabel](/Threat)</li>
-      <li>root(priority=1,sitePart==Manhunters,count==1)->(*Threat)một tên lưu manh [kindLabel](/Threat) đang lang thang gần đó</li>
-      <li>root(priority=1,sitePart==Manhunters,count>1)->(*Threat)[count] lưu manh [kindLabel](/Threat) đang lang thang gần đây</li>
+      <li>root(priority=1,sitePart==Manhunters,count==1)->(*Threat)một con [kindLabel] nổi điên săn người(/Threat) đang lảng vảng gần đó</li>
+      <li>root(priority=1,sitePart==Manhunters,count>1)->(*Threat)[count] con [kindLabel] nổi điên săn người(/Threat) đang lảng vảng gần đó</li>
       <li>root(priority=1,sitePart==SleepingMechanoids,count==1)->(*Threat)một bọ máy(/Threat) đang ngủ gần đó</li>
       <li>root(priority=1,sitePart==SleepingMechanoids,count>1)->(*Threat)[count] bọ máy(/Threat) đang ngủ gần đó</li>
       <li>root(priority=1,sitePart==Turrets)->(*Threat)[threatsInfo](/Threat) đang được đề phòng</li>

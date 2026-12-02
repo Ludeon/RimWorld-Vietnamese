@@ -2,11 +2,11 @@
 <LanguageData>
   
   <!-- EN: ambush -->
-  <Ambush.label>mai phục</Ambush.label>
+  <Ambush.label>phục kích</Ambush.label>
   <!-- EN: Caravan ambushed -->
-  <Ambush.letterLabel>Đoàn lữ hành phục kích</Ambush.letterLabel>
+  <Ambush.letterLabel>Đoàn lữ hành bị phục kích</Ambush.letterLabel>
   <!-- EN: {0} has been ambushed by {1} from {2}! -->
-  <Ambush.letterText>{0} đã bị phục kích bởi {1} từ {2}!</Ambush.letterText>
+  <Ambush.letterText>{1} từ {2} vừa phục kích {0}!</Ambush.letterText>
   
   <!-- EN: payment demand -->
   <CaravanDemand.label>nhu cầu thanh toán</CaravanDemand.label>
@@ -15,10 +15,10 @@
   <CaravanMeeting.label>cuộc đụng độ của đoàn lữ hành</CaravanMeeting.label>
   
   <!-- EN: manhunter ambush -->
-  <ManhunterAmbush.label>thú săn người mai phục</ManhunterAmbush.label>
+  <ManhunterAmbush.label>thú săn người phục kích</ManhunterAmbush.label>
   <!-- EN: Caravan ambushed (manhunters) -->
-  <ManhunterAmbush.letterLabel>Đoàn lữ hành mai phục (thú săn người)</ManhunterAmbush.letterLabel>
+  <ManhunterAmbush.letterLabel>Đoàn lữ hành bị thú săn người phục kích</ManhunterAmbush.letterLabel>
   <!-- EN: {0} has been ambushed by scaria-infected manhunting {1}! -->
-  <ManhunterAmbush.letterText>{0} đã bị phục kích bởi thú săn người {1}!</ManhunterAmbush.letterText>
+  <ManhunterAmbush.letterText>{0} vừa bị một đàn {1} nhiễm scaria phục kích! Chúng đang nổi điên săn người. Mẹ kiếp, cả đoàn lên thực đơn rồi.</ManhunterAmbush.letterText>
   
 </LanguageData>

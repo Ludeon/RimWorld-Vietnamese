@@ -92,7 +92,7 @@
   </RecruitAttempt.logRulesInitiator.rulesStrings>
   
   <!-- EN: spark jailbreak -->
-  <SparkJailbreak.label>xúi giục trốn thoát</SparkJailbreak.label>
+  <SparkJailbreak.label>xúi tù nhân vượt ngục</SparkJailbreak.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] spoke about the joy of [freedom], and offered a means of escape.</li>
     <li>r_logentry->[INITIATOR_nameDef] talked about how beautiful the [TerrainFeature] is, and offered freedom.</li>
@@ -104,10 +104,10 @@
     <li>freedom->self-determination</li>
   -->
   <SparkJailbreak.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] đã nói về niềm vui của [freedom], và đưa ra một cách để trốn thoát</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã nói về việc [TerrainFeature] đẹp như thế nào, và được đề nghị tự do.</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã chỉ ra một cách để trốn thoát cho [RECIPIENT_nameDef], và đã hứa hẹn về [freedom].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã nói với [RECIPIENT_nameDef] rằng bảo mật rất lỏng lẻo, và khuyến khích trốn thoát.</li>
+    <li>r_logentry->[INITIATOR_nameDef] rủ rê bằng viễn cảnh [freedom], rồi bày cách vượt ngục.</li>
+    <li>r_logentry->[INITIATOR_nameDef] kể [TerrainFeature] đẹp ra sao, rồi ngỏ ý giúp trốn ra ngoài.</li>
+    <li>r_logentry->[INITIATOR_nameDef] chỉ cho [RECIPIENT_nameDef] đường vượt ngục rồi hứa hẹn đủ điều về [freedom].</li>
+    <li>r_logentry->[INITIATOR_nameDef] bảo [RECIPIENT_nameDef] là canh gác lỏng lẻo lắm, tranh thủ mà chuồn.</li>
     <li>freedom->tự do</li>
     <li>freedom->cơ hội</li>
     <li>freedom->nhà</li>
