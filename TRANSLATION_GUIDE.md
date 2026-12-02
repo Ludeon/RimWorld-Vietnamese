@@ -11,6 +11,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 - **Lớp 2 - Cảnh báo, Hội thoại, Mô tả sự kiện & Thông báo (Alerts / Dialogs / Descriptions):**
   - **Yêu cầu:** Bụi bặm, đời thường, mang chất sinh tồn khắc nghiệt pha chút hài hước đen (dark humor) đặc trưng của RimWorld. Cho phép dùng khẩu ngữ, từ lóng tự nhiên nhưng không lạm dụng gây phản cảm.
   - **Ví dụ:** _"tuôn một tràng chửi thề vào bộ đàm rồi dập máy cái rụp"_, _"đứng mọc rêu chờ bạn chỉ hướng đi"_, _"quỵt luôn tiền thưởng"_, _"Cư dân rảnh háng"_, _"Thu hoạch toang"_.
+  - **Suy nghĩ:** Dùng nhãn ngắn trên thẻ Nhu cầu và Xã hội. Viết mô tả như lời nhân vật tự nhủ, thường xưng _mình_. Với các chuỗi cùng nhóm, giữ rõ lý do thay đổi tâm trạng hoặc thiện cảm và mức độ tăng dần theo nguồn. Có thể dùng khẩu ngữ, chửi thề nhẹ và hài đen khi hợp tình huống. Với mất mát, giữ lời mộc và đúng nỗi buồn của nhân vật.
   - **Tiểu sử:** Lấy giọng kể trong `Traits_Singular.xml` và `Traits_Spectrum.xml` làm mẫu. Kể lại bằng câu chữ người Việt dùng hằng ngày. Có thể đổi trật tự câu hoặc dùng cách ví von quen tai để làm nổi bật tính nết, cảnh ngộ và cái tréo ngoe trong bản gốc. Giữ đủ biến và các chi tiết làm nên câu chuyện. Ưu tiên động từ cụ thể, như _đi móc túi giữa hai suất diễn_ hoặc _mặc cả sao cho có lời_. Đọc lại với tên và đại từ giả để chỉnh nhịp câu. Đoạn kể việc mưu sinh, chuyện lính tráng hay chuyện trẻ con dùng lời hợp với cảnh của nhân vật.
 
 - **Quy tắc xưng hô:**
@@ -87,7 +88,11 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Lodger / Host** | khách ở nhờ / cho ở nhờ | Dùng khi thuộc địa từng tiếp nhận nhân vật ở tạm |
 | **Enslave / Release a prisoner** | bắt làm nô lệ / phóng thích | Dùng cho lệnh hoặc thông báo liên quan đến tù nhân |
 | **Ideoligion / Conversion** | tín ngưỡng / cải đạo | Dùng cho tín ngưỡng của nhân vật hoặc thuộc địa và cơ chế đổi tín ngưỡng trong Ideology |
-| **Bond (human and animal) / Bonded animal** | gắn bó / vật nuôi gắn bó | Quan hệ giữa người và vật nuôi, dùng trong thông báo làm thân, giết mổ, thả về tự nhiên và thư báo tử |
+| **Bond (human and animal) / Bonded animal** | gắn bó / vật nuôi gắn bó | Quan hệ giữa người và vật nuôi. Dùng trong suy nghĩ, thông báo làm thân, giết mổ, thả về tự nhiên và thư báo tử |
+| **Lost / Died (thoughts)** | mất tích / qua đời hoặc mất | Dùng _mất tích_ với người thân, bạn bè hoặc vật nuôi chưa biết còn sống hay đã chết. Khi nguồn nói chung về việc thuộc địa mất một thành viên, có thể dùng _mất một cư dân_ |
+| **Loved one / Lover** | người thương hoặc người thân yêu / người yêu | _Loved one_ có thể là người thân, người yêu hoặc bạn đời. _Lover_ dùng cho quan hệ yêu đương |
+| **Affair / Cheated on** | ngoại tình / bị cắm sừng | Dùng _ngoại tình_ trong nhãn thiện cảm và _bị cắm sừng_ cho suy nghĩ của người bị phản bội |
+| **Euthanize / Execution / Organ harvesting** | trợ tử / hành quyết / lấy nội tạng | Dùng _trợ tử_ theo thông báo thay đổi thiện chí. Khi mô tả nói đến các bộ phận nói chung, có thể dùng _lấy bộ phận cơ thể_ |
 | **Peace talks / Negotiator / Combat negotiator** | đối thoại hòa bình / đàm phán gia / đàm phán gia thời chiến | Dùng _Đối thoại hòa bình_ cho tên địa điểm và _Đàm phán gia_ cho vai trò trong giao dịch hoặc đối thoại. `CombatNegotiator31` dùng _Đàm phán gia_ làm nhãn ngắn |
 | **Social (skill) / Skill level** | giao tiếp / cấp độ kỹ năng | Dùng đúng tên kỹ năng khi thông báo nhận kinh nghiệm và tên chỉ số khi ghi cấp |
 | **Backstory / Childhood / Adulthood** | tiểu sử / thời thơ ấu / thời trưởng thành | Hai giai đoạn tiểu sử trên thẻ nhân vật |
@@ -129,7 +134,8 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Pirate sympathizer / Raider king** | tay theo chân hải tặc / trùm ăn cướp | _Raider_ trong `RaiderKing38` chỉ đám cướp nói chung. Nhãn ngắn của tiểu sử đó là _Tay cướp_ |
 | **Rimworld exile / Humanitarian** | dân lưu đày ra rimworld / nhà hảo tâm | Nhãn ngắn của `RimworldExile32` là _Dân lưu đày_ |
 | **Spy / Espionage / Agent** | gián điệp / hoạt động gián điệp / đặc vụ | Dùng _gián điệp_ cho vai trà trộn, moi tin, và _đặc vụ_ cho nhân vật thi hành nhiệm vụ của tổ chức. Dùng _nội gián_ khi đã cài vào phe bên mình, như sự kiện lộ diện. `Agent` chỉ chất hay nguyên liệu dùng _chất_ hoặc _tác nhân_ theo ngữ cảnh |
-| **Marriage ceremony** | hôn lễ | Dùng trong thư, thông báo và trạng thái tham dự |
+| **Marriage ceremony** | hôn lễ | Dùng trong thư, thông báo và trạng thái tham dự. Trong lời tự nhủ có thể gọi buổi lễ là _đám cưới_ |
+| **Gathering / Party / Concert / Speech** | buổi tụ họp / buổi tiệc / buổi hòa nhạc / bài phát biểu | Dùng theo nhãn và thông báo của sự kiện. Nhãn ký ức có thể rút _dự buổi tiệc_ thành _dự tiệc_ |
 | **Breakup / Marriage proposal / Romance attempt** | chia tay / cầu hôn / thử tán tỉnh | Nhãn tương tác trong nhật ký. Thư có thể dùng _lời cầu hôn_. Lệnh trực tiếp dùng _Tán tỉnh_ |
 | **Chitchat / Deep talk** | tán gẫu / tâm sự | Hai nhãn trò chuyện trong nhật ký. Có thể dùng _trò chuyện_ khi nói chung về việc nói chuyện với nhau |
 | **Insult / Kind words / Slight** | xúc phạm / lời khen / nói móc | Ba nhãn tương tác trong nhật ký. Lời kể có thể dùng _chửi xéo_, _tấm tắc khen_ hoặc _khen đểu_ theo từng câu gốc |
@@ -181,7 +187,11 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | ---------------------------- | ------------------------------ | ----------------------------------------- |
 | **Bill**                     | công việc / việc               | Danh sách lệnh làm việc trên bếp, bàn chế tạo, lò... |
 | **Nutrient paste dispenser** | máy đùn cám heo                | Giữ đúng chất hài hước đặc trưng của game |
-| **Nutrient paste meal** | thức ăn hỗn hợp | Tên món do máy đùn cám heo tạo ra, dùng cả ở chính sách ăn uống có sẵn |
+| **Nutrient paste meal** | thức ăn hỗn hợp | Tên món do máy đùn cám heo tạo ra, dùng trong chính sách ăn uống và nhãn suy nghĩ. Nhân vật có thể gọi đùa món này là _cám heo_ trong lời tự nhủ |
+| **Simple meal / Fine meal / Lavish meal / Kibble** | suất ăn đơn giản / suất ăn ngon / suất ăn xa hoa / thức ăn gia súc | Theo nhãn vật phẩm trong `ThingDef/Items_Food.xml`. Giữ tên suất ăn trong nhãn suy nghĩ sau khi ăn |
+| **Cooked cannibalism / Raw cannibalism** | ăn thịt đồng loại đã nấu / ăn thịt đồng loại sống | Tên hai suy nghĩ khi ăn thịt đồng loại. Mô tả có thể gọi là _thịt người_. Tên tính cách là _sành thịt đồng loại_ |
+| **Insect meat / Raw food / Rotten food** | thịt côn trùng / thức ăn sống / thức ăn ôi thiu | Nhãn ký ức phân biệt thịt côn trùng sống và đã nấu. Lời tự nhủ có thể nói _đồ sống_ hoặc _đồ ăn thối hoắc_ |
+| **Ate without table** | ăn không có bàn | Nhãn suy nghĩ khi phải ăn dưới đất |
 | **Hopper**                   | phễu nạp                       |                                           |
 | **Battery**                  | ắc quy                         | Thiết bị trữ điện căn cứ (không dịch _pin_) |
 | **Turret / Turret rearm cost** | trụ súng / chi phí bảo trì trụ súng | Dùng _trụ súng_ cho nhóm công trình. Khi nêu ví dụ cụ thể, dùng nhãn dựng công trình như _ụ súng nhỏ_, _ụ súng tự động_ và _ụ súng nhắm_. Chi phí bảo trì bao gồm tiếp đạn hoặc thay nòng |
@@ -212,8 +222,9 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Alcohol** | đồ uống có cồn | Nhãn nhu cầu theo tên hoạt chất trong Core. Có thể dùng _rượu bia_ trong chú giải về thói quen uống |
 | **Ambrosia / Ambrosia bush / Ambrosia sprout** | ambrosia / bụi ambrosia / ambrosia nảy mầm | Giữ nguyên tên _ambrosia_ cho quả, hoạt chất và trong tên các trạng thái liên quan. Dùng _quả ambrosia_ khi cần nói rõ đang kể về quả. Viết hoa đầu câu và đầu tiêu đề thư |
 | **Smokeleaf / Smokeleaf plant / Smokeleaf leaves / Smokeleaf joint** | smokeleaf / cây smokeleaf / lá smokeleaf / điếu smokeleaf | Giữ tên _smokeleaf_ cho hoạt chất, thanh Nhu cầu và các trạng thái. Dùng _thuốc lá_ khi nguồn nói đến thuốc lá thông thường, chẳng hạn _cigarettes_ trong tiểu sử |
-| **Go-juice / Wake-up / Luciferium** | go-juice / wake-up / luciferium | Giữ tên riêng trên thanh Nhu cầu. Go-juice là chất dạng tiêm. Wake-up giúp tỉnh táo. Nghiện luciferium kéo dài suốt đời |
-| **Psychite / Yayo / Flake** | psychite / yayo / flake | Psychite là hoạt chất chung của các chế phẩm như yayo, flake và trà psychite. Thanh Nhu cầu dùng _psychite_ khi nói về cơn nghiện chung |
+| **Go-juice / Wake-up / Luciferium** | go-juice / wake-up / luciferium | Giữ tên riêng trên thanh Nhu cầu và trong suy nghĩ. Go-juice là chất dạng tiêm. Wake-up giúp tỉnh táo. Nghiện luciferium kéo dài suốt đời |
+| **Psychite / Yayo / Flake / Psychite tea** | psychite / yayo / flake / trà psychite | Psychite là hoạt chất chung của yayo, flake và trà psychite. Thanh Nhu cầu và suy nghĩ khi lên cơn cai dùng _psychite_. Suy nghĩ sau khi dùng ghi đúng tên chế phẩm |
+| **Hangover / Inebriation** | dư âm cơn say / say rượu | Trong suy nghĩ, _ấm người vì rượu_, _ngà ngà say_, _say_ và _say quắc cần câu_ là bốn mức khi rượu còn tác dụng. Dư âm cơn say nói về cơn nhức đầu sau đó |
 | **Tainted (apparel)**        | ô uế                           | Quần áo lột từ xác chết                   |
 | **Tattered apparel**         | trang phục rách rưới           |                                           |
 | **Apparel layer** | lớp trang phục | Tên chỉ số cho biết những món nào có thể mặc cùng nhau trên một bộ phận cơ thể |
@@ -263,7 +274,9 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Rope / Roping (animal)** | dắt / dùng dây dắt | Dùng _dùng dây dắt vật nuôi đi lạc_ cho nhãn công việc. Dòng hành động có thể rút thành _đang dắt_. Khi cố định vật nuôi ở cọc gia súc, dùng _buộc_ |
 | **Gestation time / Litter size** | thời gian mang thai / số con mỗi lứa | Thời gian mang thai áp dụng cả cho loài mang trứng. Số con có thể là một khoảng ngẫu nhiên |
 | **Milking interval / Wool shearing interval** | khoảng cách giữa các lần vắt sữa / khoảng cách giữa các lần xén lông | Khoảng thời gian phải chờ để thu sản phẩm lần tiếp theo |
-| **Room impressiveness** | ấn tượng phòng | Dùng trong bảng phân tích chỉ số và mục yêu cầu phòng |
+| **Room impressiveness** | ấn tượng phòng | Dùng trong bảng phân tích chỉ số và mục yêu cầu phòng. Nhãn suy nghĩ ghép tên phòng với mức ấn tượng, từ _hơi ấn tượng_ tới _hoa lệ_ |
+| **Bedroom / Barracks / Dining room / Rec room** | phòng ngủ / phòng ngủ chung / phòng ăn / phòng giải trí | Dùng theo nhãn công năng phòng trong Core |
+| **Hospital / Prison cell / Prison barracks** | phòng y tế / phòng giam / phòng giam tập thể | Dùng _phòng y tế_ khi nói tới phòng bệnh ở thuộc địa. Dùng _phòng giam_ theo hướng dẫn ở thẻ Tù nhân và cảnh báo |
 | **Chemfuel** | nhiên liệu | Tên vật phẩm dùng cho bệ phóng và máy phát điện |
 | **Reinforced barrel** | nòng súng gia cố | Tên vật phẩm dùng để chế tạo và nạp lại súng cối |
 | **Marriage spot** | điểm kết hôn | Tên công trình chọn nơi làm lễ cưới |
@@ -292,11 +305,13 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Psycast / Psychic power** | năng lực tâm linh                         |                                               |
 | **Psyfocus**                | tinh thần lực                             |                                               |
 | **Neural heat**             | nhiệt thần kinh                           |                                               |
-| **Psychic drone**           | âm vang tâm linh                          |                                               |
+| **Psychic drone / Psychic soothe / Psychic emanator** | âm vang tâm linh / xoa dịu tâm linh / máy phát trường tâm linh | Bốn mức âm vang trong suy nghĩ khớp tên cường độ _thấp_, _trung bình_, _cao_ và _cực cao_ trong `Enums.xml`. Tên máy theo `ThingDef/Buildings_Special.xml` |
 | **Persona weapon**          | vũ khí tri giác                           |                                               |
 | **Bladelink (Bonded)**      | liên kết                                  |                                               |
 | **Biocoded / Biocoding** | khóa sinh trắc | Trạng thái và tên chỉ số của vật phẩm chỉ người khớp dấu hiệu sinh trắc mới sử dụng được |
-| **Joywire** | joywire | Giữ tên vật phẩm cấy ghép kích thích khoái cảm trong tiểu sử, như nhãn vật phẩm Core |
+| **Joywire** | joywire | Giữ tên vật phẩm cấy ghép kích thích khoái cảm trong tiểu sử và suy nghĩ, theo nhãn vật phẩm Core |
+| **Softscanner** | máy quét bảo toàn | Máy Biotech dùng để tạo lõi phụ tiêu chuẩn. Người được quét bị ốm tạm thời rồi hồi phục |
+| **Ripscanner / Ripscanned** | máy quét ly giải / bị quét ly giải | Máy Biotech tạo lõi phụ cao cấp bằng lượt quét phá hủy não. Nhãn suy nghĩ ghi rõ nhân vật chết vì quá trình quét |
 | **Head-jack / Spinal plug** | đầu nối thần kinh / đầu nối trên cột sống | Dùng khi tiểu sử nói tới nhân vật cắm trực tiếp vào máy tính hay thế giới thực tế ảo |
 | **Growth vat / Vatgrown** | bồn ươm người / được nuôi trong bồn ươm | Bồn ươm có thể nuôi phôi thành em bé hoặc thúc cho trẻ lớn nhanh. Dùng _bồn ươm_ khi ngữ cảnh đã rõ. Trong nhãn tiểu sử ngắn, có thể dùng _nuôi trong bồn_ nếu nguồn nêu cách nhân vật lớn lên |
 | **Archotech / Archotechnology** | archotech / công nghệ archotech | Dùng _archotech_ cho cấp công nghệ và các thực thể trí tuệ nhân tạo tạo ra công nghệ ấy |
@@ -320,7 +335,8 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Ritual** | nghi lễ | Dùng cho sự kiện và các lệnh rời hoặc hủy |
 | **Participant / Participant count (ritual)** | người tham gia / số người tham gia | Dùng trong hộp thoại xếp vai, thông báo và chỉ số nghi lễ |
 | **Spectate / Spectator (ritual)** | dự khán / người dự khán | Dùng cùng nhãn _Người dự khán_ trong hộp thoại nghi lễ |
-| **Health condition / Pain** | vấn đề sức khỏe / cơn đau | Dùng _vấn đề sức khỏe_ trên thẻ Sức khỏe và khi giải thích ảnh hưởng lên công việc hay giao dịch. _Cơn đau_ là nhãn hiển thị mức đau |
+| **Health condition / Pain** | vấn đề sức khỏe / cơn đau | Dùng _vấn đề sức khỏe_ trên thẻ Sức khỏe và khi giải thích ảnh hưởng lên công việc hay giao dịch. _Cơn đau_ là nhãn hiển thị mức đau. Suy nghĩ dùng bốn mức _đau nhẹ_, _đau nặng_, _đau dữ dội_ và _đau đớn tột cùng_, kể cả với tính cách khổ dâm |
+| **Catharsis / Anesthetic wooziness** | nhẹ lòng sau cơn suy sụp / choáng vì thuốc mê | Hai nhãn suy nghĩ. _Catharsis_ là cảm giác nhẹ nhõm khi trút được cảm xúc dồn nén |
 | **Hunger rate / Sleep fall rate** | tốc độ đói / tốc độ tụt thanh Nghỉ ngơi | Cùng cách gọi _tốc độ đói_ trong thẻ Sức khỏe. Khi cần, dùng _tốc độ giảm mức no_ trong chú giải |
 | **Food poisoning chance factor** | hệ số tỉ lệ ngộ độc thực phẩm | Hệ số tỉ lệ người ăn bị ngộ độc. Chỉ số khả năng người nấu gây ngộ độc là một cơ chế riêng |
 | **Bleeding rate / Natural healing factor** | tốc độ mất máu / hệ số tự lành vết thương | Dùng cho chú giải trên thẻ Sức khỏe và hệ số áp dụng lên tốc độ tự lành |
@@ -375,13 +391,15 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Permanent game condition / Disable incident** | điều kiện vĩnh viễn / tắt sự kiện | Dùng ở tóm tắt kịch bản cho hiệu ứng duy trì lâu dài và sự kiện được chặn. Nhãn trạng thái dùng _Sự kiện bị tắt_ |
 | **Stat multiplier / Stat offset** | hệ số / mức cộng trừ | Hệ số dùng để nhân chỉ số. Mức cộng trừ là lượng điều chỉnh trực tiếp vào chỉ số |
 | **Need / Needs tab** | nhu cầu / Nhu cầu | Dùng _thanh_ khi chỉ thanh hiển thị mức đáp ứng của một nhu cầu |
+| **Thought / Memory (ThoughtDef)** | suy nghĩ / ký ức | Nhãn và mô tả tác động lên tâm trạng hoặc thiện cảm. Ký ức thường phai dần theo thời gian, còn suy nghĩ theo tình huống đổi khi điều kiện thay đổi |
+| **Passion / Burning passion** | đam mê / đam mê cháy bỏng | Hai bậc đam mê kỹ năng theo `Skills.xml`. Dùng cùng thuật ngữ khi nhân vật thấy vui vì làm đúng việc mình mê |
 | **Food (need) / Sleep (need)** | độ no / nghỉ ngơi | _Độ no_ là nhãn thanh. Dùng _mức no_ trong các câu nói về mức đang có hoặc tốc độ giảm. Thanh _Nghỉ ngơi_ phản ánh giấc ngủ |
 | **Mood / Recreation (need)** | tâm trạng / giải trí | Tên thanh trên thẻ Nhu cầu. Tâm trạng xuống quá thấp có thể dẫn đến suy sụp tinh thần |
 | **Beauty / Comfort (need)** | vẻ đẹp / thoải mái | Nhãn nhu cầu cảm nhận cảnh vật xung quanh và độ êm ái khi ngồi hoặc nằm |
 | **Indoors / Outdoors / Room size (need)** | trong nhà / ngoài trời / cỡ phòng | Tên nhãn nhu cầu. Khi nói về việc đã được ra ngoài hay chưa, dùng _thời gian ngoài trời_ |
 | **Chemical (need)** | thèm chất kích thích | Nhu cầu gắn với tính cách _mê chất kích thích_ hoặc _cuồng chất kích thích_. Các thanh lệ thuộc dùng tên hoạt chất tương ứng |
 | **Recreation type / Recreation tolerance** | loại hình giải trí / độ lờn | Dùng trong bảng chỉ số và cảnh báo giải trí. Độ lờn giảm khi cư dân dành thời gian thức mà không lặp lại cùng loại hình |
-| **Expectations / Sky-high expectations** | mức kỳ vọng / kỳ vọng rất cao | Trong cảnh báo giải trí và chú giải nghi lễ, game chèn nhãn từng bậc như _vừa phải_, _rất cao_, _quý tộc_ hoặc _hoàng gia_ vào chuỗi có sẵn chữ _kỳ vọng_ |
+| **Expectations / Sky-high expectations / Elite expectations / Supreme expectations** | mức kỳ vọng / kỳ vọng trên trời / kỳ vọng sếp lớn / kỳ vọng bố đời | Cảnh báo giải trí và chú giải nghi lễ dùng nhãn ngắn như _trên trời_, _quý tộc_ hoặc _hoàng gia_. Trong suy nghĩ, bậc hoàng gia xưng _trẫm_, bậc bố đời xưng _tao_. Có thể chửi thề nhẹ để lộ tính đỏng đảnh hoặc hống hách của nhân vật |
 | **Commitment mode / Reload anytime mode** | Chế độ cam kết / Chế độ tải lại tự do | Tên hai chế độ lưu được chọn khi bắt đầu |
 | **Wealth-independent progress mode / Adaptation score** | Tiến trình theo thời gian / điểm thích ứng | Hai thiết lập của người kể chuyện. Tiến trình theo thời gian dùng tuổi thuộc địa thay cho tài sản khi tính mối đe dọa. Điểm thích ứng tăng theo thời gian và giảm khi chịu tổn thất |
 | **Load game / Load save** | tải bản lưu | Dùng cho lệnh mở danh sách bản lưu. Nút xác nhận trong danh sách là _Tải_ |
@@ -409,6 +427,10 @@ Tra nhãn trong `Core/DefInjected/TraitDef/Traits_Singular.xml` và `Core/DefInj
 | **Nudist** | cuồng khỏa thân | Tên tính cách. _Trần trụi_ là tên chính sách trang phục có sẵn. _Chủ nghĩa khỏa thân_ là lý do chung khi yêu cầu trang phục bị bỏ do tính cách hoặc tín ngưỡng |
 | **Pyromaniac** | cuồng phóng hỏa | Dùng trong tên tính cách và suy nghĩ về vũ khí gây cháy |
 | **Tortured artist** | nghệ sĩ sầu đời | Dùng cho tên tính cách, suy nghĩ trừ tâm trạng và lý do có cảm hứng sáng tạo |
+| **Ascetic / Greedy / Jealous** | khổ hạnh / tham lam / ghen tị | Nhãn tính cách theo `Traits_Singular.xml`, áp dụng khi nhân vật đánh giá phòng ngủ |
+| **Bloodlust / Masochist** | khát máu / khổ dâm | Dùng tên tính cách trong nhãn suy nghĩ khi vui vì cảnh chết chóc hoặc vì bị đau |
+| **Night owl / Undergrounder** | cú đêm / chuột chũi | Dùng theo nhãn tính cách khi nói về giờ thức hoặc cảm giác ở trong nhà, ngoài trời hay dưới lòng đất |
+| **Sanguine / Optimist / Pessimist** | yêu đời / lạc quan / bi quan | Dùng theo `Traits_Spectrum.xml` cho nhãn thay đổi tâm trạng thường trực |
 | **Depressive** | trầm cảm kinh niên | Dùng cho tên tính cách và suy nghĩ trừ tâm trạng |
 | **Careful shooter / Trigger-happy** | bắn cẩn thận / bắn ẩu | Dùng nhãn của nhóm `ShootingAccuracy`. Mô tả có thể diễn đạt cách ngắm và bắn tự nhiên |
 | **Psychically hypersensitive / Psychically sensitive** | cực kỳ yếu bóng vía / yếu bóng vía | Nhãn hai bậc tính cách có độ nhạy tâm linh cao |
