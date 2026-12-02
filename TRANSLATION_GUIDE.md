@@ -11,7 +11,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 - **Lớp 2 - Cảnh báo, Hội thoại, Mô tả sự kiện & Thông báo (Alerts / Dialogs / Descriptions):**
   - **Yêu cầu:** Bụi bặm, đời thường, mang chất sinh tồn khắc nghiệt pha chút hài hước đen (dark humor) đặc trưng của RimWorld. Cho phép dùng khẩu ngữ, từ lóng tự nhiên nhưng không lạm dụng gây phản cảm.
   - **Ví dụ:** _"tuôn một tràng chửi thề vào bộ đàm rồi dập máy cái rụp"_, _"đứng mọc rêu chờ bạn chỉ hướng đi"_, _"quỵt luôn tiền thưởng"_, _"Cư dân rảnh háng"_, _"Thu hoạch toang"_.
-  - **Suy nghĩ:** Dùng nhãn ngắn trên thẻ Nhu cầu và Xã hội. Viết mô tả như lời nhân vật tự nhủ, thường xưng _mình_. Với các chuỗi cùng nhóm, giữ rõ lý do thay đổi tâm trạng hoặc thiện cảm và mức độ tăng dần theo nguồn. Có thể dùng khẩu ngữ, chửi thề nhẹ và hài đen khi hợp tình huống. Với mất mát, giữ lời mộc và đúng nỗi buồn của nhân vật.
+  - **Suy nghĩ:** Dùng nhãn ngắn trên thẻ Nhu cầu và Xã hội. Viết mô tả như lời nhân vật tự nhủ, thường xưng _mình_. Với các chuỗi cùng nhóm, giữ rõ lý do thay đổi tâm trạng hoặc thiện cảm và mức độ tăng dần theo nguồn. Ưu tiên câu tự nhiên và sát ý gốc. Giữ mức cảm xúc của nguồn, tránh thêm lời tục, câu đùa hoặc chi tiết ngoài bản gốc.
   - **Tiểu sử:** Lấy giọng kể trong `Traits_Singular.xml` và `Traits_Spectrum.xml` làm mẫu. Kể lại bằng câu chữ người Việt dùng hằng ngày. Có thể đổi trật tự câu hoặc dùng cách ví von quen tai để làm nổi bật tính nết, cảnh ngộ và cái tréo ngoe trong bản gốc. Giữ đủ biến và các chi tiết làm nên câu chuyện. Ưu tiên động từ cụ thể, như _đi móc túi giữa hai suất diễn_ hoặc _mặc cả sao cho có lời_. Đọc lại với tên và đại từ giả để chỉnh nhịp câu. Đoạn kể việc mưu sinh, chuyện lính tráng hay chuyện trẻ con dùng lời hợp với cảnh của nhân vật.
 
 - **Quy tắc xưng hô:**
@@ -91,7 +91,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Bond (human and animal) / Bonded animal** | gắn bó / vật nuôi gắn bó | Quan hệ giữa người và vật nuôi. Dùng trong suy nghĩ, thông báo làm thân, giết mổ, thả về tự nhiên và thư báo tử |
 | **Lost / Died (thoughts)** | mất tích / qua đời hoặc mất | Dùng _mất tích_ với người thân, bạn bè hoặc vật nuôi chưa biết còn sống hay đã chết. Khi nguồn nói chung về việc thuộc địa mất một thành viên, có thể dùng _mất một cư dân_ |
 | **Loved one / Lover** | người thương hoặc người thân yêu / người yêu | _Loved one_ có thể là người thân, người yêu hoặc bạn đời. _Lover_ dùng cho quan hệ yêu đương |
-| **Affair / Cheated on** | ngoại tình / bị cắm sừng | Dùng _ngoại tình_ trong nhãn thiện cảm và _bị cắm sừng_ cho suy nghĩ của người bị phản bội |
+| **Affair / Cheated on** | ngoại tình / bị phản bội | Dùng _ngoại tình sau lưng tôi_ trong nhãn thiện cảm và _bị {0} phản bội_ trong suy nghĩ của người bị phản bội |
 | **Euthanize / Execution / Organ harvesting** | trợ tử / hành quyết / lấy nội tạng | Dùng _trợ tử_ theo thông báo thay đổi thiện chí. Khi mô tả nói đến các bộ phận nói chung, có thể dùng _lấy bộ phận cơ thể_ |
 | **Peace talks / Negotiator / Combat negotiator** | đối thoại hòa bình / đàm phán gia / đàm phán gia thời chiến | Dùng _Đối thoại hòa bình_ cho tên địa điểm và _Đàm phán gia_ cho vai trò trong giao dịch hoặc đối thoại. `CombatNegotiator31` dùng _Đàm phán gia_ làm nhãn ngắn |
 | **Social (skill) / Skill level** | giao tiếp / cấp độ kỹ năng | Dùng đúng tên kỹ năng khi thông báo nhận kinh nghiệm và tên chỉ số khi ghi cấp |
@@ -187,7 +187,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | ---------------------------- | ------------------------------ | ----------------------------------------- |
 | **Bill**                     | công việc / việc               | Danh sách lệnh làm việc trên bếp, bàn chế tạo, lò... |
 | **Nutrient paste dispenser** | máy đùn cám heo                | Giữ đúng chất hài hước đặc trưng của game |
-| **Nutrient paste meal** | thức ăn hỗn hợp | Tên món do máy đùn cám heo tạo ra, dùng trong chính sách ăn uống và nhãn suy nghĩ. Nhân vật có thể gọi đùa món này là _cám heo_ trong lời tự nhủ |
+| **Nutrient paste meal** | thức ăn hỗn hợp | Tên món do máy đùn cám heo tạo ra, dùng trong chính sách ăn uống và nhãn suy nghĩ |
 | **Simple meal / Fine meal / Lavish meal / Kibble** | suất ăn đơn giản / suất ăn ngon / suất ăn xa hoa / thức ăn gia súc | Theo nhãn vật phẩm trong `ThingDef/Items_Food.xml`. Giữ tên suất ăn trong nhãn suy nghĩ sau khi ăn |
 | **Cooked cannibalism / Raw cannibalism** | ăn thịt đồng loại đã nấu / ăn thịt đồng loại sống | Tên hai suy nghĩ khi ăn thịt đồng loại. Mô tả có thể gọi là _thịt người_. Tên tính cách là _sành thịt đồng loại_ |
 | **Insect meat / Raw food / Rotten food** | thịt côn trùng / thức ăn sống / thức ăn ôi thiu | Nhãn ký ức phân biệt thịt côn trùng sống và đã nấu. Lời tự nhủ có thể nói _đồ sống_ hoặc _đồ ăn thối hoắc_ |
@@ -224,7 +224,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Smokeleaf / Smokeleaf plant / Smokeleaf leaves / Smokeleaf joint** | smokeleaf / cây smokeleaf / lá smokeleaf / điếu smokeleaf | Giữ tên _smokeleaf_ cho hoạt chất, thanh Nhu cầu và các trạng thái. Dùng _thuốc lá_ khi nguồn nói đến thuốc lá thông thường, chẳng hạn _cigarettes_ trong tiểu sử |
 | **Go-juice / Wake-up / Luciferium** | go-juice / wake-up / luciferium | Giữ tên riêng trên thanh Nhu cầu và trong suy nghĩ. Go-juice là chất dạng tiêm. Wake-up giúp tỉnh táo. Nghiện luciferium kéo dài suốt đời |
 | **Psychite / Yayo / Flake / Psychite tea** | psychite / yayo / flake / trà psychite | Psychite là hoạt chất chung của yayo, flake và trà psychite. Thanh Nhu cầu và suy nghĩ khi lên cơn cai dùng _psychite_. Suy nghĩ sau khi dùng ghi đúng tên chế phẩm |
-| **Hangover / Inebriation** | dư âm cơn say / say rượu | Trong suy nghĩ, _ấm người vì rượu_, _ngà ngà say_, _say_ và _say quắc cần câu_ là bốn mức khi rượu còn tác dụng. Dư âm cơn say nói về cơn nhức đầu sau đó |
+| **Hangover / Inebriation** | dư âm cơn say / say rượu | Trong suy nghĩ, _ấm người vì rượu_, _ngà ngà say_, _say_ và _say bí tỉ_ là bốn mức khi rượu còn tác dụng. Dư âm cơn say nói về cơn nhức đầu sau đó |
 | **Tainted (apparel)**        | ô uế                           | Quần áo lột từ xác chết                   |
 | **Tattered apparel**         | trang phục rách rưới           |                                           |
 | **Apparel layer** | lớp trang phục | Tên chỉ số cho biết những món nào có thể mặc cùng nhau trên một bộ phận cơ thể |
@@ -399,7 +399,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Indoors / Outdoors / Room size (need)** | trong nhà / ngoài trời / cỡ phòng | Tên nhãn nhu cầu. Khi nói về việc đã được ra ngoài hay chưa, dùng _thời gian ngoài trời_ |
 | **Chemical (need)** | thèm chất kích thích | Nhu cầu gắn với tính cách _mê chất kích thích_ hoặc _cuồng chất kích thích_. Các thanh lệ thuộc dùng tên hoạt chất tương ứng |
 | **Recreation type / Recreation tolerance** | loại hình giải trí / độ lờn | Dùng trong bảng chỉ số và cảnh báo giải trí. Độ lờn giảm khi cư dân dành thời gian thức mà không lặp lại cùng loại hình |
-| **Expectations / Sky-high expectations / Elite expectations / Supreme expectations** | mức kỳ vọng / kỳ vọng trên trời / kỳ vọng sếp lớn / kỳ vọng bố đời | Cảnh báo giải trí và chú giải nghi lễ dùng nhãn ngắn như _trên trời_, _quý tộc_ hoặc _hoàng gia_. Trong suy nghĩ, bậc hoàng gia xưng _trẫm_, bậc bố đời xưng _tao_. Có thể chửi thề nhẹ để lộ tính đỏng đảnh hoặc hống hách của nhân vật |
+| **Expectations / Sky-high expectations / Elite expectations / Supreme expectations** | mức kỳ vọng / kỳ vọng rất cao / kỳ vọng tinh hoa / kỳ vọng tối cao | Cảnh báo giải trí và chú giải nghi lễ dùng nhãn ngắn như _rất cao_, _quý tộc_ hoặc _hoàng gia_. Nhãn suy nghĩ thêm chữ _kỳ vọng_ trước tên bậc |
 | **Commitment mode / Reload anytime mode** | Chế độ cam kết / Chế độ tải lại tự do | Tên hai chế độ lưu được chọn khi bắt đầu |
 | **Wealth-independent progress mode / Adaptation score** | Tiến trình theo thời gian / điểm thích ứng | Hai thiết lập của người kể chuyện. Tiến trình theo thời gian dùng tuổi thuộc địa thay cho tài sản khi tính mối đe dọa. Điểm thích ứng tăng theo thời gian và giảm khi chịu tổn thất |
 | **Load game / Load save** | tải bản lưu | Dùng cho lệnh mở danh sách bản lưu. Nút xác nhận trong danh sách là _Tải_ |
