@@ -2,7 +2,7 @@
 <LanguageData>
   
   <!-- EN: animal chat -->
-  <AnimalChat.label>trò chuyện với động vật</AnimalChat.label>
+  <AnimalChat.label>trò chuyện với thú</AnimalChat.label>
   <!-- EN:
     <li>r_logentry(p=5)->[INITIATOR_nameDef] [tamed] [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] sat near [RECIPIENT_nameDef] and talked to [INITIATOR_objective]self about [TalkTopicAny].</li>
@@ -29,31 +29,31 @@
   -->
   <AnimalChat.logRulesInitiator.rulesStrings>
     <li>r_logentry(p=5)->[INITIATOR_nameDef] [tamed] [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] ngồi gần [RECIPIENT_nameDef] và bắt đầu nói chuyện [TalkTopicAny].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đến gần [RECIPIENT_nameDef] trong khi tự thì thầm về [TalkTopicAny].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã đến gần [RECIPIENT_nameDef] trong khi tự nói về [TalkTopicAny].</li>
-    <li>tamed->tạo ra những tiếng động êm dịu đối với</li>
-    <li>tamed->đưa ra những cử chỉ chậm rãi, thân thiện với</li>
-    <li>tamed->tạo ra những tiếng động rùng mình tại</li>
-    <li>tamed->tạo ra tiếng động vui vẻ khi nhấp chuột vào</li>
-    <li>tamed->ra hiệu nhẹ nhàng và tiến lại gần</li>
-    <li>tamed->từ từ tiếp cận</li>
-    <li>tamed->nhẹ nhàng chạm vào</li>
-    <li>tamed->bình tĩnh và khuyến khích</li>
-    <li>tamed->nhịp thở phù hợp với</li>
-    <li>tamed->hạ thấp trong khi tiếp cận</li>
-    <li>tamed->không hề sợ hãi hay tức giận</li>
-    <li>tamed->giả vờ không chú ý đến</li>
-    <li>tamed->nhẹ nhàng ngâm nga một bài hát lúc</li>
-    <li>tamed->hát một bài hát ru cũ lúc</li>
-    <li>tamed->chắc chắn nhưng nhẹ nhàng chạm vào</li>
-    <li>tamed->tỏ thái độ thoải mái với</li>
-    <li>tamed->kiên nhẫn ngồi gần</li>
-    <li>tamed->thì thầm một câu chuyện về [TalkTopicAny] cho</li>
+    <li>r_logentry->[INITIATOR_nameDef] ngồi cạnh [RECIPIENT_nameDef] và lẩm bẩm với chính [INITIATOR_objective] về [TalkTopicAny].</li>
+    <li>r_logentry->[INITIATOR_nameDef] mon men lại gần [RECIPIENT_nameDef], miệng thì thầm với chính [INITIATOR_objective] về [TalkTopicAny].</li>
+    <li>r_logentry->[INITIATOR_nameDef] tiến lại gần [RECIPIENT_nameDef], miệng nói với chính [INITIATOR_objective] về [TalkTopicAny].</li>
+    <li>tamed->cất giọng khe khẽ để dỗ</li>
+    <li>tamed->chậm rãi ra hiệu làm thân với</li>
+    <li>tamed->suỵt khẽ để trấn an</li>
+    <li>tamed->tặc lưỡi gọi</li>
+    <li>tamed->nhẹ nhàng ra hiệu rồi bước lại gần</li>
+    <li>tamed->rón rén tiến lại gần</li>
+    <li>tamed->khẽ chạm vào</li>
+    <li>tamed->trấn an rồi khích lệ</li>
+    <li>tamed->thở cùng nhịp với</li>
+    <li>tamed->khom người tiến lại gần</li>
+    <li>tamed->chẳng tỏ vẻ sợ hãi hay nổi nóng trước mặt</li>
+    <li>tamed->giả bộ lơ</li>
+    <li>tamed->khe khẽ ngâm nga cho</li>
+    <li>tamed->hát một bài ru cũ cho</li>
+    <li>tamed->chạm nhẹ mà dứt khoát vào</li>
+    <li>tamed->tỏ vẻ thảnh thơi trước mặt</li>
+    <li>tamed->kiên nhẫn ngồi cạnh</li>
+    <li>tamed->thì thầm chuyện về [TalkTopicAny] cho</li>
   </AnimalChat.logRulesInitiator.rulesStrings>
   
   <!-- EN: nuzzle -->
-  <Nuzzle.label>nũng nịu</Nuzzle.label>
+  <Nuzzle.label>cọ mõm</Nuzzle.label>
   <!-- EN:
     <li>r_logentry(p=2)->[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] [nuzzleadverb] rubbed [INITIATOR_possessive] nose against [RECIPIENT_nameDef]'s [rubbedpart].</li>
@@ -82,28 +82,28 @@
   -->
   <Nuzzle.logRulesInitiator.rulesStrings>
     <li>r_logentry(p=2)->[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] [nuzzleadverb] cọ xát mũi của mình vào [rubbedpart] của [RECIPIENT_nameDef].</li>
-    <li>nuzzled(p=2)->cọ xát</li>
-    <li>nuzzled->rúc vào</li>
+    <li>r_logentry->[INITIATOR_nameDef] [nuzzleadverb] cọ mũi [INITIATOR_possessive] vào [rubbedpart] của [RECIPIENT_nameDef].</li>
+    <li>nuzzled(p=2)->cọ mõm vào</li>
+    <li>nuzzled->rúc sát vào</li>
     <li>nuzzleadverb(p=4)-></li>
     <li>nuzzleadverb->dịu dàng</li>
-    <li>nuzzleadverb->đáng khích lệ</li>
-    <li>nuzzleadverb->hạnh phúc</li>
-    <li>nuzzleadverb->nhẹ nhàng</li>
-    <li>nuzzleadverb->hỗ trợ</li>
-    <li>nuzzleadverb->nhẹ</li>
-    <li>nuzzleadverb->nồng nhiệt</li>
-    <li>nuzzleadverb->rõ ràng</li>
-    <li>nuzzleadverb->yêu thương</li>
+    <li>nuzzleadverb->như để động viên,</li>
+    <li>nuzzleadverb->vui vẻ</li>
+    <li>nuzzleadverb->nhè nhẹ</li>
+    <li>nuzzleadverb->như để an ủi,</li>
+    <li>nuzzleadverb->khẽ</li>
+    <li>nuzzleadverb->thân tình</li>
+    <li>nuzzleadverb->như làm nũng,</li>
+    <li>nuzzleadverb->âu yếm</li>
     <li>nuzzleadverb->trìu mến</li>
     <li>rubbedpart->chân</li>
     <li>rubbedpart->đầu gối</li>
-    <li>rubbedpart->chân</li>
+    <li>rubbedpart->bàn chân</li>
     <li>rubbedpart->khuỷu tay</li>
     <li>rubbedpart->hông</li>
     <li>rubbedpart->vai</li>
-    <li>rubbedpart->tay</li>
-    <li>rubbedpart->bên</li>
+    <li>rubbedpart->bàn tay</li>
+    <li>rubbedpart->mạn sườn</li>
     <li>rubbedpart->cánh tay</li>
   </Nuzzle.logRulesInitiator.rulesStrings>
   
@@ -124,20 +124,20 @@
   -->
   <ReleaseToWild.logRulesInitiator.rulesStrings>
     <li>r_logentry->[farewell] [released]</li>
-    <li>farewell->[INITIATOR_nameDef] nhẹ nhàng vuốt ve [RECIPIENT_nameDef] lần cuối</li>
-    <li>farewell->[INITIATOR_nameDef] đã nói một vài lời nồng nhiệt với [RECIPIENT_nameDef]</li>
-    <li>farewell->[INITIATOR_nameDef] đã tháo vòng cổ của [RECIPIENT_nameDef]</li>
-    <li>farewell->[INITIATOR_nameDef] hồi tưởng về khoảng thời gian tuyệt vời mà [INITIATOR_objective] đã có với [RECIPIENT_nameDef]</li>
-    <li>released->và giải phóng nó vào tự nhiên.</li>
-    <li>released->và đã cho nó tự do.</li>
-    <li>released->và gửi nó đi.</li>
-    <li>released->và để nó đi.</li>
-    <li>released->sau đó quay đi và để nó rời khỏi thuộc địa.</li>
-    <li>released->trước khi để nó ra đi để sống trong tự do.</li>
+    <li>farewell->[INITIATOR_nameDef] vuốt ve [RECIPIENT_nameDef] lần chót</li>
+    <li>farewell->[INITIATOR_nameDef] thủ thỉ mấy lời với [RECIPIENT_nameDef]</li>
+    <li>farewell->[INITIATOR_nameDef] tháo vòng cổ cho [RECIPIENT_nameDef]</li>
+    <li>farewell->[INITIATOR_nameDef] nhớ lại những ngày vui [INITIATOR_pronoun] từng có bên [RECIPIENT_nameDef]</li>
+    <li>released->rồi thả [RECIPIENT_objective] về tự nhiên.</li>
+    <li>released->rồi trả tự do cho [RECIPIENT_objective].</li>
+    <li>released->rồi tiễn [RECIPIENT_objective] đi.</li>
+    <li>released->rồi để [RECIPIENT_objective] đi.</li>
+    <li>released->sau đó quay mặt đi, để [RECIPIENT_objective] rời khỏi thuộc địa.</li>
+    <li>released->trước khi thả [RECIPIENT_objective] đi sống tự do.</li>
   </ReleaseToWild.logRulesInitiator.rulesStrings>
   
   <!-- EN: tame attempt -->
-  <TameAttempt.label>cố gắng thuần hóa</TameAttempt.label>
+  <TameAttempt.label>thử thuần hóa</TameAttempt.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] tried to tame [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] tried to bring [RECIPIENT_nameDef] under control.</li>
@@ -156,25 +156,25 @@
     <li>r_logentry->[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a first command.</li>
   -->
   <TameAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] cố gắng để chế ngự [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] cố gắng mang [RECIPIENT_nameDef] vào tầm kiểm soát.</li>
-    <li>r_logentry->[INITIATOR_nameDef] cố gắng để tóm cổ [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đòi hỏi sự vâng lời từ [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã gọi [RECIPIENT_nameDef] để đến với [INITIATOR_objective].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã cố gắng làm cho [RECIPIENT_nameDef] ngồi yên.</li>
-    <li>r_logentry->[INITIATOR_nameDef] đột ngột túm lấy [RECIPIENT_nameDef] và ra một lệnh.</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã cố gắng giữ yên [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] hét lên khi ra lệnh cho [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã tát [RECIPIENT_nameDef] để thể hiện sự thống trị.</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã hướng [RECIPIENT_nameDef] trở lại cộng đồng.</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã gọi [RECIPIENT_nameDef] để quay lại cộng đồng.</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã chạm vào bộ phận cơ thể dễ bị tổn thương của [RECIPIENT_nameDef], yêu cầu sự vâng lời.</li>
-    <li>r_logentry->[INITIATOR_nameDef] chỉ xuống đất, yêu cầu [RECIPIENT_nameDef] đến.</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã cho [RECIPIENT_nameDef] một lệnh đầu tiên.</li>
+    <li>r_logentry->[INITIATOR_nameDef] thử thuần hóa [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] tìm cách khống chế [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] thử đeo vòng cổ cho [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] bắt [RECIPIENT_nameDef] phải nghe lời.</li>
+    <li>r_logentry->[INITIATOR_nameDef] gọi [RECIPIENT_nameDef] lại chỗ [INITIATOR_objective].</li>
+    <li>r_logentry->[INITIATOR_nameDef] tìm cách bắt [RECIPIENT_nameDef] ngồi yên.</li>
+    <li>r_logentry->[INITIATOR_nameDef] bất chợt túm lấy [RECIPIENT_nameDef] rồi quát lệnh.</li>
+    <li>r_logentry->[INITIATOR_nameDef] cố giữ [RECIPIENT_nameDef] đứng yên.</li>
+    <li>r_logentry->[INITIATOR_nameDef] quát lệnh cho [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] tát [RECIPIENT_nameDef] một cái để ra oai.</li>
+    <li>r_logentry->[INITIATOR_nameDef] hướng [RECIPIENT_nameDef] quay về chỗ mọi người.</li>
+    <li>r_logentry->[INITIATOR_nameDef] gọi [RECIPIENT_nameDef] về chỗ mọi người.</li>
+    <li>r_logentry->[INITIATOR_nameDef] chạm vào chỗ hiểm của [RECIPIENT_nameDef], bắt nó phải nghe lời.</li>
+    <li>r_logentry->[INITIATOR_nameDef] chỉ tay xuống đất, ra lệnh cho [RECIPIENT_nameDef] lại gần.</li>
+    <li>r_logentry->[INITIATOR_nameDef] ra lệnh lần đầu cho [RECIPIENT_nameDef].</li>
   </TameAttempt.logRulesInitiator.rulesStrings>
   
   <!-- EN: train attempt -->
-  <TrainAttempt.label>nỗ lực đào tạo</TrainAttempt.label>
+  <TrainAttempt.label>thử huấn luyện</TrainAttempt.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] [trained] [RECIPIENT_nameDef].</li>
     <li>trained(p=2)->[tried] to train</li>
@@ -190,14 +190,14 @@
   <TrainAttempt.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef] [trained] [RECIPIENT_nameDef].</li>
     <li>trained(p=2)->[tried] huấn luyện</li>
-    <li>trained->[tried] để dạy một thủ thuật mới cho</li>
-    <li>trained->[tried] để kỷ luật</li>
-    <li>trained->[tried] hướng dẫn</li>
-    <li>trained->[tried] để khuyến khích một kỹ năng mới trong</li>
-    <li>trained->thể hiện một kỹ năng cho</li>
-    <li>trained->khuyến khích một phản hồi mới từ</li>
-    <li>tried->đã nỗ lực</li>
-    <li>tried->đã cố gắng</li>
+    <li>trained->[tried] dạy trò mới cho</li>
+    <li>trained->[tried] uốn nắn</li>
+    <li>trained->[tried] chỉ bảo</li>
+    <li>trained->[tried] tập một kỹ năng mới cho</li>
+    <li>trained->làm mẫu một kỹ năng cho</li>
+    <li>trained->khuyến khích một cách phản ứng mới ở</li>
+    <li>tried->thử</li>
+    <li>tried->tìm cách</li>
   </TrainAttempt.logRulesInitiator.rulesStrings>
   
 </LanguageData>

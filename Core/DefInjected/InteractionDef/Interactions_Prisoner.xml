@@ -2,7 +2,7 @@
 <LanguageData>
   
   <!-- EN: try to get to know -->
-  <BuildRapport.label>cố gắng để biết</BuildRapport.label>
+  <BuildRapport.label>tìm cách làm thân</BuildRapport.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] [toldastoryabout] [subject] to [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] about [subject].</li>
@@ -40,44 +40,44 @@
     <li>subject(p=8)->[TalkTopicLight]</li>
   -->
   <BuildRapport.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] [toldastoryabout] [subject] cho [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] kể lại cho [RECIPIENT_nameDef] về [subject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] mô tả [subject] cho [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] khuyến kích [RECIPIENT_nameDef] [talkabout] [subject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã tạo một cơ hội cho [RECIPIENT_nameDef] [talkabout] [subject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] bày tỏ sự quan tâm đến [PersonalCharacteristic] của [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] yêu cầu [RECIPIENT_nameDef] về [PersonalCharacteristic] [RECIPIENT_possessive].</li>
-    <li>toldastoryabout(p=2)->đã kể một câu chuyện về</li>
-    <li>toldastoryabout->đã kể một câu chuyện vui nhộn về</li>
-    <li>toldastoryabout->đã kể một câu chuyện chân thành về</li>
-    <li>toldastoryabout->kể một câu chuyện cũ về</li>
-    <li>toldastoryabout->kể một câu chuyện gia đình về</li>
-    <li>toldastoryabout->kể một câu chuyện thời thơ ấu về</li>
-    <li>toldastoryabout->đã đề cập đến một giai thoại về</li>
+    <li>r_logentry->[INITIATOR_nameDef] [toldastoryabout] [subject] cho [RECIPIENT_nameDef] nghe.</li>
+    <li>r_logentry->[INITIATOR_nameDef] kể với [RECIPIENT_nameDef] về [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] tả cho [RECIPIENT_nameDef] nghe về [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] khơi chuyện để [RECIPIENT_nameDef] [talkabout] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] để [RECIPIENT_nameDef] có dịp [talkabout] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] tỏ ra để tâm đến [PersonalCharacteristic] của [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] hỏi [RECIPIENT_nameDef] về [PersonalCharacteristic] [RECIPIENT_possessive].</li>
+    <li>toldastoryabout(p=2)->kể một chuyện về</li>
+    <li>toldastoryabout->kể một chuyện tiếu lâm về</li>
+    <li>toldastoryabout->kể một chuyện từ đáy lòng về</li>
+    <li>toldastoryabout->kể chuyện ngày xưa về</li>
+    <li>toldastoryabout->kể chuyện nhà mình có liên quan đến</li>
+    <li>toldastoryabout->kể chuyện hồi bé có liên quan đến</li>
+    <li>toldastoryabout->kể một mẩu chuyện về</li>
     <li>talkabout->nói về</li>
-    <li>talkabout->bàn luận</li>
-    <li>talkabout->có một cuộc thảo luận về</li>
+    <li>talkabout->bàn về</li>
+    <li>talkabout->trò chuyện về</li>
     <li>talkabout->hỏi về</li>
     <li>talkabout->nghĩ về</li>
-    <li>talkabout->tìm điểm chung xung quanh</li>
+    <li>talkabout->tìm tiếng nói chung về</li>
     <li>subject->thuộc địa</li>
-    <li>subject->cộng đồng</li>
-    <li>subject->gia nhập thuộc địa</li>
-    <li>subject->thay đổi đội</li>
-    <li>subject->tìm kiếm bạn bè</li>
-    <li>subject->gặp gỡ những người mới</li>
-    <li>subject->xem xét lại những ý tưởng [RECIPIENT_possessive]</li>
-    <li>subject->suy nghĩ lại về lòng trung thành của mình</li>
+    <li>subject->cộng đồng ở đây</li>
+    <li>subject->chuyện gia nhập thuộc địa</li>
+    <li>subject->chuyện đổi phe</li>
+    <li>subject->chuyện kiếm bạn</li>
+    <li>subject->chuyện làm quen người mới</li>
+    <li>subject->việc xét lại quan điểm [RECIPIENT_possessive]</li>
+    <li>subject->việc nghĩ lại về lòng trung thành [RECIPIENT_possessive]</li>
     <li>subject->sức khỏe</li>
-    <li>subject->tương lai</li>
-    <li>subject->buông tay</li>
+    <li>subject->chuyện sau này</li>
+    <li>subject->chuyện buông bỏ</li>
     <li>subject(p=4)->[ConceptPositive]</li>
     <li>subject(p=2)->[PersonalCharacteristic] [INITIATOR_possessive]</li>
     <li>subject(p=8)->[TalkTopicLight]</li>
   </BuildRapport.logRulesInitiator.rulesStrings>
   
   <!-- EN: recruit attempt -->
-  <RecruitAttempt.label>nỗ lực chiêu mộ</RecruitAttempt.label>
+  <RecruitAttempt.label>thử chiêu mộ</RecruitAttempt.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] asked [RECIPIENT_nameDef] to join.</li>
     <li>r_logentry->[INITIATOR_nameDef] promised [goodthing] to [RECIPIENT_nameDef], and asked [RECIPIENT_objective] to join.</li>
@@ -85,10 +85,10 @@
     <li>goodthing->free, fresh [Vegetable]s</li>
   -->
   <RecruitAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] đã yêu cầu [RECIPIENT_nameDef] tham gia.</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã hứa [goodthing] cho [RECIPIENT_nameDef], và yêu cầu [RECIPIENT_objective] tham gia.</li>
+    <li>r_logentry->[INITIATOR_nameDef] ngỏ lời mời [RECIPIENT_nameDef] gia nhập.</li>
+    <li>r_logentry->[INITIATOR_nameDef] hứa cho [RECIPIENT_nameDef] [goodthing] rồi rủ [RECIPIENT_objective] về cùng phe.</li>
     <li>goodthing(p=15)->[ConceptPositive]</li>
-    <li>goodthing->miễn phí, nhiều [Vegetable] tươi</li>
+    <li>goodthing->[Vegetable] tươi, miễn phí</li>
   </RecruitAttempt.logRulesInitiator.rulesStrings>
   
   <!-- EN: spark jailbreak -->
@@ -104,14 +104,14 @@
     <li>freedom->self-determination</li>
   -->
   <SparkJailbreak.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] rủ rê bằng viễn cảnh [freedom], rồi bày cách vượt ngục.</li>
-    <li>r_logentry->[INITIATOR_nameDef] kể [TerrainFeature] đẹp ra sao, rồi ngỏ ý giúp trốn ra ngoài.</li>
-    <li>r_logentry->[INITIATOR_nameDef] chỉ cho [RECIPIENT_nameDef] đường vượt ngục rồi hứa hẹn đủ điều về [freedom].</li>
+    <li>r_logentry->[INITIATOR_nameDef] vẽ ra viễn cảnh [freedom] rồi bày đường vượt ngục.</li>
+    <li>r_logentry->[INITIATOR_nameDef] kể [TerrainFeature] đẹp ra sao rồi ngỏ ý giúp trốn ra ngoài.</li>
+    <li>r_logentry->[INITIATOR_nameDef] chỉ cho [RECIPIENT_nameDef] đường vượt ngục rồi hứa hẹn chuyện [freedom].</li>
     <li>r_logentry->[INITIATOR_nameDef] bảo [RECIPIENT_nameDef] là canh gác lỏng lẻo lắm, tranh thủ mà chuồn.</li>
-    <li>freedom->tự do</li>
-    <li>freedom->cơ hội</li>
-    <li>freedom->nhà</li>
-    <li>freedom->quyền tự quyết</li>
+    <li>freedom->được tự do</li>
+    <li>freedom->có cơ hội làm lại</li>
+    <li>freedom->được về nhà</li>
+    <li>freedom->tự quyết đời mình</li>
   </SparkJailbreak.logRulesInitiator.rulesStrings>
   
 </LanguageData>

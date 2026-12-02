@@ -2,7 +2,7 @@
 <LanguageData>
   
   <!-- EN: chitchat -->
-  <Chitchat.label>nói chuyện nhảm nhí</Chitchat.label>
+  <Chitchat.label>tán gẫu</Chitchat.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [talkedabout] [subject].</li>
     <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] with [RECIPIENT_nameDef].</li>
@@ -23,25 +23,27 @@
     <li>commentedabout->told a joke about</li>
   -->
   <Chitchat.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] và [RECIPIENT_nameDef] [talkedabout] [TalkTopicLight].</li>
-    <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [TalkTopicLight] với [RECIPIENT_nameDef].</li>
-    <li>r_logentry(p=0.8)->[INITIATOR_nameDef] [commentedabout] [TalkTopicLight] cho [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] và [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] với [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.8)->[INITIATOR_nameDef] [commentedabout] [subject] cho [RECIPIENT_nameDef] nghe.</li>
+    <li>subject(INITIATOR_cubeInterest==false)->[TalkTopicLight]</li>
+    <li>subject(INITIATOR_cubeInterest==true)->[TalkTopicCube]</li>
     <li>talkedabout(p=4)->tán gẫu về</li>
-    <li>talkedabout->chia sẻ một thứ về</li>
-    <li>talkedabout->nói về</li>
-    <li>talkedabout->nói nhảm nhí về</li>
-    <li>talkedabout->đã nói về</li>
-    <li>talkedabout->nói đùa về</li>
-    <li>talkedabout->châm biếm về</li>
-    <li>commentedabout->nói vài điều về</li>
-    <li>commentedabout->nói một từ về</li>
-    <li>commentedabout->bình luận về</li>
-    <li>commentedabout->đã bình luận về</li>
-    <li>commentedabout->kể chuyện cười về</li>
+    <li>talkedabout->nói đôi lời về</li>
+    <li>talkedabout->trò chuyện về</li>
+    <li>talkedabout->buôn chuyện về</li>
+    <li>talkedabout->nói chuyện về</li>
+    <li>talkedabout->bông đùa về</li>
+    <li>talkedabout->pha trò về</li>
+    <li>commentedabout->buông vài câu về</li>
+    <li>commentedabout->nói qua về</li>
+    <li>commentedabout->buông một câu nhận xét về</li>
+    <li>commentedabout->góp vài lời về</li>
+    <li>commentedabout->kể chuyện tiếu lâm về</li>
   </Chitchat.logRulesInitiator.rulesStrings>
   
   <!-- EN: deep talk -->
-  <DeepTalk.label>nói chuyện sâu sắc</DeepTalk.label>
+  <DeepTalk.label>tâm sự</DeepTalk.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [talkedabout] [subject].</li>
     <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] with [RECIPIENT_nameDef].</li>
@@ -61,17 +63,18 @@
   <DeepTalk.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef] và [RECIPIENT_nameDef] [talkedabout] [subject].</li>
     <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] với [RECIPIENT_nameDef].</li>
-    <li>talkedabout->truyền đạt suy nghĩ về</li>
+    <li>talkedabout->nói ra những suy nghĩ về</li>
     <li>talkedabout->trao đổi suy nghĩ về</li>
-    <li>talkedabout->trao đổi ý kiến ​​về</li>
-    <li>talkedabout->chia sẻ quan điểm về</li>
-    <li>talkedabout->chia sẻ niềm tin vào</li>
-    <li>talkedabout->thảo luận về chủ đề của</li>
-    <li>talkedabout->đã có một cuộc trò chuyện chân thành về</li>
-    <li>talkedabout->nói khẽ về</li>
-    <li>talkedabout->nói sâu về</li>
-    <li>talkedabout->kết nối về chủ đề của</li>
-    <li>subject->[TalkTopicHeavy]</li>
+    <li>talkedabout->bàn bạc ý tưởng về</li>
+    <li>talkedabout->chia sẻ cách nhìn về</li>
+    <li>talkedabout->chia sẻ điều mình tin về</li>
+    <li>talkedabout->bàn chuyện</li>
+    <li>talkedabout->mở lòng tâm sự về</li>
+    <li>talkedabout->thì thầm về</li>
+    <li>talkedabout->nói chuyện đến nơi đến chốn về</li>
+    <li>talkedabout->tìm được tiếng nói chung về</li>
+    <li>subject(INITIATOR_cubeInterest==false)->[TalkTopicHeavy]</li>
+    <li>subject(INITIATOR_cubeInterest==true)->[TalkTopicCube]</li>
   </DeepTalk.logRulesInitiator.rulesStrings>
   
   <!-- EN: insult -->
@@ -104,27 +107,35 @@
     <li>insultcomparison(INITIATOR_cubeInterest==true)->a non-cubic platonic object</li>
   -->
   <Insult.logRulesInitiator.rulesStrings>
-    <li>r_logentry(p=3)->[INITIATOR_nameDef] [insulted] [PersonalCharacteristic] của [target].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã so sánh [target] với [insultcomparison].</li>
-    <li>r_logentry->[INITIATOR_nameDef] đã gọi [target] là [insultcomparison].</li>
+    <li>r_logentry(p=3)->[INITIATOR_nameDef] [insulted] [characteristic] của [target].</li>
+    <li>r_logentry->[INITIATOR_nameDef] đem [target] ra so với [insultcomparison].</li>
+    <li>r_logentry->[INITIATOR_nameDef] gọi [target] là [insultcomparison].</li>
+    <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)->[INITIATOR_nameDef] gọi [target] là đồ thờ tà thần.</li>
+    <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)->[INITIATOR_nameDef] nói bóng gió rằng cái khối lập phương vàng đã làm [target] phát điên.</li>
+    <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)->[INITIATOR_nameDef] [insulted] khối lập phương vàng.</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
+    <li>characteristic(INITIATOR_cubeInterest==true)->[PersonalCharacteristicCube]</li>
     <li>target(p=4)->[RECIPIENT_nameDef]</li>
-    <li>target->[PersonFamily] [RECIPIENT_nameDef]</li>
+    <li>target->[PersonFamily] của [RECIPIENT_nameDef]</li>
     <li>insulted(p=3)->xúc phạm</li>
-    <li>insulted->công khai xúc phạm</li>
-    <li>insulted->lớn tiếng xúc phạm</li>
-    <li>insulted->bị xúc phạm một cách trắng trợn</li>
-    <li>insulted->xúc phạm trực tiếp</li>
-    <li>insulted->bị xúc phạm nặng nề</li>
-    <li>insulted->thiếu tôn trọng</li>
-    <li>insulted->vu khống</li>
-    <li>insulted->vội vàng mời về</li>
-    <li>insulted->chế giễu</li>
-    <li>insultcomparison(p=2)->[Animal]</li>
-    <li>insultcomparison->[Enemy]</li>
+    <li>insulted->công khai dè bỉu</li>
+    <li>insulted->bô bô chửi bới về</li>
+    <li>insulted->chẳng kiêng dè gì mà chê bai</li>
+    <li>insulted->thẳng thừng chửi xéo</li>
+    <li>insulted->buông lời cay độc về</li>
+    <li>insulted->công nhiên giễu cợt</li>
+    <li>insulted->đặt điều về</li>
+    <li>insulted->tuôn một tràng chửi rủa về</li>
+    <li>insulted->nhạo báng</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==false,p=2)->một con [Animal]</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==false)->một [Enemy]</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==true)->một khối cầu</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==true)->thứ vô tích sự</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==true)->một khối đa diện đều chẳng có tí dáng lập phương nào</li>
   </Insult.logRulesInitiator.rulesStrings>
   
   <!-- EN: kind words -->
-  <KindWords.label>những lời tử tế</KindWords.label>
+  <KindWords.label>lời khen</KindWords.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] [complimented] [RECIPIENT_nameDef]'s [characteristic].</li>
     <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
@@ -144,24 +155,26 @@
     <li>complimented->said good things about</li>
   -->
   <KindWords.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] [complimented] [PersonalCharacteristic] của [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [complimented] [characteristic] của [RECIPIENT_nameDef].</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
+    <li>characteristic(INITIATOR_cubeInterest==true)->[PersonalCharacteristicCube]</li>
     <li>complimented(p=3)->khen</li>
+    <li>complimented->tấm tắc khen</li>
+    <li>complimented->khen ra mặt</li>
+    <li>complimented->khen hết lời về</li>
+    <li>complimented->hoan nghênh</li>
     <li>complimented->ca ngợi</li>
-    <li>complimented->khen</li>
-    <li>complimented->tán dương</li>
-    <li>complimented->vỗ tay</li>
-    <li>complimented->tôn vinh</li>
-    <li>complimented->chào</li>
-    <li>complimented->nói chuyện tử tế về</li>
-    <li>complimented->bày tỏ những điều tốt đẹp về</li>
-    <li>complimented->cung cấp các loại từ về</li>
-    <li>complimented->đánh giá cao bằng lời nói</li>
-    <li>complimented->bày tỏ sự đánh giá cao cho</li>
-    <li>complimented->nói những điều tốt về</li>
+    <li>complimented->ngả mũ trước</li>
+    <li>complimented->nói lời tử tế về</li>
+    <li>complimented->kể ra những điểm hay ở</li>
+    <li>complimented->nói vài lời tốt đẹp về</li>
+    <li>complimented->mở miệng khen</li>
+    <li>complimented->tỏ vẻ nể phục</li>
+    <li>complimented->nói tốt về</li>
   </KindWords.logRulesInitiator.rulesStrings>
   
   <!-- EN: slight -->
-  <Slight.label>coi thường</Slight.label>
+  <Slight.label>nói móc</Slight.label>
   <!-- EN:
     <li>r_logentry->[INITIATOR_nameDef] [madefunof] [target]'s [characteristic].</li>
     <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
@@ -182,21 +195,23 @@
     <li>madefunof->offered a backhanded compliment about</li>
   -->
   <Slight.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] [madefunof] [PersonalCharacteristic] của [target].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [madefunof] [characteristic] của [target].</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
+    <li>characteristic(INITIATOR_cubeInterest==true)->[PersonalCharacteristicCube]</li>
     <li>target(p=4)->[RECIPIENT_nameDef]</li>
-    <li>target->[PersonFamily] [RECIPIENT_nameDef]</li>
-    <li>madefunof->làm cho vui</li>
-    <li>madefunof->thiếu tôn trọng</li>
-    <li>madefunof->khinh miệt</li>
-    <li>madefunof->miệt thị</li>
+    <li>target->[PersonFamily] của [RECIPIENT_nameDef]</li>
+    <li>madefunof->giễu cợt</li>
+    <li>madefunof->tỏ vẻ coi thường</li>
+    <li>madefunof->buông lời móc mỉa về</li>
+    <li>madefunof->nói xa nói gần để bêu xấu</li>
     <li>madefunof->nói xấu về</li>
-    <li>madefunof->nói tiêu cực về</li>
+    <li>madefunof->buông vài câu chê về</li>
     <li>madefunof->cười nhạo</li>
-    <li>madefunof->cười khúc khích</li>
-    <li>madefunof->ngụ ý những điều tiêu cực về</li>
-    <li>madefunof->coi thường</li>
-    <li>madefunof->nhận xét khinh miệt về</li>
-    <li>madefunof->mỉa mai nói lời tâng bốc về</li>
+    <li>madefunof->khúc khích cười nhạo</li>
+    <li>madefunof->nói bóng gió chê</li>
+    <li>madefunof->xem thường</li>
+    <li>madefunof->buông một câu khinh khỉnh về</li>
+    <li>madefunof->khen đểu</li>
   </Slight.logRulesInitiator.rulesStrings>
   
 </LanguageData>

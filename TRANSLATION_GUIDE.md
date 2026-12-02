@@ -130,6 +130,10 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Rimworld exile / Humanitarian** | dân lưu đày ra rimworld / nhà hảo tâm | Nhãn ngắn của `RimworldExile32` là _Dân lưu đày_ |
 | **Spy / Espionage / Agent** | gián điệp / hoạt động gián điệp / đặc vụ | Dùng _gián điệp_ cho vai trà trộn, moi tin, và _đặc vụ_ cho nhân vật thi hành nhiệm vụ của tổ chức. Dùng _nội gián_ khi đã cài vào phe bên mình, như sự kiện lộ diện. `Agent` chỉ chất hay nguyên liệu dùng _chất_ hoặc _tác nhân_ theo ngữ cảnh |
 | **Marriage ceremony** | hôn lễ | Dùng trong thư, thông báo và trạng thái tham dự |
+| **Breakup / Marriage proposal / Romance attempt** | chia tay / cầu hôn / thử tán tỉnh | Nhãn tương tác trong nhật ký. Thư có thể dùng _lời cầu hôn_. Lệnh trực tiếp dùng _Tán tỉnh_ |
+| **Chitchat / Deep talk** | tán gẫu / tâm sự | Hai nhãn trò chuyện trong nhật ký. Có thể dùng _trò chuyện_ khi nói chung về việc nói chuyện với nhau |
+| **Insult / Kind words / Slight** | xúc phạm / lời khen / nói móc | Ba nhãn tương tác trong nhật ký. Lời kể có thể dùng _chửi xéo_, _tấm tắc khen_ hoặc _khen đểu_ theo từng câu gốc |
+| **Try to get to know (Build rapport) / Recruit attempt** | tìm cách làm thân / thử chiêu mộ | Nhãn tương tác với tù nhân. Dùng _giảm độ phản kháng_ khi nguồn nói đến chỉ số hoặc công việc quản ngục tương ứng |
 
 ### B. Phương tiện, Lữ hành & Bản đồ thế giới
 
@@ -204,7 +208,12 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **New addiction min tolerance** | ngưỡng dung nạp gây nghiện   | Mức dung nạp tối thiểu để một liều có thể gây nghiện |
 | **Safe dose interval for adults** | khoảng nghỉ an toàn giữa các liều (người lớn) | Mốc giãn cách các liều chất kích thích để tránh mắc nghiện ở người lớn trong game |
 | **High (drug effect)** | độ phê / mức phê | Dùng trong chỉ số mức phê tăng mỗi liều, tốc độ giảm độ phê và thời gian phê mỗi liều |
-| **Withdrawal (drug) / Addiction need** | triệu chứng cai hoặc trạng thái cai nghiện / mức thỏa cơn nghiện | Dùng _mức thỏa cơn nghiện_ cho phần nhu cầu hoạt chất được đáp ứng. Khi thiếu hoạt chất, nhân vật có thể xuất hiện triệu chứng cai |
+| **Withdrawal (drug) / Addiction need** | triệu chứng cai hoặc trạng thái cai nghiện / mức thỏa cơn nghiện | Dùng _mức thỏa cơn nghiện_ cho phần nhu cầu hoạt chất được đáp ứng. Trong lời kể hoặc chú giải, có thể dùng _lên cơn cai_ |
+| **Alcohol** | đồ uống có cồn | Nhãn nhu cầu theo tên hoạt chất trong Core. Có thể dùng _rượu bia_ trong chú giải về thói quen uống |
+| **Ambrosia / Ambrosia bush / Ambrosia sprout** | ambrosia / bụi ambrosia / ambrosia nảy mầm | Giữ nguyên tên _ambrosia_ cho quả, hoạt chất và trong tên các trạng thái liên quan. Dùng _quả ambrosia_ khi cần nói rõ đang kể về quả. Viết hoa đầu câu và đầu tiêu đề thư |
+| **Smokeleaf / Smokeleaf plant / Smokeleaf leaves / Smokeleaf joint** | smokeleaf / cây smokeleaf / lá smokeleaf / điếu smokeleaf | Giữ tên _smokeleaf_ cho hoạt chất, thanh Nhu cầu và các trạng thái. Dùng _thuốc lá_ khi nguồn nói đến thuốc lá thông thường, chẳng hạn _cigarettes_ trong tiểu sử |
+| **Go-juice / Wake-up / Luciferium** | go-juice / wake-up / luciferium | Giữ tên riêng trên thanh Nhu cầu. Go-juice là chất dạng tiêm. Wake-up giúp tỉnh táo. Nghiện luciferium kéo dài suốt đời |
+| **Psychite / Yayo / Flake** | psychite / yayo / flake | Psychite là hoạt chất chung của các chế phẩm như yayo, flake và trà psychite. Thanh Nhu cầu dùng _psychite_ khi nói về cơn nghiện chung |
 | **Tainted (apparel)**        | ô uế                           | Quần áo lột từ xác chết                   |
 | **Tattered apparel**         | trang phục rách rưới           |                                           |
 | **Apparel layer** | lớp trang phục | Tên chỉ số cho biết những món nào có thể mặc cùng nhau trên một bộ phận cơ thể |
@@ -213,6 +222,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Blight**                   | bệnh cháy lá                   |                                           |
 | **Wort**                     | hèm bia                        | Nguyên liệu ủ bia                         |
 | **Food** | lương thực / thức ăn | Dùng _lương thực_ cho dự trữ của thuộc địa, đoàn lữ hành và thu hoạch nói chung. Dùng _thức ăn_ cho bữa ăn cá nhân, khẩu phần vật nuôi, nguyên liệu nấu nướng và lượng thức ăn đoàn lữ hành kiếm được trên đường |
+| **Nutrition / Malnutrition** | dinh dưỡng / suy dinh dưỡng | Dùng _lượng dinh dưỡng_ cho phần thức ăn cung cấp. _Suy dinh dưỡng_ là tình trạng xuất hiện khi thanh Độ no cạn |
 | **Food restriction / policy** | chế độ ăn / chính sách ăn uống | Thiết lập khẩu phần trong tab Phân công (không dịch là _giới hạn thức ăn_) |
 | **Medicine restriction** | mức thuốc cho phép / chế độ dùng thuốc | Thiết lập loại thuốc được phép dùng trong tab Sức khỏe (không dịch là _giới hạn thuốc_) |
 | **Forbid / Allow** | cấm / cho phép | Lệnh điều khiển quyền tương tác với vật phẩm. Trạng thái tương ứng là _đang cấm_ hoặc _đang cho phép_ |
@@ -246,6 +256,8 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Recipe** | công thức | Bao gồm công thức sản xuất và thao tác y tế. Danh sách lệnh giao tại bàn vẫn dùng _công việc_ |
 | **Market value** | giá thị trường | Dùng cho giá của vật phẩm và giá trị sản phẩm thu được từ vật nuôi |
 | **Trainability / Available training** | khả năng huấn luyện / nhiệm vụ có thể huấn luyện | Chỉ số khả năng tiếp thu và danh sách các nhiệm vụ con vật có thể học. Dùng cùng nhãn ở thẻ Huấn luyện và bảng chỉ số |
+| **Animal chat / Nuzzle** | trò chuyện với thú / cọ mõm | Nhãn trong nhật ký tương tác. Dùng _cọ mõm_ cùng tên chỉ số trong Dialogs_Various.xml |
+| **Tame attempt / Train attempt** | thử thuần hóa / thử huấn luyện | Nhãn nhật ký phân biệt tiếp cận thú hoang để thuần hóa và dạy kỹ năng cho vật nuôi |
 | **Wildness / Tameness** | mức hoang dã / độ thuần hóa | Mức hoang dã cho biết loài khó thuần hóa đến đâu. Độ thuần hóa của từng con có thể giảm theo thời gian |
 | **Roam interval / Roaming (tame animal)** | khoảng thời gian giữa các lần đi lạc / đi lạc | Dùng _đi lạc_ cho trạng thái vật nuôi lang thang về mép bản đồ. Dùng _bỏ đi_ khi con vật rời hẳn khu vực |
 | **Rope / Roping (animal)** | dắt / dùng dây dắt | Dùng _dùng dây dắt vật nuôi đi lạc_ cho nhãn công việc. Dòng hành động có thể rút thành _đang dắt_. Khi cố định vật nuôi ở cọc gia súc, dùng _buộc_ |
@@ -289,6 +301,7 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Growth vat / Vatgrown** | bồn ươm người / được nuôi trong bồn ươm | Bồn ươm có thể nuôi phôi thành em bé hoặc thúc cho trẻ lớn nhanh. Dùng _bồn ươm_ khi ngữ cảnh đã rõ. Trong nhãn tiểu sử ngắn, có thể dùng _nuôi trong bồn_ nếu nguồn nêu cách nhân vật lớn lên |
 | **Archotech / Archotechnology** | archotech / công nghệ archotech | Dùng _archotech_ cho cấp công nghệ và các thực thể trí tuệ nhân tạo tạo ra công nghệ ấy |
 | **Mechanite** | vi máy | Dùng cho các thiết bị siêu nhỏ, theo mô tả ống cấy kỹ năng trong Core |
+| **Golden cube** | khối lập phương vàng | Theo nhãn của Anomaly. Nhật ký tương tác Core dùng cùng tên khi cư dân nhắc tới khối này |
 | **Skill neurotrainer**      | ống cấy kỹ năng                           |                                               |
 | **Learning speed**          | tốc độ học                                | Tốc độ nhận kinh nghiệm kỹ năng, dùng cả trong thông tin sách |
 | **Mechanoid**               | robot sát thủ Mechanoid / robot Mechanoid | Giữ tên riêng _Mechanoid_. Dùng _rết máy_ cho `mechanoid centipede` theo nhãn của Core |
@@ -361,6 +374,12 @@ Bản dịch chia làm **2 lớp văn bản** rõ ràng tùy theo vị trí xu�
 | **Scenario / Scenario editor** | kịch bản / trình sửa kịch bản | Tên màn hình chọn và tùy chỉnh kịch bản trước khi chơi |
 | **Permanent game condition / Disable incident** | điều kiện vĩnh viễn / tắt sự kiện | Dùng ở tóm tắt kịch bản cho hiệu ứng duy trì lâu dài và sự kiện được chặn. Nhãn trạng thái dùng _Sự kiện bị tắt_ |
 | **Stat multiplier / Stat offset** | hệ số / mức cộng trừ | Hệ số dùng để nhân chỉ số. Mức cộng trừ là lượng điều chỉnh trực tiếp vào chỉ số |
+| **Need / Needs tab** | nhu cầu / Nhu cầu | Dùng _thanh_ khi chỉ thanh hiển thị mức đáp ứng của một nhu cầu |
+| **Food (need) / Sleep (need)** | độ no / nghỉ ngơi | _Độ no_ là nhãn thanh. Dùng _mức no_ trong các câu nói về mức đang có hoặc tốc độ giảm. Thanh _Nghỉ ngơi_ phản ánh giấc ngủ |
+| **Mood / Recreation (need)** | tâm trạng / giải trí | Tên thanh trên thẻ Nhu cầu. Tâm trạng xuống quá thấp có thể dẫn đến suy sụp tinh thần |
+| **Beauty / Comfort (need)** | vẻ đẹp / thoải mái | Nhãn nhu cầu cảm nhận cảnh vật xung quanh và độ êm ái khi ngồi hoặc nằm |
+| **Indoors / Outdoors / Room size (need)** | trong nhà / ngoài trời / cỡ phòng | Tên nhãn nhu cầu. Khi nói về việc đã được ra ngoài hay chưa, dùng _thời gian ngoài trời_ |
+| **Chemical (need)** | thèm chất kích thích | Nhu cầu gắn với tính cách _mê chất kích thích_ hoặc _cuồng chất kích thích_. Các thanh lệ thuộc dùng tên hoạt chất tương ứng |
 | **Recreation type / Recreation tolerance** | loại hình giải trí / độ lờn | Dùng trong bảng chỉ số và cảnh báo giải trí. Độ lờn giảm khi cư dân dành thời gian thức mà không lặp lại cùng loại hình |
 | **Expectations / Sky-high expectations** | mức kỳ vọng / kỳ vọng rất cao | Trong cảnh báo giải trí và chú giải nghi lễ, game chèn nhãn từng bậc như _vừa phải_, _rất cao_, _quý tộc_ hoặc _hoàng gia_ vào chuỗi có sẵn chữ _kỳ vọng_ |
 | **Commitment mode / Reload anytime mode** | Chế độ cam kết / Chế độ tải lại tự do | Tên hai chế độ lưu được chọn khi bắt đầu |
